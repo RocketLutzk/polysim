@@ -8471,9 +8471,9 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 3582023,Will Wu Shu-chin win the next Penghu County Magistrate election?,https://polymarket.com/market/will-wu-shu-chin-win-the-next-penghu-county-magistrate-election-202608131357161402,,"Yes,No",2026-11-29T04:59:00+00:00,2026-10-29T09:51:06+00:00,0,
 3582055,Will Chen Yu-jen win the next Kinmen County Magistrate election?,https://polymarket.com/market/will-chen-yu-jen-win-the-next-kinmen-county-magistrate-election-202608131357161501,,"Yes,No",2026-11-29T04:59:00+00:00,2026-10-29T09:51:06+00:00,0,
 3582090,Will Wang Chung-ming win the next Lienchiang County Magistrate election?,https://polymarket.com/market/will-wang-chung-ming-win-the-next-lienchiang-county-magistrate-election-202608131357161601,,"Yes,No",2026-11-29T04:59:00+00:00,2026-10-29T09:51:06+00:00,0,
-3740633,Will Labor win the most seats in the next Victorian state election?,https://polymarket.com/market/will-labor-win-the-most-seats-in-the-next-victorian-state-election,,"Yes,No",2026-11-29T04:59:00+00:00,2026-10-29T09:51:06+00:00,0,
-3740634,Will Liberal–National win the most seats in the next Victorian state election?,https://polymarket.com/market/will-liberal-national-win-the-most-seats-in-the-next-victorian-state-election,,"Yes,No",2026-11-29T04:59:00+00:00,2026-10-29T09:51:06+00:00,0,
-3740636,Will One Nation win the most seats in the next Victorian state election?,https://polymarket.com/market/will-one-nation-win-the-most-seats-in-the-next-victorian-state-election,,"Yes,No",2026-11-29T04:59:00+00:00,2026-10-29T09:51:06+00:00,0,
+3740633,Will Labor win the most seats in the next Victorian state election?,https://polymarket.com/market/will-labor-win-the-most-seats-in-the-next-victorian-state-election,,"Yes,No",2026-11-29T04:59:00+00:00,2026-10-29T09:51:06+00:00,1,1
+3740634,Will Liberal–National win the most seats in the next Victorian state election?,https://polymarket.com/market/will-liberal-national-win-the-most-seats-in-the-next-victorian-state-election,,"Yes,No",2026-11-29T04:59:00+00:00,2026-10-29T09:51:06+00:00,1,0
+3740636,Will One Nation win the most seats in the next Victorian state election?,https://polymarket.com/market/will-one-nation-win-the-most-seats-in-the-next-victorian-state-election,,"Yes,No",2026-11-29T04:59:00+00:00,2026-10-29T09:51:06+00:00,1,1
 3740664,Will Labor win the third-most seats in the next Victorian state election?,https://polymarket.com/market/will-labor-win-the-third-most-seats-in-the-next-victorian-state-election,,"Yes,No",2026-11-29T04:59:00+00:00,2026-10-29T09:51:06+00:00,0,
 3740667,Will One Nation win the third-most seats in the next Victorian state election?,https://polymarket.com/market/will-one-nation-win-the-third-most-seats-in-the-next-victorian-state-election,,"Yes,No",2026-11-29T04:59:00+00:00,2026-10-29T09:51:06+00:00,0,
 3930607,Will Ben Carroll be the next Premier of Victoria?,https://polymarket.com/market/will-ben-carroll-be-the-next-premier-of-victoria,,"Yes,No",2026-11-29T04:59:00+00:00,2026-10-29T09:51:06+00:00,0,
@@ -11510,7 +11510,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 3343198,Will the Democratic Party candidate win the first round of the 2026 Georgia Senate election by 18% or more?,https://polymarket.com/market/will-the-democratic-party-candidate-win-the-first-round-of-the-2026-georgia-senate-election-by-18-or-more-20260804175812908,,"Yes,No",2026-11-04T04:59:00+00:00,2026-11-02T09:55:59+00:00,1,0
 3405509,Will the Democratic Party candidate win the 2026 CO-01 House election by 60%-65%?,https://polymarket.com/market/will-the-democratic-party-candidate-win-the-2026-co-01-house-election-by-60-65,,"Yes,No",2026-11-04T04:59:00+00:00,2026-11-02T09:55:59+00:00,1,0
 3408510,Will the Democratic Party candidate win the 2026 FL-24 House election by 40%-45%?,https://polymarket.com/market/will-the-democratic-party-candidate-win-the-2026-fl-24-house-election-by-40-45,,"Yes,No",2026-11-04T04:59:00+00:00,2026-11-02T09:55:59+00:00,1,1
-3491856,Will the Democratic Party candidate win the 2026 MN-01 House election by 0%-3%?,https://polymarket.com/market/will-the-democratic-party-candidate-win-the-2026-mn-01-house-election-by-0-3,,"Yes,No",2026-11-04T04:59:00+00:00,2026-11-02T09:55:59+00:00,0,
+3491856,Will the Democratic Party candidate win the 2026 MN-01 House election by 0%-3%?,https://polymarket.com/market/will-the-democratic-party-candidate-win-the-2026-mn-01-house-election-by-0-3,,"Yes,No",2026-11-04T04:59:00+00:00,2026-11-02T09:55:59+00:00,1,0
 3491930,Will the Republican Party candidate win the 2026 MN-07 House election by 15%-20%?,https://polymarket.com/market/will-the-republican-party-candidate-win-the-2026-mn-07-house-election-by-15-20,,"Yes,No",2026-11-04T04:59:00+00:00,2026-11-02T09:55:59+00:00,1,1
 3515308,Will Democrats win exactly 13 House seats in Texas in the 2026 midterm elections?,https://polymarket.com/market/will-democrats-win-exactly-13-house-seats-in-texas-in-the-2026-midterm-elections-20260811010742027,,"Yes,No",2026-11-04T04:59:00+00:00,2026-11-02T09:55:59+00:00,1,1
 3520428,Will the Democratic Party candidate win the 2026 OR-03 House election by 60%-65%?,https://polymarket.com/market/will-the-democratic-party-candidate-win-the-2026-or-03-house-election-by-60-65,,"Yes,No",2026-11-04T04:59:00+00:00,2026-11-02T09:55:59+00:00,0,
@@ -22407,7 +22407,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7279450,"Will Ethereum dip to $1,550 on November 23?",https://polymarket.com/market/will-ethereum-dip-to-1550-on-november-23-2026,,"Yes,No",2026-11-24T05:00:00+00:00,2026-11-23T11:19:58+00:00,0,
 3501322,Will Alabama have more than 9.5 wins during the 2026 CFB season?,https://polymarket.com/market/will-alabama-have-more-than-9pt5-wins-during-the-2026-cfb-season-20260810193937807,,"Yes,No",2026-12-12T23:59:00+00:00,2026-11-23T22:49:16+00:00,0,
 3540292,Will South Carolina have more than 6.5 wins during the 2026 CFB season?,https://polymarket.com/market/will-south-carolina-have-more-than-6pt5-wins-during-the-2026-cfb-season-20260810194036928,,"Yes,No",2026-12-12T23:59:00+00:00,2026-11-23T22:49:16+00:00,0,
-3957717,Will Inter Miami CF win the 2026 MLS Eastern Conference?,https://polymarket.com/market/will-inter-miami-cf-win-the-2026-mls-eastern-conference,,"Yes,No",2026-12-12T23:59:00+00:00,2026-11-23T22:49:16+00:00,0,
+3957717,Will Inter Miami CF win the 2026 MLS Eastern Conference?,https://polymarket.com/market/will-inter-miami-cf-win-the-2026-mls-eastern-conference,,"Yes,No",2026-12-12T23:59:00+00:00,2026-11-23T22:49:16+00:00,1,1
 6067013,Will PSOE win the Ceuta seat in the 2026 Spanish general election?,https://polymarket.com/market/will-psoe-win-the-ceuta-seat-in-the-2026-spanish-general-election,,"Yes,No",2026-11-30T04:59:00+00:00,2026-11-23T22:49:16+00:00,0,
 6171203,Will Microsoft Corporation (MSFT) hit (LOW) $480 in November?,https://polymarket.com/market/will-msft-dip-to-480-in-november-2026,,"Yes,No",2026-12-01T04:59:59.999000+00:00,2026-11-23T22:49:16+00:00,1,0
 6300978,Blue Jackets vs. Devils,https://polymarket.com/market/nhl-cbj-nj-2026-11-23,,"Blue Jackets,Devils",2026-11-24T00:00:00+00:00,2026-11-23T22:49:16+00:00,0,
@@ -22674,7 +22674,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 6987526,El Mokawloon El Arab SC vs. El Qanah Club: O/U 2.5,https://polymarket.com/market/egy1-eme-elq-2026-11-25-total-2pt5,,"Over,Under",2026-11-24T18:00:00+00:00,2026-11-24T06:35:43+00:00,1,0
 7050084,Spread: Wisconsin (-6.5),https://polymarket.com/market/cfb-minnst-wisc-2026-11-27-spread-home-6pt5,,"Wisconsin,Minnesota",2026-11-28T00:30:00+00:00,2026-11-24T06:35:43+00:00,1,0
 7050085,Spread: Wisconsin (-7.5),https://polymarket.com/market/cfb-minnst-wisc-2026-11-27-spread-home-7pt5,,"Wisconsin,Minnesota",2026-11-28T00:30:00+00:00,2026-11-24T06:35:43+00:00,1,0
-7050144,Spread: Utah (-20.5),https://polymarket.com/market/cfb-wvir-utah-2026-11-27-spread-home-20pt5,,"Utah,West Virginia",2026-11-28T02:00:00+00:00,2026-11-24T06:35:43+00:00,0,
+7050144,Spread: Utah (-20.5),https://polymarket.com/market/cfb-wvir-utah-2026-11-27-spread-home-20pt5,,"Utah,West Virginia",2026-11-28T02:00:00+00:00,2026-11-24T06:35:43+00:00,1,0
 7050278,Michigan vs. Ohio State,https://polymarket.com/market/cfb-mich-ohiost-2026-11-28,,"Michigan,Ohio State",2026-11-28T17:00:00+00:00,2026-11-24T06:35:43+00:00,0,
 7050515,Spread: James Madison (-17.5),https://polymarket.com/market/cfb-coast-jmad-2026-11-28-spread-home-17pt5,,"James Madison,Coastal Carolina",2026-11-28T19:00:00+00:00,2026-11-24T06:35:43+00:00,0,
 7052371,UCF vs. Colorado: O/U 49.5,https://polymarket.com/market/cfb-ucf-col-2026-11-28-total-49pt5,,"Over,Under",2026-11-28T19:00:00+00:00,2026-11-24T06:35:43+00:00,0,
@@ -23021,8 +23021,8 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 6976265,Will Puma Shen win the 2026 Taipei Mayoral Election by 8% or more?,https://polymarket.com/market/will-puma-shen-win-the-2026-taipei-mayoral-election-8-or-more-20261103233704877,,"Yes,No",2026-11-29T04:59:00+00:00,2026-11-25T02:40:26+00:00,0,
 6993383,Sporting CP vs. Manchester United FC: O/U 0.5,https://polymarket.com/market/ucl-spo-mnu-2026-11-25-total-0pt5,,"Over,Under",2026-11-25T20:00:00+00:00,2026-11-25T02:40:26+00:00,1,0
 6993386,Sporting CP vs. Manchester United FC: O/U 3.5,https://polymarket.com/market/ucl-spo-mnu-2026-11-25-total-3pt5,,"Over,Under",2026-11-25T20:00:00+00:00,2026-11-25T02:40:26+00:00,1,0
-7008996,Lakers vs. Spurs,https://polymarket.com/market/nba-lal-sas-2026-11-27,,"Lakers,Spurs",2026-11-28T02:30:00+00:00,2026-11-25T02:40:26+00:00,0,
-7050143,Spread: Utah (-17.5),https://polymarket.com/market/cfb-wvir-utah-2026-11-27-spread-home-17pt5,,"Utah,West Virginia",2026-11-28T02:00:00+00:00,2026-11-25T02:40:26+00:00,0,
+7008996,Lakers vs. Spurs,https://polymarket.com/market/nba-lal-sas-2026-11-27,,"Lakers,Spurs",2026-11-28T02:30:00+00:00,2026-11-25T02:40:26+00:00,1,1
+7050143,Spread: Utah (-17.5),https://polymarket.com/market/cfb-wvir-utah-2026-11-27-spread-home-17pt5,,"Utah,West Virginia",2026-11-28T02:00:00+00:00,2026-11-25T02:40:26+00:00,1,0
 7102129,Will Celtic FC win on 2026-11-26?,https://polymarket.com/market/uel-ut-cel-2026-11-26-cel,,"Yes,No",2026-11-26T20:00:00+00:00,2026-11-25T02:40:26+00:00,1,0
 7150136,"Will the price of Bitcoin be between $58,000 and $60,000 on November 25?",https://polymarket.com/market/will-the-price-of-bitcoin-be-between-58000-60000-on-november-25-2026,,"Yes,No",2026-11-25T17:00:00+00:00,2026-11-25T02:40:26+00:00,1,0
 7150141,"Will the price of Bitcoin be between $60,000 and $62,000 on November 25?",https://polymarket.com/market/will-the-price-of-bitcoin-be-between-60000-62000-on-november-25-2026,,"Yes,No",2026-11-25T17:00:00+00:00,2026-11-25T02:40:26+00:00,1,1
@@ -23056,8 +23056,8 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7223438,Exact Score: Holstein Kiel 0 - 3 1. FC Kaiserslautern?,https://polymarket.com/market/bl2-ksv-fck-2026-11-28-exact-score-0-3,,"Yes,No",2026-11-28T12:00:00+00:00,2026-11-25T02:40:26+00:00,0,
 7223441,Exact Score: Holstein Kiel 3 - 0 1. FC Kaiserslautern?,https://polymarket.com/market/bl2-ksv-fck-2026-11-28-exact-score-3-0,,"Yes,No",2026-11-28T12:00:00+00:00,2026-11-25T02:40:26+00:00,0,
 7241303,Spread: Ole Miss (-19.5),https://polymarket.com/market/cfb-mspst-miss-2026-11-27-spread-home-19pt5,,"Ole Miss,Mississippi State",2026-11-27T17:00:00+00:00,2026-11-25T02:40:26+00:00,1,0
-7271325,Spread: Utah (-15.5),https://polymarket.com/market/cfb-wvir-utah-2026-11-27-spread-home-15pt5,,"Utah,West Virginia",2026-11-28T02:00:00+00:00,2026-11-25T02:40:26+00:00,0,
-7271345,Spread: Utah (-23.5),https://polymarket.com/market/cfb-wvir-utah-2026-11-27-spread-home-23pt5,,"Utah,West Virginia",2026-11-28T02:00:00+00:00,2026-11-25T02:40:26+00:00,0,
+7271325,Spread: Utah (-15.5),https://polymarket.com/market/cfb-wvir-utah-2026-11-27-spread-home-15pt5,,"Utah,West Virginia",2026-11-28T02:00:00+00:00,2026-11-25T02:40:26+00:00,1,0
+7271345,Spread: Utah (-23.5),https://polymarket.com/market/cfb-wvir-utah-2026-11-27-spread-home-23pt5,,"Utah,West Virginia",2026-11-28T02:00:00+00:00,2026-11-25T02:40:26+00:00,1,0
 7279431,"Will Ethereum reach $2,100 November 23-29?",https://polymarket.com/market/will-ethereum-reach-2100-november-23-29-2026,,"Yes,No",2026-11-30T05:00:00+00:00,2026-11-25T02:40:26+00:00,0,
 7279925,Will the highest temperature in Seoul (Incheon) be 11°C on November 25?,https://polymarket.com/market/highest-temperature-in-seoul-on-november-25-2026-11c,,"Yes,No",2026-11-25T12:00:00+00:00,2026-11-25T02:40:26+00:00,1,0
 7280004,Will the highest temperature in Hong Kong be 19°C on November 25?,https://polymarket.com/market/highest-temperature-in-hong-kong-on-november-25-2026-19c,,"Yes,No",2026-11-25T12:00:00+00:00,2026-11-25T02:40:26+00:00,0,
@@ -23403,7 +23403,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7239515,Exact Score: VfL Osnabrück 3 - 0 Hannover 96?,https://polymarket.com/market/bl2-vfl-h96-2026-11-28-exact-score-3-0,,"Yes,No",2026-11-28T19:30:00+00:00,2026-11-25T20:46:53+00:00,0,
 7241330,Florianopolis: Johan Nikles vs Pedro Boscardin Dias,https://polymarket.com/market/atp-nikles-dias-2026-11-23,,"Johan Nikles,Pedro Boscardin Dias",2026-11-30T13:00:00+00:00,2026-11-25T20:46:53+00:00,1,0
 7241334,Florianopolis: Nicolas Kicker vs Elmer Moeller,https://polymarket.com/market/atp-kicker-moeller-2026-11-23,,"Nicolas Kicker,Elmer Moeller",2026-11-30T13:00:00+00:00,2026-11-25T20:46:53+00:00,1,1
-7271337,Spread: Utah (-21.5),https://polymarket.com/market/cfb-wvir-utah-2026-11-27-spread-home-21pt5,,"Utah,West Virginia",2026-11-28T02:00:00+00:00,2026-11-25T20:46:53+00:00,0,
+7271337,Spread: Utah (-21.5),https://polymarket.com/market/cfb-wvir-utah-2026-11-27-spread-home-21pt5,,"Utah,West Virginia",2026-11-28T02:00:00+00:00,2026-11-25T20:46:53+00:00,1,0
 7278690,International League T20: Dubai Capitals vs Desert Vipers,https://polymarket.com/market/cricilt20-dub-des-2026-11-25,,"Dubai Capitals,Desert Vipers",2026-12-02T14:30:00+00:00,2026-11-25T20:46:53+00:00,0,
 7279435,"Will Ethereum reach $1,900 November 23-29?",https://polymarket.com/market/will-ethereum-reach-1900-november-23-29-2026,,"Yes,No",2026-11-30T05:00:00+00:00,2026-11-25T20:46:53+00:00,0,
 7279470,Will Solana dip to $50 November 23-29?,https://polymarket.com/market/will-solana-dip-to-50-november-23-29-2026,,"Yes,No",2026-11-30T05:00:00+00:00,2026-11-25T20:46:53+00:00,0,
@@ -23665,7 +23665,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7008990,Bucks vs. Pistons,https://polymarket.com/market/nba-mil-det-2026-11-27,,"Bucks,Pistons",2026-11-28T00:30:00+00:00,2026-11-26T12:56:55+00:00,1,1
 7008992,Nets vs. Raptors,https://polymarket.com/market/nba-bkn-tor-2026-11-27,,"Nets,Raptors",2026-11-28T00:30:00+00:00,2026-11-26T12:56:55+00:00,1,1
 7008993,Hawks vs. Celtics,https://polymarket.com/market/nba-atl-bos-2026-11-27,,"Hawks,Celtics",2026-11-28T01:00:00+00:00,2026-11-26T12:56:55+00:00,1,0
-7008998,Pelicans vs. Clippers,https://polymarket.com/market/nba-nop-lac-2026-11-27,,"Pelicans,Clippers",2026-11-28T02:30:00+00:00,2026-11-26T12:56:55+00:00,0,
+7008998,Pelicans vs. Clippers,https://polymarket.com/market/nba-nop-lac-2026-11-27,,"Pelicans,Clippers",2026-11-28T02:30:00+00:00,2026-11-26T12:56:55+00:00,1,0
 7019069,Will S&P 500 (SPY) hit (HIGH) $760 in November?,https://polymarket.com/market/will-spy-reach-760-in-november-2026-from-november-13,,"Yes,No",2026-12-01T04:59:59.999000+00:00,2026-11-26T12:56:55+00:00,0,
 7025534,Spread: Texas Tech (-16.5),https://polymarket.com/market/cfb-tcu-txtech-2026-11-26-spread-home-16pt5,,"Texas Tech,TCU",2026-11-27T01:00:00+00:00,2026-11-26T12:56:55+00:00,1,0
 7025566,Spread: Buffalo (-7.5),https://polymarket.com/market/cfb-buf-akron-2026-11-27-spread-away-7pt5,,"Buffalo,Akron",2026-11-27T17:00:00+00:00,2026-11-26T12:56:55+00:00,1,0
@@ -23803,9 +23803,9 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 6939857,Seahawks vs. 49ers: O/U 46.5,https://polymarket.com/market/nfl-sea-sf-2026-11-29-total-46pt5,,"Over,Under",2026-11-29T21:25:00+00:00,2026-11-26T22:18:25+00:00,0,
 6976258,Will Chiang Wan-an win the 2026 Taipei Mayoral Election by between 4% and 8%?,https://polymarket.com/market/will-chiang-wan-an-win-the-2026-taipei-mayoral-election-4-8-20261103233704873,,"Yes,No",2026-11-29T04:59:00+00:00,2026-11-26T22:18:25+00:00,0,
 7008994,Grizzlies vs. Timberwolves,https://polymarket.com/market/nba-mem-min-2026-11-27,,"Grizzlies,Timberwolves",2026-11-28T01:30:00+00:00,2026-11-26T22:18:25+00:00,1,0
-7008995,Mavericks vs. Suns,https://polymarket.com/market/nba-dal-phx-2026-11-27,,"Mavericks,Suns",2026-11-28T02:00:00+00:00,2026-11-26T22:18:25+00:00,0,
-7008997,Nuggets vs. Jazz,https://polymarket.com/market/nba-den-uta-2026-11-27,,"Nuggets,Jazz",2026-11-28T02:30:00+00:00,2026-11-26T22:18:25+00:00,0,
-7008999,Warriors vs. Trail Blazers,https://polymarket.com/market/nba-gsw-por-2026-11-27,,"Warriors,Trail Blazers",2026-11-28T02:30:00+00:00,2026-11-26T22:18:25+00:00,0,
+7008995,Mavericks vs. Suns,https://polymarket.com/market/nba-dal-phx-2026-11-27,,"Mavericks,Suns",2026-11-28T02:00:00+00:00,2026-11-26T22:18:25+00:00,1,0
+7008997,Nuggets vs. Jazz,https://polymarket.com/market/nba-den-uta-2026-11-27,,"Nuggets,Jazz",2026-11-28T02:30:00+00:00,2026-11-26T22:18:25+00:00,1,0
+7008999,Warriors vs. Trail Blazers,https://polymarket.com/market/nba-gsw-por-2026-11-27,,"Warriors,Trail Blazers",2026-11-28T02:30:00+00:00,2026-11-26T22:18:25+00:00,1,1
 7025532,Spread: Texas Tech (-13.5),https://polymarket.com/market/cfb-tcu-txtech-2026-11-26-spread-home-13pt5,,"Texas Tech,TCU",2026-11-27T01:00:00+00:00,2026-11-26T22:18:25+00:00,1,0
 7025533,Spread: Texas Tech (-14.5),https://polymarket.com/market/cfb-tcu-txtech-2026-11-26-spread-home-14pt5,,"Texas Tech,TCU",2026-11-27T01:00:00+00:00,2026-11-26T22:18:25+00:00,1,0
 7025889,Spread: South Alabama (-3.5),https://polymarket.com/market/cfb-applst-sala-2026-11-27-spread-home-3pt5,,"South Alabama,Appalachian State",2026-11-27T20:00:00+00:00,2026-11-26T22:18:25+00:00,1,0
@@ -23837,7 +23837,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7288589,"Will the price of Ethereum be above $1,500 on November 30?",https://polymarket.com/market/ethereum-above-1500-on-november-30-2026,,"Yes,No",2026-11-30T17:00:00+00:00,2026-11-26T22:18:25+00:00,0,
 7288610,"Will the price of Bitcoin be above $56,000 on November 30?",https://polymarket.com/market/bitcoin-above-56k-on-november-30-2026,,"Yes,No",2026-11-30T17:00:00+00:00,2026-11-26T22:18:25+00:00,0,
 7288719,"Will Elon Musk post <40 tweets from November 26 to November 28, 2026?",https://polymarket.com/market/elon-musk-of-tweets-november-26-november-28-2026-0-39,,"Yes,No",2026-11-28T17:00:00+00:00,2026-11-26T22:18:25+00:00,1,1
-7288720,"Will Elon Musk post 40-64 tweets from November 26 to November 28, 2026?",https://polymarket.com/market/elon-musk-of-tweets-november-26-november-28-2026-40-64,,"Yes,No",2026-11-28T17:00:00+00:00,2026-11-26T22:18:25+00:00,0,
+7288720,"Will Elon Musk post 40-64 tweets from November 26 to November 28, 2026?",https://polymarket.com/market/elon-musk-of-tweets-november-26-november-28-2026-40-64,,"Yes,No",2026-11-28T17:00:00+00:00,2026-11-26T22:18:25+00:00,1,1
 7288726,"Will Elon Musk post 65-89 tweets from November 26 to November 28, 2026?",https://polymarket.com/market/elon-musk-of-tweets-november-26-november-28-2026-65-89,,"Yes,No",2026-11-28T17:00:00+00:00,2026-11-26T22:18:25+00:00,0,
 7288728,"Will Elon Musk post 90-114 tweets from November 26 to November 28, 2026?",https://polymarket.com/market/elon-musk-of-tweets-november-26-november-28-2026-90-114,,"Yes,No",2026-11-28T17:00:00+00:00,2026-11-26T22:18:25+00:00,0,
 7289565,Greece vs. Georgia,https://polymarket.com/market/bkfibaqeu-gre-geo-2026-11-26,,"Greece,Georgia",2026-12-03T18:00:00+00:00,2026-11-26T22:18:25+00:00,0,
@@ -23986,7 +23986,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7363779,Will the highest temperature in Paris be 6°C on November 28?,https://polymarket.com/market/highest-temperature-in-paris-on-november-28-2026-6c,,"Yes,No",2026-11-28T12:00:00+00:00,2026-11-27T04:23:44+00:00,0,
 7363780,Will the highest temperature in Paris be 7°C on November 28?,https://polymarket.com/market/highest-temperature-in-paris-on-november-28-2026-7c,,"Yes,No",2026-11-28T12:00:00+00:00,2026-11-27T04:23:44+00:00,0,
 7364558,Spread: Celtics (-9.5),https://polymarket.com/market/nba-atl-bos-2026-11-27-spread-home-9pt5,,"Celtics,Hawks",2026-11-28T01:00:00+00:00,2026-11-27T04:23:44+00:00,1,1
-7364961,Spread: Nuggets (-9.5),https://polymarket.com/market/nba-den-uta-2026-11-27-spread-away-9pt5,,"Nuggets,Jazz",2026-11-28T02:30:00+00:00,2026-11-27T04:23:44+00:00,0,
+7364961,Spread: Nuggets (-9.5),https://polymarket.com/market/nba-den-uta-2026-11-27-spread-away-9pt5,,"Nuggets,Jazz",2026-11-28T02:30:00+00:00,2026-11-27T04:23:44+00:00,1,0
 7365747,W75 Playford: Aoi Ito vs Emerson Jones,https://polymarket.com/market/itf-ito1-jones8-2026-11-27,,"Aoi Ito,Emerson Jones",2026-12-04T01:30:00+00:00,2026-11-27T04:23:44+00:00,0,
 7371349,Counter-Strike: M80 vs 100 Thieves - Map 2 Winner,https://polymarket.com/market/cs2-m80-100t-2026-11-27-game2,,"M80,100 Thieves",2026-11-27T17:00:00+00:00,2026-11-27T04:23:44+00:00,1,0
 7371954,Dota 2: PARIVISION vs Team Liquid (BO3) - BLAST Slam Playoffs,https://polymarket.com/market/dota2-pari-liquid-2026-11-27,,"PARIVISION,Team Liquid",2026-11-27T16:00:00+00:00,2026-11-27T04:23:44+00:00,1,1
@@ -23995,7 +23995,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7374914,Exact Score: Göztepe SK 2 - 3 Trabzonspor?,https://polymarket.com/market/tur-goz-tra-2026-11-30-exact-score-2-3,,"Yes,No",2026-11-30T16:00:00+00:00,2026-11-27T04:23:44+00:00,0,
 7375738,Dota 2: GamerLegion vs 1win (BO3) - BLAST Slam Playoffs,https://polymarket.com/market/dota2-gl-1win-2026-11-27,,"GamerLegion,1win",2026-11-27T19:30:00+00:00,2026-11-27T04:23:44+00:00,1,1
 7378719,Exact Score: Beşiktaş JK 3 - 2 Galatasaray SK?,https://polymarket.com/market/tur-bes-gal-2026-11-30-exact-score-3-2,,"Yes,No",2026-11-30T18:00:00+00:00,2026-11-27T04:23:44+00:00,0,
-7381355,Spread: Oral Roberts Golden Eagles (-2.5),https://polymarket.com/market/cbb-msrst-oral-2026-11-27-spread-home-2pt5,,"Oral Roberts Golden Eagles,Missouri State Bears",2026-11-28T01:00:00+00:00,2026-11-27T04:23:44+00:00,0,
+7381355,Spread: Oral Roberts Golden Eagles (-2.5),https://polymarket.com/market/cbb-msrst-oral-2026-11-27-spread-home-2pt5,,"Oral Roberts Golden Eagles,Missouri State Bears",2026-11-28T01:00:00+00:00,2026-11-27T04:23:44+00:00,1,0
 7381604,Exact Score: Any Other Score?,https://polymarket.com/market/por-spo-csm-2026-12-04-exact-score-any-other,,"Yes,No",2026-12-04T20:15:00+00:00,2026-11-27T04:23:44+00:00,0,
 7384766,Columbus Crew vs. Inter Miami CF: O/U 3.5,https://polymarket.com/market/mls-clb-mia-2026-11-27-total-3pt5,,"Over,Under",2026-11-28T01:00:00+00:00,2026-11-27T04:23:44+00:00,1,1
 3210904,Will Club América finish 2nd in the 2026 Liga MX Apertura?,https://polymarket.com/market/will-club-america-finish-2nd-in-the-2026-liga-mx-apertura-20260722170637346,,"Yes,No",2026-12-28T04:59:00+00:00,2026-11-27T14:04:31+00:00,0,
@@ -24021,7 +24021,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 6937544,Broncos vs. Steelers: O/U 38.5,https://polymarket.com/market/nfl-den-pit-2026-11-27-total-38pt5,,"Over,Under",2026-11-27T20:00:00+00:00,2026-11-27T14:04:31+00:00,1,1
 6976236,Will Kuomintang (KMT) win the most mayoral elections in the 2026 Taiwan local elections?,https://polymarket.com/market/will-kuomintang-kmt-win-the-most-mayoral-elections-in-the-2026-taiwan-local-elections-20261103233705423,,"Yes,No",2026-11-29T04:59:00+00:00,2026-11-27T14:04:31+00:00,0,
 6992446,Will Canada’s November 2026 unemployment rate be 6.6%?,https://polymarket.com/market/will-canadas-november-2026-unemployment-rate-be-6pt6,,"Yes,No",2026-12-04T13:30:00+00:00,2026-11-27T14:04:31+00:00,0,
-7006463,Idaho Vandals vs. Washington State Cougars,https://polymarket.com/market/cbb-idaho-washst-2026-11-27,,"Idaho Vandals,Washington State Cougars",2026-11-28T01:00:00+00:00,2026-11-27T14:04:31+00:00,0,
+7006463,Idaho Vandals vs. Washington State Cougars,https://polymarket.com/market/cbb-idaho-washst-2026-11-27,,"Idaho Vandals,Washington State Cougars",2026-11-28T01:00:00+00:00,2026-11-27T14:04:31+00:00,1,1
 7025596,Buffalo vs. Akron: O/U 49.5,https://polymarket.com/market/cfb-buf-akron-2026-11-27-total-49pt5,,"Over,Under",2026-11-27T17:00:00+00:00,2026-11-27T14:04:31+00:00,1,1
 7025638,Spread: Ole Miss (-16.5),https://polymarket.com/market/cfb-mspst-miss-2026-11-27-spread-home-16pt5,,"Ole Miss,Mississippi State",2026-11-27T17:00:00+00:00,2026-11-27T14:04:31+00:00,1,0
 7025662,Nebraska vs. Iowa,https://polymarket.com/market/cfb-nebr-iowa-2026-11-27,,"Nebraska,Iowa",2026-11-27T17:00:00+00:00,2026-11-27T14:04:31+00:00,1,1
@@ -24030,7 +24030,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7025847,Spread: Memphis (-17.5),https://polymarket.com/market/cfb-templ-mphs-2026-11-27-spread-home-17pt5,,"Memphis,Temple",2026-11-27T20:30:00+00:00,2026-11-27T14:04:31+00:00,1,1
 7050062,Minnesota vs. Wisconsin,https://polymarket.com/market/cfb-minnst-wisc-2026-11-27,,"Minnesota,Wisconsin",2026-11-28T00:30:00+00:00,2026-11-27T14:04:31+00:00,1,1
 7050086,Spread: Wisconsin (-8.5),https://polymarket.com/market/cfb-minnst-wisc-2026-11-27-spread-home-8pt5,,"Wisconsin,Minnesota",2026-11-28T00:30:00+00:00,2026-11-27T14:04:31+00:00,1,0
-7050169,West Virginia vs. Utah: O/U 67.5,https://polymarket.com/market/cfb-wvir-utah-2026-11-27-total-67pt5,,"Over,Under",2026-11-28T02:00:00+00:00,2026-11-27T14:04:31+00:00,0,
+7050169,West Virginia vs. Utah: O/U 67.5,https://polymarket.com/market/cfb-wvir-utah-2026-11-27-total-67pt5,,"Over,Under",2026-11-28T02:00:00+00:00,2026-11-27T14:04:31+00:00,1,0
 7050642,Georgia Tech vs. Georgia,https://polymarket.com/market/cfb-gtech-ga-2026-11-28,,"Georgia Tech,Georgia",2026-11-28T20:30:00+00:00,2026-11-27T14:04:31+00:00,0,
 7052231,Spread: UConn (-5.5),https://polymarket.com/market/cfb-uconn-wyom-2026-11-28-spread-away-5pt5,,"UConn,Wyoming",2026-11-28T17:00:00+00:00,2026-11-27T14:04:31+00:00,0,
 7052308,Tulane vs. South Florida: O/U 43.5,https://polymarket.com/market/cfb-tulane-sfl-2026-11-28-total-43pt5,,"Over,Under",2026-11-28T20:30:00+00:00,2026-11-27T14:04:31+00:00,0,
@@ -24073,7 +24073,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7249678,VVV Venlo vs. RKC Waalwijk: Draw at halftime?,https://polymarket.com/market/ned2-ven-waa-2026-11-27-halftime-result-draw,,"Yes,No",2026-11-27T19:00:00+00:00,2026-11-27T14:04:31+00:00,0,
 7249680,Exact Score: VVV Venlo 0 - 0 RKC Waalwijk?,https://polymarket.com/market/ned2-ven-waa-2026-11-27-exact-score-0-0,,"Yes,No",2026-11-27T19:00:00+00:00,2026-11-27T14:04:31+00:00,0,
 7263787,Will Oud-Heverlee Leuven win on 2026-11-27?,https://polymarket.com/market/bel1-ohl-kor-2026-11-27-ohl,,"Yes,No",2026-11-27T19:45:00+00:00,2026-11-27T14:04:31+00:00,1,1
-7271348,Spread: Utah (-24.5),https://polymarket.com/market/cfb-wvir-utah-2026-11-27-spread-home-24pt5,,"Utah,West Virginia",2026-11-28T02:00:00+00:00,2026-11-27T14:04:31+00:00,0,
+7271348,Spread: Utah (-24.5),https://polymarket.com/market/cfb-wvir-utah-2026-11-27-spread-home-24pt5,,"Utah,West Virginia",2026-11-28T02:00:00+00:00,2026-11-27T14:04:31+00:00,1,1
 7279466,Will Solana reach $80 November 23-29?,https://polymarket.com/market/will-solana-reach-80-november-23-29-2026,,"Yes,No",2026-11-30T05:00:00+00:00,2026-11-27T14:04:31+00:00,0,
 7288733,"Will Elon Musk post 115-139 tweets from November 26 to November 28, 2026?",https://polymarket.com/market/elon-musk-of-tweets-november-26-november-28-2026-115-139,,"Yes,No",2026-11-28T17:00:00+00:00,2026-11-27T14:04:31+00:00,0,
 7288738,"Will Elon Musk post 165-189 tweets from November 26 to November 28, 2026?",https://polymarket.com/market/elon-musk-of-tweets-november-26-november-28-2026-165-189,,"Yes,No",2026-11-28T17:00:00+00:00,2026-11-27T14:04:31+00:00,0,
@@ -24104,7 +24104,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7304619,FC Dordrecht vs. Vitesse Arnhem: O/U 0.5,https://polymarket.com/market/ned2-dor-vit-2026-11-27-total-0pt5,,"Over,Under",2026-11-27T19:00:00+00:00,2026-11-27T14:04:31+00:00,0,
 7304623,FC Dordrecht vs. Vitesse Arnhem: O/U 4.5,https://polymarket.com/market/ned2-dor-vit-2026-11-27-total-4pt5,,"Over,Under",2026-11-27T19:00:00+00:00,2026-11-27T14:04:31+00:00,0,
 7305113,FC Dordrecht vs. Vitesse Arnhem: Draw at halftime?,https://polymarket.com/market/ned2-dor-vit-2026-11-27-halftime-result-draw,,"Yes,No",2026-11-27T19:00:00+00:00,2026-11-27T14:04:31+00:00,0,
-7307530,CS Herediano vs. Escorpiones de Belén: O/U 3.5,https://polymarket.com/market/fpd-her-esc-2026-11-27-total-3pt5,,"Over,Under",2026-11-28T02:00:00+00:00,2026-11-27T14:04:31+00:00,0,
+7307530,CS Herediano vs. Escorpiones de Belén: O/U 3.5,https://polymarket.com/market/fpd-her-esc-2026-11-27-total-3pt5,,"Over,Under",2026-11-28T02:00:00+00:00,2026-11-27T14:04:31+00:00,1,1
 7308930,Counter-Strike: Bebop vs Spirit Academy Green - Map 1 Winner,https://polymarket.com/market/cs2-bbp-spi-2026-11-27-game1,,"Bebop,Spirit Academy Green",2026-11-27T17:40:00+00:00,2026-11-27T14:04:31+00:00,0,
 7308931,Counter-Strike: Bebop vs Spirit Academy Green - Map 2 Winner,https://polymarket.com/market/cs2-bbp-spi-2026-11-27-game2,,"Bebop,Spirit Academy Green",2026-11-27T17:40:00+00:00,2026-11-27T14:04:31+00:00,0,
 7308932,Counter-Strike: Bebop vs Spirit Academy Green (BO3) - European Pro League Series 11 Closed Qualifier Group A,https://polymarket.com/market/cs2-bbp-spi-2026-11-27,,"Bebop,Spirit Academy Green",2026-11-27T17:40:00+00:00,2026-11-27T14:04:31+00:00,0,
@@ -24112,7 +24112,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7308937,Counter-Strike: ex-Copenhagen Wolves vs The Chosen Few (BO3) - United21 Group A,https://polymarket.com/market/cs2-copenh1-tcf-2026-11-27,,"ex-Copenhagen Wolves,The Chosen Few",2026-11-27T17:40:00+00:00,2026-11-27T14:04:31+00:00,0,
 7309338,Syria vs. Philippines,https://polymarket.com/market/bkfibaqas-syr-phi-2026-11-27,,"Syria,Philippines",2026-12-04T12:00:00+00:00,2026-11-27T14:04:31+00:00,0,
 7310350,Fluminense FC vs. Cruzeiro EC: O/U 2.5,https://polymarket.com/market/bra-flu-cru-2026-11-27-total-2pt5,,"Over,Under",2026-11-27T23:00:00+00:00,2026-11-27T14:04:31+00:00,1,1
-7310533,Millonarios FC vs. América de Cali: O/U 2.5,https://polymarket.com/market/col1-mif-ad1-2026-11-27-total-2pt5,,"Over,Under",2026-11-28T01:40:00+00:00,2026-11-27T14:04:31+00:00,0,
+7310533,Millonarios FC vs. América de Cali: O/U 2.5,https://polymarket.com/market/col1-mif-ad1-2026-11-27-total-2pt5,,"Over,Under",2026-11-28T01:40:00+00:00,2026-11-27T14:04:31+00:00,1,1
 7311159,Vila Nova FC vs. AC Goianiense: O/U 2.5,https://polymarket.com/market/bra2-vln-acg-2026-11-27-total-2pt5,,"Over,Under",2026-11-27T23:00:00+00:00,2026-11-27T14:04:31+00:00,1,1
 7312016,Alanyaspor vs. Konyaspor: O/U 1.5,https://polymarket.com/market/tur-ala-kon-2026-11-27-total-1pt5,,"Over,Under",2026-11-27T17:00:00+00:00,2026-11-27T14:04:31+00:00,1,0
 7312285,Exact Score: Any Other Score?,https://polymarket.com/market/itsb-emp-ver-2026-11-28-exact-score-any-other,,"Yes,No",2026-11-28T14:00:00+00:00,2026-11-27T14:04:31+00:00,0,
@@ -24157,7 +24157,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7364041,Will the highest temperature in Busan be 13°C on November 28?,https://polymarket.com/market/highest-temperature-in-busan-on-november-28-2026-13c,,"Yes,No",2026-11-28T12:00:00+00:00,2026-11-27T14:04:31+00:00,0,
 7364291,Will the lowest temperature in Hong Kong be 19°C on November 28?,https://polymarket.com/market/lowest-temperature-in-hong-kong-on-november-28-2026-19c,,"Yes,No",2026-11-28T12:00:00+00:00,2026-11-27T14:04:31+00:00,0,
 7364294,Will the lowest temperature in Hong Kong be 20°C on November 28?,https://polymarket.com/market/lowest-temperature-in-hong-kong-on-november-28-2026-20c,,"Yes,No",2026-11-28T12:00:00+00:00,2026-11-27T14:04:31+00:00,0,
-7364963,Spread: Nuggets (-10.5),https://polymarket.com/market/nba-den-uta-2026-11-27-spread-away-10pt5,,"Nuggets,Jazz",2026-11-28T02:30:00+00:00,2026-11-27T14:04:31+00:00,0,
+7364963,Spread: Nuggets (-10.5),https://polymarket.com/market/nba-den-uta-2026-11-27-spread-away-10pt5,,"Nuggets,Jazz",2026-11-28T02:30:00+00:00,2026-11-27T14:04:31+00:00,1,0
 7365304,Will the highest temperature in Miami be between 74-75°F on November 28?,https://polymarket.com/market/highest-temperature-in-miami-on-november-28-2026-74-75f,,"Yes,No",2026-11-28T12:00:00+00:00,2026-11-27T14:04:31+00:00,0,
 7366589,Hersonissos 4: Gilles Arnaud Bailly vs Benjamin Pietri,https://polymarket.com/market/atp-bailly-pietri-2026-11-27,,"Gilles Arnaud Bailly,Benjamin Pietri",2026-12-04T08:00:00+00:00,2026-11-27T14:04:31+00:00,1,0
 7368142,Monastir 2: Federico Bondioli vs Semen Pankin,https://polymarket.com/market/atp-bondiol-pankin-2026-11-27,,"Federico Bondioli,Semen Pankin",2026-12-04T10:00:00+00:00,2026-11-27T14:04:31+00:00,1,1
@@ -24174,10 +24174,10 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7375143,Spread: Pistons (-10.5),https://polymarket.com/market/nba-mil-det-2026-11-27-spread-home-10pt5,,"Pistons,Bucks",2026-11-28T00:30:00+00:00,2026-11-27T14:04:31+00:00,1,0
 7375144,Spread: Raptors (-8.5),https://polymarket.com/market/nba-bkn-tor-2026-11-27-spread-home-8pt5,,"Raptors,Nets",2026-11-28T00:30:00+00:00,2026-11-27T14:04:31+00:00,1,0
 7375145,Spread: Timberwolves (-3.5),https://polymarket.com/market/nba-mem-min-2026-11-27-spread-home-3pt5,,"Timberwolves,Grizzlies",2026-11-28T01:30:00+00:00,2026-11-27T14:04:31+00:00,1,1
-7375147,Spread: Clippers (-3.5),https://polymarket.com/market/nba-nop-lac-2026-11-27-spread-home-3pt5,,"Clippers,Pelicans",2026-11-28T02:30:00+00:00,2026-11-27T14:04:31+00:00,0,
+7375147,Spread: Clippers (-3.5),https://polymarket.com/market/nba-nop-lac-2026-11-27-spread-home-3pt5,,"Clippers,Pelicans",2026-11-28T02:30:00+00:00,2026-11-27T14:04:31+00:00,1,1
 7375156,Spread: Raptors (-7.5),https://polymarket.com/market/nba-bkn-tor-2026-11-27-spread-home-7pt5,,"Raptors,Nets",2026-11-28T00:30:00+00:00,2026-11-27T14:04:31+00:00,1,0
 7375169,Spread: Timberwolves (-4.5),https://polymarket.com/market/nba-mem-min-2026-11-27-spread-home-4pt5,,"Timberwolves,Grizzlies",2026-11-28T01:30:00+00:00,2026-11-27T14:04:31+00:00,1,1
-7375172,Spread: Trail Blazers (-9.5),https://polymarket.com/market/nba-gsw-por-2026-11-27-spread-home-9pt5,,"Trail Blazers,Warriors",2026-11-28T02:30:00+00:00,2026-11-27T14:04:31+00:00,0,
+7375172,Spread: Trail Blazers (-9.5),https://polymarket.com/market/nba-gsw-por-2026-11-27-spread-home-9pt5,,"Trail Blazers,Warriors",2026-11-28T02:30:00+00:00,2026-11-27T14:04:31+00:00,1,0
 7375179,Spread: Pistons (-8.5),https://polymarket.com/market/nba-mil-det-2026-11-27-spread-home-8pt5,,"Pistons,Bucks",2026-11-28T00:30:00+00:00,2026-11-27T14:04:31+00:00,1,0
 7375548,"Will Bitcoin dip to $60,000 November 23-29?",https://polymarket.com/market/will-bitcoin-dip-to-60k-november-23-29-2026-from-november-26,,"Yes,No",2026-11-30T05:00:00+00:00,2026-11-27T14:04:31+00:00,1,0
 7375717,W50 Ortisei: Clara Vlasselaer vs Ekaterina Perelygina,https://polymarket.com/market/itf-vlasse1-perely1-2026-11-27,,"Clara Vlasselaer,Ekaterina Perelygina",2026-12-04T11:00:00+00:00,2026-11-27T14:04:31+00:00,0,
@@ -24201,23 +24201,23 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7384991,Valorant: Enterprise Esports vs CGN Esports (BO3) - VCT EMEA Kickoff: Europe - Qualifier Swiss Stage,https://polymarket.com/market/val-ep1-cgn-2026-11-27,,"Enterprise Esports,CGN Esports",2026-11-27T22:00:00+00:00,2026-11-27T14:04:31+00:00,1,1
 7385003,Valorant: Joblife vs NAVI Junior (BO3) - VCT EMEA Kickoff: Europe - Qualifier Swiss Stage,https://polymarket.com/market/val-jl-navij-2026-11-27,,"Joblife,NAVI Junior",2026-11-28T00:30:00+00:00,2026-11-27T14:04:31+00:00,1,1
 7385015,Valorant: xXxMasterProMegaTeamxXx vs Pixel Lumina (BO3) - VCT EMEA Kickoff: Europe - Qualifier Swiss Stage,https://polymarket.com/market/val-xxxmas-pl-2026-11-27,,"xXxMasterProMegaTeamxXx,Pixel Lumina",2026-11-28T00:30:00+00:00,2026-11-27T14:04:31+00:00,1,1
-7386259,Real Salt Lake vs. Vancouver Whitecaps FC: O/U 3.5,https://polymarket.com/market/mls-rsl-vwh-2026-11-27-total-3pt5,,"Over,Under",2026-11-28T03:00:00+00:00,2026-11-27T14:04:31+00:00,0,
+7386259,Real Salt Lake vs. Vancouver Whitecaps FC: O/U 3.5,https://polymarket.com/market/mls-rsl-vwh-2026-11-27-total-3pt5,,"Over,Under",2026-11-28T03:00:00+00:00,2026-11-27T14:04:31+00:00,1,1
 7386780,"Will Bitcoin reach $69,000 on November 27?",https://polymarket.com/market/will-bitcoin-reach-69k-on-november-27-2026,,"Yes,No",2026-11-28T05:00:00+00:00,2026-11-27T14:04:31+00:00,0,
 7386781,"Will Bitcoin reach $68,000 on November 27?",https://polymarket.com/market/will-bitcoin-reach-68k-on-november-27-2026,,"Yes,No",2026-11-28T05:00:00+00:00,2026-11-27T14:04:31+00:00,0,
 7386782,"Will Bitcoin reach $67,000 on November 27?",https://polymarket.com/market/will-bitcoin-reach-67k-on-november-27-2026,,"Yes,No",2026-11-28T05:00:00+00:00,2026-11-27T14:04:31+00:00,0,
 7386783,"Will Bitcoin reach $66,000 on November 27?",https://polymarket.com/market/will-bitcoin-reach-66k-on-november-27-2026,,"Yes,No",2026-11-28T05:00:00+00:00,2026-11-27T14:04:31+00:00,0,
 7386784,"Will Bitcoin reach $65,000 on November 27?",https://polymarket.com/market/will-bitcoin-reach-65k-on-november-27-2026,,"Yes,No",2026-11-28T05:00:00+00:00,2026-11-27T14:04:31+00:00,0,
-7386785,"Will Bitcoin reach $64,000 on November 27?",https://polymarket.com/market/will-bitcoin-reach-64k-on-november-27-2026,,"Yes,No",2026-11-28T05:00:00+00:00,2026-11-27T14:04:31+00:00,0,
-7386786,"Will Bitcoin reach $63,000 on November 27?",https://polymarket.com/market/will-bitcoin-reach-63k-on-november-27-2026,,"Yes,No",2026-11-28T05:00:00+00:00,2026-11-27T14:04:31+00:00,0,
+7386785,"Will Bitcoin reach $64,000 on November 27?",https://polymarket.com/market/will-bitcoin-reach-64k-on-november-27-2026,,"Yes,No",2026-11-28T05:00:00+00:00,2026-11-27T14:04:31+00:00,1,1
+7386786,"Will Bitcoin reach $63,000 on November 27?",https://polymarket.com/market/will-bitcoin-reach-63k-on-november-27-2026,,"Yes,No",2026-11-28T05:00:00+00:00,2026-11-27T14:04:31+00:00,1,1
 7386788,"Will Bitcoin dip to $61,000 on November 27?",https://polymarket.com/market/will-bitcoin-dip-to-61k-on-november-27-2026,,"Yes,No",2026-11-28T05:00:00+00:00,2026-11-27T14:04:31+00:00,1,0
 7386789,"Will Bitcoin dip to $60,000 on November 27?",https://polymarket.com/market/will-bitcoin-dip-to-60k-on-november-27-2026,,"Yes,No",2026-11-28T05:00:00+00:00,2026-11-27T14:04:31+00:00,1,0
 7386790,"Will Bitcoin dip to $59,000 on November 27?",https://polymarket.com/market/will-bitcoin-dip-to-59k-on-november-27-2026,,"Yes,No",2026-11-28T05:00:00+00:00,2026-11-27T14:04:31+00:00,1,0
-7386791,"Will Bitcoin dip to $58,000 on November 27?",https://polymarket.com/market/will-bitcoin-dip-to-58k-on-november-27-2026,,"Yes,No",2026-11-28T05:00:00+00:00,2026-11-27T14:04:31+00:00,0,
+7386791,"Will Bitcoin dip to $58,000 on November 27?",https://polymarket.com/market/will-bitcoin-dip-to-58k-on-november-27-2026,,"Yes,No",2026-11-28T05:00:00+00:00,2026-11-27T14:04:31+00:00,1,1
 7386792,"Will Bitcoin dip to $57,000 on November 27?",https://polymarket.com/market/will-bitcoin-dip-to-57k-on-november-27-2026,,"Yes,No",2026-11-28T05:00:00+00:00,2026-11-27T14:04:31+00:00,0,
 7386793,"Will Bitcoin dip to $56,000 on November 27?",https://polymarket.com/market/will-bitcoin-dip-to-56k-on-november-27-2026,,"Yes,No",2026-11-28T05:00:00+00:00,2026-11-27T14:04:31+00:00,0,
 7386794,"Will Bitcoin dip to $55,000 on November 27?",https://polymarket.com/market/will-bitcoin-dip-to-55k-on-november-27-2026,,"Yes,No",2026-11-28T05:00:00+00:00,2026-11-27T14:04:31+00:00,0,
-7386800,"Will Ethereum reach $1,850 on November 27?",https://polymarket.com/market/will-ethereum-reach-1850-on-november-27-2026,,"Yes,No",2026-11-28T05:00:00+00:00,2026-11-27T14:04:31+00:00,0,
-7386805,"Will Ethereum dip to $1,600 on November 27?",https://polymarket.com/market/will-ethereum-dip-to-1600-on-november-27-2026,,"Yes,No",2026-11-28T05:00:00+00:00,2026-11-27T14:04:31+00:00,0,
+7386800,"Will Ethereum reach $1,850 on November 27?",https://polymarket.com/market/will-ethereum-reach-1850-on-november-27-2026,,"Yes,No",2026-11-28T05:00:00+00:00,2026-11-27T14:04:31+00:00,1,1
+7386805,"Will Ethereum dip to $1,600 on November 27?",https://polymarket.com/market/will-ethereum-dip-to-1600-on-november-27-2026,,"Yes,No",2026-11-28T05:00:00+00:00,2026-11-27T14:04:31+00:00,1,1
 7386806,"Will Ethereum dip to $1,550 on November 27?",https://polymarket.com/market/will-ethereum-dip-to-1550-on-november-27-2026,,"Yes,No",2026-11-28T05:00:00+00:00,2026-11-27T14:04:31+00:00,0,
 5166840,"Will the Ornn H100 Index be between $3.00 and $3.25 on November 30, 2026?",https://polymarket.com/market/will-the-ornn-h100-index-be-between-3pt00-and-3pt25-on-november-30-2026,,"Yes,No",2026-12-01T04:59:00+00:00,2026-11-27T22:41:44+00:00,0,
 5167095,Will Anthropic’s valuation be between $1.00T and $1.25T at the end of November 2026?,https://polymarket.com/market/will-anthropics-valuation-be-between-1pt00t-and-1pt25t-at-the-end-of-november-2026,,"Yes,No",2026-12-01T04:59:00+00:00,2026-11-27T22:41:44+00:00,0,
@@ -24241,13 +24241,13 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 6991594,Will China’s CPI increase by between 0.5% and 0.6% over the 12 month period ending in November 2026?,https://polymarket.com/market/will-chinas-cpi-increase-by-between-0pt5-and-0pt6-over-the-12-month-period-ending-in-november-2026,,"Yes,No",2026-12-09T01:30:00+00:00,2026-11-27T22:41:44+00:00,0,
 7001287,Will November 2026 CPI MoM be 0.0%?,https://polymarket.com/market/will-november-2026-cpi-mom-be-0pt0,,"Yes,No",2026-12-11T04:59:00+00:00,2026-11-27T22:41:44+00:00,0,
 7004030,Will annual inflation be 3.4% in November?,https://polymarket.com/market/will-annual-inflation-be-3pt4-in-november,,"Yes,No",2026-12-10T13:30:00+00:00,2026-11-27T22:41:44+00:00,0,
-7006441,Wichita State Shockers vs. Kentucky Wildcats,https://polymarket.com/market/cbb-wichst-uk-2026-11-27,,"Wichita State Shockers,Kentucky Wildcats",2026-11-28T02:00:00+00:00,2026-11-27T22:41:44+00:00,0,
+7006441,Wichita State Shockers vs. Kentucky Wildcats,https://polymarket.com/market/cbb-wichst-uk-2026-11-27,,"Wichita State Shockers,Kentucky Wildcats",2026-11-28T02:00:00+00:00,2026-11-27T22:41:44+00:00,1,0
 7050019,Spread: Texas (-6.5),https://polymarket.com/market/cfb-tx-txam-2026-11-27-spread-away-6pt5,,"Texas,Texas A&M",2026-11-28T00:30:00+00:00,2026-11-27T22:41:44+00:00,1,0
 7050043,Texas vs. Texas A&M: O/U 39.5,https://polymarket.com/market/cfb-tx-txam-2026-11-27-total-39pt5,,"Over,Under",2026-11-28T00:30:00+00:00,2026-11-27T22:41:44+00:00,1,1
 7050044,Texas vs. Texas A&M: O/U 41.5,https://polymarket.com/market/cfb-tx-txam-2026-11-27-total-41pt5,,"Over,Under",2026-11-28T00:30:00+00:00,2026-11-27T22:41:44+00:00,1,1
 7050087,Spread: Wisconsin (-10.5),https://polymarket.com/market/cfb-minnst-wisc-2026-11-27-spread-home-10pt5,,"Wisconsin,Minnesota",2026-11-28T00:30:00+00:00,2026-11-27T22:41:44+00:00,1,0
-7050114,West Virginia vs. Utah,https://polymarket.com/market/cfb-wvir-utah-2026-11-27,,"West Virginia,Utah",2026-11-28T02:00:00+00:00,2026-11-27T22:41:44+00:00,0,
-7050167,West Virginia vs. Utah: O/U 63.5,https://polymarket.com/market/cfb-wvir-utah-2026-11-27-total-63pt5,,"Over,Under",2026-11-28T02:00:00+00:00,2026-11-27T22:41:44+00:00,0,
+7050114,West Virginia vs. Utah,https://polymarket.com/market/cfb-wvir-utah-2026-11-27,,"West Virginia,Utah",2026-11-28T02:00:00+00:00,2026-11-27T22:41:44+00:00,1,1
+7050167,West Virginia vs. Utah: O/U 63.5,https://polymarket.com/market/cfb-wvir-utah-2026-11-27-total-63pt5,,"Over,Under",2026-11-28T02:00:00+00:00,2026-11-27T22:41:44+00:00,1,0
 7050404,Spread: Old Dominion (-6.5),https://polymarket.com/market/cfb-soumis-old-2026-11-28-spread-home-6pt5,,"Old Dominion,Southern Miss",2026-11-28T18:00:00+00:00,2026-11-27T22:41:44+00:00,0,
 7050420,Southern Miss vs. Old Dominion: O/U 49.5,https://polymarket.com/market/cfb-soumis-old-2026-11-28-total-49pt5,,"Over,Under",2026-11-28T18:00:00+00:00,2026-11-27T22:41:44+00:00,0,
 7050867,Spread: Louisiana (-4.5),https://polymarket.com/market/cfb-loulaf-gast-2026-11-28-spread-away-4pt5,,"Louisiana,Georgia State",2026-11-28T19:00:00+00:00,2026-11-27T22:41:44+00:00,0,
@@ -24325,13 +24325,13 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7363050,Spread: Knicks (-2.5),https://polymarket.com/market/nba-mia-nyk-2026-11-27-spread-home-2pt5,,"Knicks,Heat",2026-11-28T00:00:00+00:00,2026-11-27T22:41:44+00:00,1,1
 7363058,Spread: Knicks (-1.5),https://polymarket.com/market/nba-mia-nyk-2026-11-27-spread-home-1pt5,,"Knicks,Heat",2026-11-28T00:00:00+00:00,2026-11-27T22:41:44+00:00,1,1
 7363066,Spread: Knicks (-8.5),https://polymarket.com/market/nba-mia-nyk-2026-11-27-spread-home-8pt5,,"Knicks,Heat",2026-11-28T00:00:00+00:00,2026-11-27T22:41:44+00:00,1,1
-7363140,Spread: Spurs (-6.5),https://polymarket.com/market/nba-lal-sas-2026-11-27-spread-home-6pt5,,"Spurs,Lakers",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,0,
-7363141,Lakers vs. Spurs: O/U 226.5,https://polymarket.com/market/nba-lal-sas-2026-11-27-total-226pt5,,"Over,Under",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,0,
-7363151,Spread: Spurs (-5.5),https://polymarket.com/market/nba-lal-sas-2026-11-27-spread-home-5pt5,,"Spurs,Lakers",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,0,
-7363163,Spread: Spurs (-7.5),https://polymarket.com/market/nba-lal-sas-2026-11-27-spread-home-7pt5,,"Spurs,Lakers",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,0,
+7363140,Spread: Spurs (-6.5),https://polymarket.com/market/nba-lal-sas-2026-11-27-spread-home-6pt5,,"Spurs,Lakers",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,1,1
+7363141,Lakers vs. Spurs: O/U 226.5,https://polymarket.com/market/nba-lal-sas-2026-11-27-total-226pt5,,"Over,Under",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,1,1
+7363151,Spread: Spurs (-5.5),https://polymarket.com/market/nba-lal-sas-2026-11-27-spread-home-5pt5,,"Spurs,Lakers",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,1,1
+7363163,Spread: Spurs (-7.5),https://polymarket.com/market/nba-lal-sas-2026-11-27-spread-home-7pt5,,"Spurs,Lakers",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,1,1
 7363777,Will the highest temperature in Paris be 4°C on November 28?,https://polymarket.com/market/highest-temperature-in-paris-on-november-28-2026-4c,,"Yes,No",2026-11-28T12:00:00+00:00,2026-11-27T22:41:44+00:00,0,
 7363790,Will the highest temperature in Seoul (Incheon) be 12°C on November 28?,https://polymarket.com/market/highest-temperature-in-seoul-on-november-28-2026-12c,,"Yes,No",2026-11-28T12:00:00+00:00,2026-11-27T22:41:44+00:00,0,
-7363809,Will the highest temperature in Wellington be 21°C on November 28?,https://polymarket.com/market/highest-temperature-in-wellington-on-november-28-2026-21c,,"Yes,No",2026-11-28T12:00:00+00:00,2026-11-27T22:41:44+00:00,0,
+7363809,Will the highest temperature in Wellington be 21°C on November 28?,https://polymarket.com/market/highest-temperature-in-wellington-on-november-28-2026-21c,,"Yes,No",2026-11-28T12:00:00+00:00,2026-11-27T22:41:44+00:00,1,0
 7363858,Will the highest temperature in Tokyo be 20°C on November 28?,https://polymarket.com/market/highest-temperature-in-tokyo-on-november-28-2026-20c,,"Yes,No",2026-11-28T12:00:00+00:00,2026-11-27T22:41:44+00:00,0,
 7363950,Will the highest temperature in Beijing be 11°C on November 28?,https://polymarket.com/market/highest-temperature-in-beijing-on-november-28-2026-11c,,"Yes,No",2026-11-28T12:00:00+00:00,2026-11-27T22:41:44+00:00,0,
 7364042,Will the highest temperature in Busan be 14°C on November 28?,https://polymarket.com/market/highest-temperature-in-busan-on-november-28-2026-14c,,"Yes,No",2026-11-28T12:00:00+00:00,2026-11-27T22:41:44+00:00,0,
@@ -24343,39 +24343,39 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7364579,Spread: Celtics (-7.5),https://polymarket.com/market/nba-atl-bos-2026-11-27-spread-home-7pt5,,"Celtics,Hawks",2026-11-28T01:00:00+00:00,2026-11-27T22:41:44+00:00,1,1
 7364581,76ers vs. Pacers: O/U 230.5,https://polymarket.com/market/nba-phi-ind-2026-11-27-total-230pt5,,"Over,Under",2026-11-28T00:30:00+00:00,2026-11-27T22:41:44+00:00,1,1
 7364584,Spread: 76ers (-1.5),https://polymarket.com/market/nba-phi-ind-2026-11-27-spread-away-1pt5,,"76ers,Pacers",2026-11-28T00:30:00+00:00,2026-11-27T22:41:44+00:00,1,0
-7364966,Nuggets vs. Jazz: O/U 230.5,https://polymarket.com/market/nba-den-uta-2026-11-27-total-230pt5,,"Over,Under",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,0,
-7364970,Nuggets vs. Jazz: O/U 232.5,https://polymarket.com/market/nba-den-uta-2026-11-27-total-232pt5,,"Over,Under",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,0,
+7364966,Nuggets vs. Jazz: O/U 230.5,https://polymarket.com/market/nba-den-uta-2026-11-27-total-230pt5,,"Over,Under",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,1,1
+7364970,Nuggets vs. Jazz: O/U 232.5,https://polymarket.com/market/nba-den-uta-2026-11-27-total-232pt5,,"Over,Under",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,1,1
 7366772,Will the highest temperature in Buenos Aires be 34°C on November 28?,https://polymarket.com/market/highest-temperature-in-buenos-aires-on-november-28-2026-34c,,"Yes,No",2026-11-28T12:00:00+00:00,2026-11-27T22:41:44+00:00,0,
 7372475,Bitcoin Up or Down on November 28?,https://polymarket.com/market/btc-updown-1d-1795798800,,"Up,Down",2026-11-28T17:00:00+00:00,2026-11-27T22:41:44+00:00,0,
 7375051,Will Palantir Technologies Inc. (PLTR) hit (LOW) $162 in November?,https://polymarket.com/market/will-pltr-dip-to-162-in-november-2026-from-november-26,,"Yes,No",2026-12-01T04:59:59.999000+00:00,2026-11-27T22:41:44+00:00,0,
 7375061,Will SpaceX (SPCX) hit (LOW) $125 in November?,https://polymarket.com/market/will-spcx-dip-to-125-in-november-2026-from-november-26,,"Yes,No",2026-12-01T04:59:59.999000+00:00,2026-11-27T22:41:44+00:00,0,
-7375146,Spread: Suns (-2.5),https://polymarket.com/market/nba-dal-phx-2026-11-27-spread-home-2pt5,,"Suns,Mavericks",2026-11-28T02:00:00+00:00,2026-11-27T22:41:44+00:00,0,
-7375148,Spread: Trail Blazers (-8.5),https://polymarket.com/market/nba-gsw-por-2026-11-27-spread-home-8pt5,,"Trail Blazers,Warriors",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,0,
+7375146,Spread: Suns (-2.5),https://polymarket.com/market/nba-dal-phx-2026-11-27-spread-home-2pt5,,"Suns,Mavericks",2026-11-28T02:00:00+00:00,2026-11-27T22:41:44+00:00,1,1
+7375148,Spread: Trail Blazers (-8.5),https://polymarket.com/market/nba-gsw-por-2026-11-27-spread-home-8pt5,,"Trail Blazers,Warriors",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,1,0
 7375150,Nets vs. Raptors: O/U 220.5,https://polymarket.com/market/nba-bkn-tor-2026-11-27-total-220pt5,,"Over,Under",2026-11-28T00:30:00+00:00,2026-11-27T22:41:44+00:00,1,0
 7375151,Grizzlies vs. Timberwolves: O/U 223.5,https://polymarket.com/market/nba-mem-min-2026-11-27-total-223pt5,,"Over,Under",2026-11-28T01:30:00+00:00,2026-11-27T22:41:44+00:00,1,1
-7375154,Warriors vs. Trail Blazers: O/U 221.5,https://polymarket.com/market/nba-gsw-por-2026-11-27-total-221pt5,,"Over,Under",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,0,
+7375154,Warriors vs. Trail Blazers: O/U 221.5,https://polymarket.com/market/nba-gsw-por-2026-11-27-total-221pt5,,"Over,Under",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,1,1
 7375157,Spread: Timberwolves (-2.5),https://polymarket.com/market/nba-mem-min-2026-11-27-spread-home-2pt5,,"Timberwolves,Grizzlies",2026-11-28T01:30:00+00:00,2026-11-27T22:41:44+00:00,1,1
-7375158,Spread: Suns (-1.5),https://polymarket.com/market/nba-dal-phx-2026-11-27-spread-home-1pt5,,"Suns,Mavericks",2026-11-28T02:00:00+00:00,2026-11-27T22:41:44+00:00,0,
-7375160,Spread: Trail Blazers (-7.5),https://polymarket.com/market/nba-gsw-por-2026-11-27-spread-home-7pt5,,"Trail Blazers,Warriors",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,0,
+7375158,Spread: Suns (-1.5),https://polymarket.com/market/nba-dal-phx-2026-11-27-spread-home-1pt5,,"Suns,Mavericks",2026-11-28T02:00:00+00:00,2026-11-27T22:41:44+00:00,1,1
+7375160,Spread: Trail Blazers (-7.5),https://polymarket.com/market/nba-gsw-por-2026-11-27-spread-home-7pt5,,"Trail Blazers,Warriors",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,1,0
 7375162,Nets vs. Raptors: O/U 218.5,https://polymarket.com/market/nba-bkn-tor-2026-11-27-total-218pt5,,"Over,Under",2026-11-28T00:30:00+00:00,2026-11-27T22:41:44+00:00,1,0
 7375163,Grizzlies vs. Timberwolves: O/U 221.5,https://polymarket.com/market/nba-mem-min-2026-11-27-total-221pt5,,"Over,Under",2026-11-28T01:30:00+00:00,2026-11-27T22:41:44+00:00,1,0
-7375166,Warriors vs. Trail Blazers: O/U 219.5,https://polymarket.com/market/nba-gsw-por-2026-11-27-total-219pt5,,"Over,Under",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,0,
+7375166,Warriors vs. Trail Blazers: O/U 219.5,https://polymarket.com/market/nba-gsw-por-2026-11-27-total-219pt5,,"Over,Under",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,1,1
 7375167,Spread: Pistons (-11.5),https://polymarket.com/market/nba-mil-det-2026-11-27-spread-home-11pt5,,"Pistons,Bucks",2026-11-28T00:30:00+00:00,2026-11-27T22:41:44+00:00,1,0
 7375168,Spread: Raptors (-9.5),https://polymarket.com/market/nba-bkn-tor-2026-11-27-spread-home-9pt5,,"Raptors,Nets",2026-11-28T00:30:00+00:00,2026-11-27T22:41:44+00:00,1,0
-7375170,Spread: Suns (-3.5),https://polymarket.com/market/nba-dal-phx-2026-11-27-spread-home-3pt5,,"Suns,Mavericks",2026-11-28T02:00:00+00:00,2026-11-27T22:41:44+00:00,0,
+7375170,Spread: Suns (-3.5),https://polymarket.com/market/nba-dal-phx-2026-11-27-spread-home-3pt5,,"Suns,Mavericks",2026-11-28T02:00:00+00:00,2026-11-27T22:41:44+00:00,1,1
 7375175,Grizzlies vs. Timberwolves: O/U 225.5,https://polymarket.com/market/nba-mem-min-2026-11-27-total-225pt5,,"Over,Under",2026-11-28T01:30:00+00:00,2026-11-27T22:41:44+00:00,1,1
-7375184,Spread: Trail Blazers (-6.5),https://polymarket.com/market/nba-gsw-por-2026-11-27-spread-home-6pt5,,"Trail Blazers,Warriors",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,0,
+7375184,Spread: Trail Blazers (-6.5),https://polymarket.com/market/nba-gsw-por-2026-11-27-spread-home-6pt5,,"Trail Blazers,Warriors",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,1,0
 7375187,Grizzlies vs. Timberwolves: O/U 219.5,https://polymarket.com/market/nba-mem-min-2026-11-27-total-219pt5,,"Over,Under",2026-11-28T01:30:00+00:00,2026-11-27T22:41:44+00:00,1,0
-7375190,Warriors vs. Trail Blazers: O/U 217.5,https://polymarket.com/market/nba-gsw-por-2026-11-27-total-217pt5,,"Over,Under",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,0,
+7375190,Warriors vs. Trail Blazers: O/U 217.5,https://polymarket.com/market/nba-gsw-por-2026-11-27-total-217pt5,,"Over,Under",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,1,1
 7375193,Spread: Timberwolves (-5.5),https://polymarket.com/market/nba-mem-min-2026-11-27-spread-home-5pt5,,"Timberwolves,Grizzlies",2026-11-28T01:30:00+00:00,2026-11-27T22:41:44+00:00,1,1
-7375196,Spread: Trail Blazers (-10.5),https://polymarket.com/market/nba-gsw-por-2026-11-27-spread-home-10pt5,,"Trail Blazers,Warriors",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,0,
+7375196,Spread: Trail Blazers (-10.5),https://polymarket.com/market/nba-gsw-por-2026-11-27-spread-home-10pt5,,"Trail Blazers,Warriors",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,1,0
 7375756,Nets vs. Raptors: O/U 219.5,https://polymarket.com/market/nba-bkn-tor-2026-11-27-total-219pt5,,"Over,Under",2026-11-28T00:30:00+00:00,2026-11-27T22:41:44+00:00,1,0
-7375757,Pelicans vs. Clippers: O/U 230.5,https://polymarket.com/market/nba-nop-lac-2026-11-27-total-230pt5,,"Over,Under",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,0,
+7375757,Pelicans vs. Clippers: O/U 230.5,https://polymarket.com/market/nba-nop-lac-2026-11-27-total-230pt5,,"Over,Under",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,1,1
 7380365,Exact Score: Deportivo Alavés 0 - 2 RCD Espanyol de Barcelona?,https://polymarket.com/market/lal-ala-esp-2026-12-04-exact-score-0-2,,"Yes,No",2026-12-04T20:00:00+00:00,2026-11-27T22:41:44+00:00,0,
 7380916,Georgia Bulldogs vs. UCF Knights: O/U 161.5,https://polymarket.com/market/cbb-ga-ucf-2026-11-27-total-161pt5,,"Over,Under",2026-11-28T00:00:00+00:00,2026-11-27T22:41:44+00:00,1,0
 7381297,Exact Score: Bologna FC 1909 0 - 4 AS Roma?,https://polymarket.com/market/sea-bol-rom-2026-12-04-exact-score-0-4,,"Yes,No",2026-12-04T19:45:00+00:00,2026-11-27T22:41:44+00:00,0,
 7381303,Exact Score: Bologna FC 1909 1 - 4 AS Roma?,https://polymarket.com/market/sea-bol-rom-2026-12-04-exact-score-1-4,,"Yes,No",2026-12-04T19:45:00+00:00,2026-11-27T22:41:44+00:00,0,
-7381687,Spread: Jacksonville State Gamecocks (-5.5),https://polymarket.com/market/cbb-jaxst-neom-2026-11-27-spread-away-5pt5,,"Jacksonville State Gamecocks,Omaha Mavericks",2026-11-28T03:30:00+00:00,2026-11-27T22:41:44+00:00,0,
+7381687,Spread: Jacksonville State Gamecocks (-5.5),https://polymarket.com/market/cbb-jaxst-neom-2026-11-27-spread-away-5pt5,,"Jacksonville State Gamecocks,Omaha Mavericks",2026-11-28T03:30:00+00:00,2026-11-27T22:41:44+00:00,1,1
 7382037,"Bitcoin Up or Down - November 27, 5:00PM-6:00PM ET",https://polymarket.com/market/btc-updown-1h-1795816800,,"Up,Down",2026-11-27T23:00:00+00:00,2026-11-27T22:41:44+00:00,0,
 7382331,Georgia Bulldogs vs. UCF Knights: O/U 162.5,https://polymarket.com/market/cbb-ga-ucf-2026-11-27-total-162pt5,,"Over,Under",2026-11-28T00:00:00+00:00,2026-11-27T22:41:44+00:00,1,0
 7383969,W75 Florianópolis: Miriam Bianca Bulgaru vs Ruth Roura Llaverias,https://polymarket.com/market/itf-bulgar1-llaver1-2026-11-27,,"Miriam Bianca Bulgaru,Ruth Roura Llaverias",2026-12-04T16:00:00+00:00,2026-11-27T22:41:44+00:00,0,
@@ -24389,28 +24389,28 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7386229,Counter-Strike: Los Niños vs Grêmio Esports - Map 1 Winner,https://polymarket.com/market/cs2-ln-grmioe-2026-11-27-game1,,"Los Niños,Grêmio Esports",2026-11-28T01:00:00+00:00,2026-11-27T22:41:44+00:00,0,
 7386230,Counter-Strike: Los Niños vs Grêmio Esports - Map 2 Winner,https://polymarket.com/market/cs2-ln-grmioe-2026-11-27-game2,,"Los Niños,Grêmio Esports",2026-11-28T01:00:00+00:00,2026-11-27T22:41:44+00:00,0,
 7386231,Counter-Strike: Los Niños vs Grêmio Esports (BO3) - Gamers Club Liga Série A Playoffs,https://polymarket.com/market/cs2-ln-grmioe-2026-11-27,,"Los Niños,Grêmio Esports",2026-11-28T01:00:00+00:00,2026-11-27T22:41:44+00:00,0,
-7386258,Real Salt Lake vs. Vancouver Whitecaps FC: O/U 2.5,https://polymarket.com/market/mls-rsl-vwh-2026-11-27-total-2pt5,,"Over,Under",2026-11-28T03:00:00+00:00,2026-11-27T22:41:44+00:00,0,
+7386258,Real Salt Lake vs. Vancouver Whitecaps FC: O/U 2.5,https://polymarket.com/market/mls-rsl-vwh-2026-11-27-total-2pt5,,"Over,Under",2026-11-28T03:00:00+00:00,2026-11-27T22:41:44+00:00,1,1
 7386451,Bucks vs. Pistons: O/U 219.5,https://polymarket.com/market/nba-mil-det-2026-11-27-total-219pt5,,"Over,Under",2026-11-28T00:30:00+00:00,2026-11-27T22:41:44+00:00,1,1
-7386452,Mavericks vs. Suns: O/U 227.5,https://polymarket.com/market/nba-dal-phx-2026-11-27-total-227pt5,,"Over,Under",2026-11-28T02:00:00+00:00,2026-11-27T22:41:44+00:00,0,
-7386507,Nuggets vs. Jazz: O/U 229.5,https://polymarket.com/market/nba-den-uta-2026-11-27-total-229pt5,,"Over,Under",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,0,
+7386452,Mavericks vs. Suns: O/U 227.5,https://polymarket.com/market/nba-dal-phx-2026-11-27-total-227pt5,,"Over,Under",2026-11-28T02:00:00+00:00,2026-11-27T22:41:44+00:00,1,1
+7386507,Nuggets vs. Jazz: O/U 229.5,https://polymarket.com/market/nba-den-uta-2026-11-27-total-229pt5,,"Over,Under",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,1,1
 7386795,"Will Bitcoin dip to $54,000 on November 27?",https://polymarket.com/market/will-bitcoin-dip-to-54k-on-november-27-2026,,"Yes,No",2026-11-28T05:00:00+00:00,2026-11-27T22:41:44+00:00,0,
 7386807,"Will Ethereum dip to $1,500 on November 27?",https://polymarket.com/market/will-ethereum-dip-to-1500-on-november-27-2026,,"Yes,No",2026-11-28T05:00:00+00:00,2026-11-27T22:41:44+00:00,0,
-7388559,Playford: Omar Jasika vs Tristan Schoolkate,https://polymarket.com/market/atp-jasika-schoolk-2026-11-27,,"Omar Jasika,Tristan Schoolkate",2026-12-05T02:00:00+00:00,2026-11-27T22:41:44+00:00,0,
+7388559,Playford: Omar Jasika vs Tristan Schoolkate,https://polymarket.com/market/atp-jasika-schoolk-2026-11-27,,"Omar Jasika,Tristan Schoolkate",2026-12-05T02:00:00+00:00,2026-11-27T22:41:44+00:00,1,1
 7388894,Map Handicap: BAR (-1.5) vs la Masia (+1.5),https://polymarket.com/market/val-bar-la-2026-11-27-map-handicap-away-1pt5,,"Barça eSports,la Masia",2026-11-28T00:50:00+00:00,2026-11-27T22:41:44+00:00,0,
-7389436,Counter-Strike: THE ONE vs Eternal Fire (BO1) - PGL Major Singapore Stage 2,https://polymarket.com/market/cs2-one6-ef1-2026-11-28,,"THE ONE,Eternal Fire",2026-11-28T12:00:00+00:00,2026-11-27T22:41:44+00:00,0,
-7389439,Counter-Strike: G2 vs Liquid (BO1) - PGL Major Singapore Stage 2,https://polymarket.com/market/cs2-g2-tl1-2026-11-28,,"G2,Liquid",2026-11-28T12:00:00+00:00,2026-11-27T22:41:44+00:00,0,
-7389447,Counter-Strike: Natus Vincere vs PARIVISION (BO1) - PGL Major Singapore Stage 2,https://polymarket.com/market/cs2-navi-prv-2026-11-28,,"Natus Vincere,PARIVISION",2026-11-28T13:00:00+00:00,2026-11-27T22:41:44+00:00,0,
-7390707,Counter-Strike: Nemiga vs NIP (BO1) - PGL Major Singapore Stage 2,https://polymarket.com/market/cs2-nemi1-nip-2026-11-27,,"Nemiga,NIP",2026-11-28T11:00:00+00:00,2026-11-27T22:41:44+00:00,0,
-7390710,Counter-Strike: FUT Esports vs FlyQuest (BO1) - PGL Major Singapore Stage 2,https://polymarket.com/market/cs2-fut-fly-2026-11-27,,"FUT Esports,FlyQuest",2026-11-28T10:00:00+00:00,2026-11-27T22:41:44+00:00,0,
-7390711,Map 1 Rounds Handicap: FUT Esports (-3.5) vs FlyQuest (+3.5),https://polymarket.com/market/cs2-fut-fly-2026-11-27-game1-round-handicap-fut-3pt5,,"FUT Esports,FlyQuest",2026-11-28T10:00:00+00:00,2026-11-27T22:41:44+00:00,0,
-7390723,Counter-Strike: Astralis vs Imperial (BO1) - PGL Major Singapore Stage 2,https://polymarket.com/market/cs2-ast10-imp11-2026-11-28,,"Astralis,Imperial",2026-11-28T11:00:00+00:00,2026-11-27T22:41:44+00:00,0,
+7389436,Counter-Strike: THE ONE vs Eternal Fire (BO1) - PGL Major Singapore Stage 2,https://polymarket.com/market/cs2-one6-ef1-2026-11-28,,"THE ONE,Eternal Fire",2026-11-28T12:00:00+00:00,2026-11-27T22:41:44+00:00,1,0
+7389439,Counter-Strike: G2 vs Liquid (BO1) - PGL Major Singapore Stage 2,https://polymarket.com/market/cs2-g2-tl1-2026-11-28,,"G2,Liquid",2026-11-28T12:00:00+00:00,2026-11-27T22:41:44+00:00,1,0
+7389447,Counter-Strike: Natus Vincere vs PARIVISION (BO1) - PGL Major Singapore Stage 2,https://polymarket.com/market/cs2-navi-prv-2026-11-28,,"Natus Vincere,PARIVISION",2026-11-28T13:00:00+00:00,2026-11-27T22:41:44+00:00,1,0
+7390707,Counter-Strike: Nemiga vs NIP (BO1) - PGL Major Singapore Stage 2,https://polymarket.com/market/cs2-nemi1-nip-2026-11-27,,"Nemiga,NIP",2026-11-28T11:00:00+00:00,2026-11-27T22:41:44+00:00,1,1
+7390710,Counter-Strike: FUT Esports vs FlyQuest (BO1) - PGL Major Singapore Stage 2,https://polymarket.com/market/cs2-fut-fly-2026-11-27,,"FUT Esports,FlyQuest",2026-11-28T10:00:00+00:00,2026-11-27T22:41:44+00:00,1,0
+7390711,Map 1 Rounds Handicap: FUT Esports (-3.5) vs FlyQuest (+3.5),https://polymarket.com/market/cs2-fut-fly-2026-11-27-game1-round-handicap-fut-3pt5,,"FUT Esports,FlyQuest",2026-11-28T10:00:00+00:00,2026-11-27T22:41:44+00:00,1,1
+7390723,Counter-Strike: Astralis vs Imperial (BO1) - PGL Major Singapore Stage 2,https://polymarket.com/market/cs2-ast10-imp11-2026-11-28,,"Astralis,Imperial",2026-11-28T11:00:00+00:00,2026-11-27T22:41:44+00:00,1,0
 7393296,Heat vs. Knicks: O/U 222.5,https://polymarket.com/market/nba-mia-nyk-2026-11-27-total-222pt5,,"Over,Under",2026-11-28T00:00:00+00:00,2026-11-27T22:41:44+00:00,1,1
-7394609,Counter-Strike: MIBR vs 100 Thieves (BO1) - PGL Major Singapore Stage 2,https://polymarket.com/market/cs2-mibr-100t-2026-11-28,,"MIBR,100 Thieves",2026-11-28T13:00:00+00:00,2026-11-27T22:41:44+00:00,0,
-7394612,Counter-Strike: TheMongolz vs Lynn Vision (BO1) - PGL Major Singapore Stage 2,https://polymarket.com/market/cs2-mglz-lvg-2026-11-28,,"TheMongolz,Lynn Vision",2026-11-28T10:00:00+00:00,2026-11-27T22:41:44+00:00,0,
-7394716,Warriors vs. Trail Blazers: O/U 220.5,https://polymarket.com/market/nba-gsw-por-2026-11-27-total-220pt5,,"Over,Under",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,0,
+7394609,Counter-Strike: MIBR vs 100 Thieves (BO1) - PGL Major Singapore Stage 2,https://polymarket.com/market/cs2-mibr-100t-2026-11-28,,"MIBR,100 Thieves",2026-11-28T13:00:00+00:00,2026-11-27T22:41:44+00:00,1,1
+7394612,Counter-Strike: TheMongolz vs Lynn Vision (BO1) - PGL Major Singapore Stage 2,https://polymarket.com/market/cs2-mglz-lvg-2026-11-28,,"TheMongolz,Lynn Vision",2026-11-28T10:00:00+00:00,2026-11-27T22:41:44+00:00,1,0
+7394716,Warriors vs. Trail Blazers: O/U 220.5,https://polymarket.com/market/nba-gsw-por-2026-11-27-total-220pt5,,"Over,Under",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,1,1
 7395381,Hawks vs. Celtics: O/U 223.5,https://polymarket.com/market/nba-atl-bos-2026-11-27-total-223pt5,,"Over,Under",2026-11-28T01:00:00+00:00,2026-11-27T22:41:44+00:00,1,1
-7398810,Nuggets vs. Jazz: O/U 231.5,https://polymarket.com/market/nba-den-uta-2026-11-27-total-231pt5,,"Over,Under",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,0,
-7399245,Warriors vs. Trail Blazers: O/U 218.5,https://polymarket.com/market/nba-gsw-por-2026-11-27-total-218pt5,,"Over,Under",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,0,
+7398810,Nuggets vs. Jazz: O/U 231.5,https://polymarket.com/market/nba-den-uta-2026-11-27-total-231pt5,,"Over,Under",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,1,1
+7399245,Warriors vs. Trail Blazers: O/U 218.5,https://polymarket.com/market/nba-gsw-por-2026-11-27-total-218pt5,,"Over,Under",2026-11-28T02:30:00+00:00,2026-11-27T22:41:44+00:00,1,1
 7400861,M15 Santa Cruz: Victor Pagotto vs Lorenzo Gagliardo,https://polymarket.com/market/itf-pagott1-gaglia1-2026-11-27,,"Victor Pagotto,Lorenzo Gagliardo",2026-12-04T20:45:00+00:00,2026-11-27T22:41:44+00:00,1,0
 7400867,Dota 2: 1win vs PARIVISION (BO3) - BLAST Slam Playoffs,https://polymarket.com/market/dota2-1win-pari-2026-11-28,,"1win,PARIVISION",2026-11-28T21:00:00+00:00,2026-11-27T22:41:44+00:00,0,
 3540114,Will Minnesota have more than 6.5 wins during the 2026 CFB season?,https://polymarket.com/market/will-minnesota-have-more-than-6pt5-wins-during-the-2026-cfb-season-20260810194025014,,"Yes,No",2026-12-12T23:59:00+00:00,2026-11-28T04:22:40+00:00,0,
@@ -24468,8 +24468,8 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7332450,Colombia vs. Dominican Republic,https://polymarket.com/market/bkfibaqam-col-dom-2026-11-27,,"Colombia,Dominican Republic",2026-12-05T01:10:00+00:00,2026-11-28T04:22:40+00:00,0,
 7350592,"Next Israeli government formed by December 6, 2026?",https://polymarket.com/market/next-israeli-government-formed-by-december-6-2026,,"Yes,No",2026-12-07T04:59:00+00:00,2026-11-28T04:22:40+00:00,0,
 7363783,Will the highest temperature in Seoul (Incheon) be 5°C or below on November 28?,https://polymarket.com/market/highest-temperature-in-seoul-on-november-28-2026-5corbelow,,"Yes,No",2026-11-28T12:00:00+00:00,2026-11-28T04:22:40+00:00,0,
-7363808,Will the highest temperature in Wellington be 20°C on November 28?,https://polymarket.com/market/highest-temperature-in-wellington-on-november-28-2026-20c,,"Yes,No",2026-11-28T12:00:00+00:00,2026-11-28T04:22:40+00:00,0,
-7363810,Will the highest temperature in Wellington be 22°C on November 28?,https://polymarket.com/market/highest-temperature-in-wellington-on-november-28-2026-22c,,"Yes,No",2026-11-28T12:00:00+00:00,2026-11-28T04:22:40+00:00,0,
+7363808,Will the highest temperature in Wellington be 20°C on November 28?,https://polymarket.com/market/highest-temperature-in-wellington-on-november-28-2026-20c,,"Yes,No",2026-11-28T12:00:00+00:00,2026-11-28T04:22:40+00:00,1,1
+7363810,Will the highest temperature in Wellington be 22°C on November 28?,https://polymarket.com/market/highest-temperature-in-wellington-on-november-28-2026-22c,,"Yes,No",2026-11-28T12:00:00+00:00,2026-11-28T04:22:40+00:00,1,1
 7363811,Will the highest temperature in Wellington be 23°C on November 28?,https://polymarket.com/market/highest-temperature-in-wellington-on-november-28-2026-23c,,"Yes,No",2026-11-28T12:00:00+00:00,2026-11-28T04:22:40+00:00,0,
 7363857,Will the highest temperature in Tokyo be 19°C on November 28?,https://polymarket.com/market/highest-temperature-in-tokyo-on-november-28-2026-19c,,"Yes,No",2026-11-28T12:00:00+00:00,2026-11-28T04:22:40+00:00,0,
 7363879,Will the highest temperature in Shanghai be 16°C on November 28?,https://polymarket.com/market/highest-temperature-in-shanghai-on-november-28-2026-16c,,"Yes,No",2026-11-28T12:00:00+00:00,2026-11-28T04:22:40+00:00,0,
@@ -24482,10 +24482,10 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7366995,Will Sheikh Hasina return to Bangladesh by December 17?,https://polymarket.com/market/will-sheikh-hasina-return-to-bangladesh-by-december-17,,"Yes,No",2026-12-17T17:59:00+00:00,2026-11-28T04:22:40+00:00,0,
 7371798,"Will ""Ebenezer"" 3rd Weekend Box Office be at least 8.5m?",https://polymarket.com/market/will-ebenezer-3rd-weekend-box-office-be-at-least-8pt5m,,"Yes,No",2026-11-29T12:00:00+00:00,2026-11-28T04:22:40+00:00,0,
 7380575,Exact Score: Toulouse FC 0 - 0 Paris Saint-Germain FC?,https://polymarket.com/market/fl1-tou-psg-2026-12-04-exact-score-0-0,,"Yes,No",2026-12-04T19:45:00+00:00,2026-11-28T04:22:40+00:00,0,
-7382566,Counter-Strike: FORZE Reload vs Leo Team (BO3) - CCT Europe Series #15 Group Stage,https://polymarket.com/market/cs2-forzer-leo2-2026-11-28,,"FORZE Reload,Leo Team",2026-11-28T15:00:00+00:00,2026-11-28T04:22:40+00:00,0,
+7382566,Counter-Strike: FORZE Reload vs Leo Team (BO3) - CCT Europe Series #15 Group Stage,https://polymarket.com/market/cs2-forzer-leo2-2026-11-28,,"FORZE Reload,Leo Team",2026-11-28T15:00:00+00:00,2026-11-28T04:22:40+00:00,1,1
 7386570,W75 Playford: Ena Koike vs Emerson Jones,https://polymarket.com/market/itf-koike1-jones8-2026-11-28,,"Ena Koike,Emerson Jones",2026-12-05T01:30:00+00:00,2026-11-28T04:22:40+00:00,0,
 7387212,Will the highest temperature in Paris be 9°C or higher on November 29?,https://polymarket.com/market/highest-temperature-in-paris-on-november-29-2026-9corhigher,,"Yes,No",2026-11-29T12:00:00+00:00,2026-11-28T04:22:40+00:00,0,
-7388064,Yokohama: Masamichi Imamura vs Kaichi Uchida,https://polymarket.com/market/atp-imamura-uchida-2026-11-27,,"Masamichi Imamura,Kaichi Uchida",2026-12-05T01:00:00+00:00,2026-11-28T04:22:40+00:00,0,
+7388064,Yokohama: Masamichi Imamura vs Kaichi Uchida,https://polymarket.com/market/atp-imamura-uchida-2026-11-27,,"Masamichi Imamura,Kaichi Uchida",2026-12-05T01:00:00+00:00,2026-11-28T04:22:40+00:00,1,0
 7393593,Dota 2: Team Yandex vs Team Liquid (BO3) - BLAST Slam Playoffs,https://polymarket.com/market/dota2-ty-liquid-2026-11-28,,"Team Yandex,Team Liquid",2026-11-28T17:30:00+00:00,2026-11-28T04:22:40+00:00,0,
 7393595,Game Handicap: TY (-1.5) vs Team Liquid (+1.5),https://polymarket.com/market/dota2-ty-liquid-2026-11-28-game-handicap-away-1pt5,,"Team Yandex,Team Liquid",2026-11-28T17:30:00+00:00,2026-11-28T04:22:40+00:00,0,
 7399657,Exact Score: FC Energie Cottbus 0 - 3 VfL Osnabrück?,https://polymarket.com/market/bl2-fce-vfl-2026-12-04-exact-score-0-3,,"Yes,No",2026-12-04T17:30:00+00:00,2026-11-28T04:22:40+00:00,0,
@@ -24495,3 +24495,244 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7403771,Exact Score: Any Other Score?,https://polymarket.com/market/sea-nap-lec-2026-12-05-exact-score-any-other,,"Yes,No",2026-12-05T19:45:00+00:00,2026-11-28T04:22:40+00:00,0,
 7403908,Exact Score: Any Other Score?,https://polymarket.com/market/por-scb-aro-2026-12-05-exact-score-any-other,,"Yes,No",2026-12-05T20:30:00+00:00,2026-11-28T04:22:40+00:00,0,
 7403979,Exact Score: Any Other Score?,https://polymarket.com/market/epl-bre-mac-2026-12-05-exact-score-any-other,,"Yes,No",2026-12-05T20:00:00+00:00,2026-11-28T04:22:40+00:00,0,
+3357362,Will Big Walk win Best Multiplayer at the 2026 Game Awards?,https://polymarket.com/market/will-big-walk-win-best-multiplayer-at-the-2026-game-awards-1785857785575,,"Yes,No",2026-12-10T23:59:00+00:00,2026-11-28T13:22:19+00:00,0,
+3581794,Will Liu Chien-kuo win the next Yunlin County Magistrate election?,https://polymarket.com/market/will-liu-chien-kuo-win-the-next-yunlin-county-magistrate-election-20260813135716802,,"Yes,No",2026-11-29T04:59:00+00:00,2026-11-28T13:22:19+00:00,0,
+3581953,Will Wei Chia-hsien win the next Hualien County Magistrate election?,https://polymarket.com/market/will-wei-chia-hsien-win-the-next-hualien-county-magistrate-election-202608131357161202,,"Yes,No",2026-11-29T04:59:00+00:00,2026-11-28T13:22:19+00:00,0,
+3581954,Will Chang Chun win the next Hualien County Magistrate election?,https://polymarket.com/market/will-chang-chun-win-the-next-hualien-county-magistrate-election-202608131357161203,,"Yes,No",2026-11-29T04:59:00+00:00,2026-11-28T13:22:19+00:00,0,
+4664523,Will Z.ai be the second-best Chinese AI company at the end of November 2026?,https://polymarket.com/market/will-zptai-be-the-second-best-chinese-ai-company-at-the-end-of-november-2026,,"Yes,No",2026-12-01T04:59:00+00:00,2026-11-28T13:22:19+00:00,0,
+6027278,Will PP win 144 or more seats in the 2026 Spanish general election?,https://polymarket.com/market/will-pp-win-144-or-more-seats-in-the-2026-spanish-general-election,,"Yes,No",2026-11-30T04:59:00+00:00,2026-11-28T13:22:19+00:00,0,
+6422298,Will November 2026 be the 1st hottest on record?,https://polymarket.com/market/will-november-2026-be-the-1st-hottest-on-record,,"Yes,No",2026-12-29T05:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+6422299,Will November 2026 be the 2nd hottest on record?,https://polymarket.com/market/will-november-2026-be-the-2nd-hottest-on-record,,"Yes,No",2026-12-29T05:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+6424262,"Israel military action against Iraq by November 30, 2026?",https://polymarket.com/market/israel-military-action-against-iraq-by-november-30-2026,,"Yes,No",2026-12-01T04:59:00+00:00,2026-11-28T13:22:19+00:00,0,
+6535847,Canadiens vs. Golden Knights,https://polymarket.com/market/nhl-mon-las-2026-11-28,,"Canadiens,Golden Knights",2026-11-28T21:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+6535862,Maple Leafs vs. Penguins,https://polymarket.com/market/nhl-tor-pit-2026-11-28,,"Maple Leafs,Penguins",2026-11-29T00:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+6535867,Flames vs. Rangers,https://polymarket.com/market/nhl-cal-nyr-2026-11-28,,"Flames,Rangers",2026-11-29T00:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+6535869,Flames vs. Rangers: O/U 5.5,https://polymarket.com/market/nhl-cal-nyr-2026-11-28-total-5pt5,,"Over,Under",2026-11-29T00:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+6535870,Flames vs. Rangers: O/U 6.5,https://polymarket.com/market/nhl-cal-nyr-2026-11-28-total-6pt5,,"Over,Under",2026-11-29T00:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+6535872,Jets vs. Devils,https://polymarket.com/market/nhl-wpg-nj-2026-11-28,,"Jets,Devils",2026-11-29T00:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+6535882,Predators vs. Red Wings,https://polymarket.com/market/nhl-nsh-det-2026-11-28,,"Predators,Red Wings",2026-11-29T00:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+6535887,Islanders vs. Flyers,https://polymarket.com/market/nhl-nyi-phi-2026-11-28,,"Islanders,Flyers",2026-11-29T00:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+6535892,Utah vs. Stars,https://polymarket.com/market/nhl-utah-dal-2026-11-28,,"Utah,Stars",2026-11-29T01:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+6652715,Will ERC win the second-most seats in Barcelona in the 2026 Spanish general election?,https://polymarket.com/market/will-erc-win-the-second-most-seats-in-barcelona-in-the-2026-spanish-general-election,,"Yes,No",2026-11-30T04:59:00+00:00,2026-11-28T13:22:19+00:00,0,
+6938835,Spread: Browns (-4.5),https://polymarket.com/market/nfl-lv-cle-2026-11-29-spread-home-4pt5,,"Browns,Raiders",2026-11-29T18:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+6940135,Commanders vs. Cardinals: O/U 42.5,https://polymarket.com/market/nfl-was-ari-2026-11-29-total-42pt5,,"Over,Under",2026-11-29T21:25:00+00:00,2026-11-28T13:22:19+00:00,0,
+6976237,Will the Democratic Progressive Party (DPP) win the most mayoral elections in the 2026 Taiwan local elections?,https://polymarket.com/market/will-the-democratic-progressive-party-dpp-win-the-most-mayoral-elections-in-the-2026-taiwan-local-elections-20261103233705424,,"Yes,No",2026-11-29T04:59:00+00:00,2026-11-28T13:22:19+00:00,0,
+7031347,Magic vs. Wizards,https://polymarket.com/market/nba-orl-was-2026-11-28,,"Magic,Wizards",2026-11-28T22:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7031352,Nets vs. Hornets,https://polymarket.com/market/nba-bkn-cha-2026-11-28,,"Nets,Hornets",2026-11-28T23:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7031354,Thunder vs. Bucks,https://polymarket.com/market/nba-okc-mil-2026-11-28,,"Thunder,Bucks",2026-11-29T01:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7050238,Spread: Central Michigan (-3.5),https://polymarket.com/market/cfb-cmich-ballst-2026-11-28-spread-away-3pt5,,"Central Michigan,Ball State",2026-11-28T17:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7050302,Spread: Ohio State (-8.5),https://polymarket.com/market/cfb-mich-ohiost-2026-11-28-spread-home-8pt5,,"Ohio State,Michigan",2026-11-28T17:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7050352,Spread: Iowa State (-6.5),https://polymarket.com/market/cfb-kanst-iowast-2026-11-28-spread-home-6pt5,,"Iowa State,Kansas State",2026-11-28T19:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7050405,Spread: Old Dominion (-7.5),https://polymarket.com/market/cfb-soumis-old-2026-11-28-spread-home-7pt5,,"Old Dominion,Southern Miss",2026-11-28T18:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7050473,Louisville vs. Kentucky: O/U 51.5,https://polymarket.com/market/cfb-lou-uk-2026-11-28-total-51pt5,,"Over,Under",2026-11-28T17:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7050538,Oklahoma vs. Missouri,https://polymarket.com/market/cfb-okl-missr-2026-11-28,,"Oklahoma,Missouri",2026-11-28T21:15:00+00:00,2026-11-28T13:22:19+00:00,0,
+7050590,South Carolina vs. Clemson,https://polymarket.com/market/cfb-sc-clmsn-2026-11-28,,"South Carolina,Clemson",2026-11-28T20:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7050746,Louisiana Tech vs. Georgia Southern,https://polymarket.com/market/cfb-loutch-gas-2026-11-28,,"Louisiana Tech,Georgia Southern",2026-11-28T17:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7050817,Spread: North Texas (-3.5),https://polymarket.com/market/cfb-uab-ntx-2026-11-28-spread-home-3pt5,,"North Texas,UAB",2026-11-28T21:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7051066,Kansas vs. Oklahoma State,https://polymarket.com/market/cfb-kan-okst-2026-11-28,,"Kansas,Oklahoma State",2026-11-28T23:15:00+00:00,2026-11-28T13:22:19+00:00,0,
+7051214,Auburn vs. Alabama: O/U 49.5,https://polymarket.com/market/cfb-aubrn-ala-2026-11-28-total-49pt5,,"Over,Under",2026-11-29T00:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7051439,Kennesaw State vs. Western Kentucky: O/U 53.5,https://polymarket.com/market/cfb-kenest-wkent-2026-11-28-total-53pt5,,"Over,Under",2026-11-28T18:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7051440,Kennesaw State vs. Western Kentucky: O/U 55.5,https://polymarket.com/market/cfb-kenest-wkent-2026-11-28-total-55pt5,,"Over,Under",2026-11-28T18:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7051503,Arizona State vs. Arizona,https://polymarket.com/market/cfb-arzst-arz-2026-11-28,,"Arizona State,Arizona",2026-11-29T02:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7051544,Arizona State vs. Arizona: O/U 55.5,https://polymarket.com/market/cfb-arzst-arz-2026-11-28-total-55pt5,,"Over,Under",2026-11-29T02:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7051607,Boston College vs. Miami (FL),https://polymarket.com/market/cfb-boscol-mia-2026-11-28,,"Boston College,Miami (FL)",2026-11-28T17:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7051720,Spread: Marshall (-6.5),https://polymarket.com/market/cfb-marsh-lamon-2026-11-28-spread-away-6pt5,,"Marshall,Louisiana-Monroe",2026-11-28T18:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7051924,Spread: North Carolina (-5.5),https://polymarket.com/market/cfb-ncst-ncar-2026-11-28-spread-home-5pt5,,"North Carolina,NC State",2026-11-28T17:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7052005,SMU vs. Stanford: O/U 61.5,https://polymarket.com/market/cfb-smu-stan-2026-11-28-total-61pt5,,"Over,Under",2026-11-28T20:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7052145,Spread: BYU (-16.5),https://polymarket.com/market/cfb-cin-byu-2026-11-28-spread-home-16pt5,,"BYU,Cincinnati",2026-11-28T20:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7052273,Tulane vs. South Florida,https://polymarket.com/market/cfb-tulane-sfl-2026-11-28,,"Tulane,South Florida",2026-11-28T20:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7052309,Tulane vs. South Florida: O/U 45.5,https://polymarket.com/market/cfb-tulane-sfl-2026-11-28-total-45pt5,,"Over,Under",2026-11-28T20:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7052442,Spread: Tennessee (-13.5),https://polymarket.com/market/cfb-tenn-vand-2026-11-28-spread-away-13pt5,,"Tennessee,Vanderbilt",2026-11-29T00:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7052471,Tennessee vs. Vanderbilt: O/U 41.5,https://polymarket.com/market/cfb-tenn-vand-2026-11-28-total-41pt5,,"Over,Under",2026-11-29T00:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7052684,Troy vs. Arkansas State: O/U 45.5,https://polymarket.com/market/cfb-troy-arkst-2026-11-28-total-45pt5,,"Over,Under",2026-11-28T20:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7058806,Celtics vs. Spurs,https://polymarket.com/market/nba-bos-sas-2026-11-29,,"Celtics,Spurs",2026-11-29T21:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7089544,Queen of the South FC vs. Dunfermline Athletic FC: O/U 3.5,https://polymarket.com/market/scoc-que-da-2026-11-28-total-3pt5,,"Over,Under",2026-11-28T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7150975,"Will Gold (XAUUSD) hit (LOW) $3,200 in November?",https://polymarket.com/market/will-xauusd-dip-to-3200-in-november-2026,,"Yes,No",2026-12-01T04:59:59.999000+00:00,2026-11-28T13:22:19+00:00,0,
+7200285,Will Frosinone Calcio win on 2026-11-28?,https://polymarket.com/market/sea-fro-par-2026-11-28-fro,,"Yes,No",2026-11-28T14:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7200286,Will Frosinone Calcio vs. Parma Calcio 1913 end in a draw?,https://polymarket.com/market/sea-fro-par-2026-11-28-draw,,"Yes,No",2026-11-28T14:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7201078,Spread: Frosinone Calcio (-1.5),https://polymarket.com/market/sea-fro-par-2026-11-28-spread-home-1pt5,,"Frosinone Calcio,Parma Calcio 1913",2026-11-28T14:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7201099,Frosinone Calcio vs. Parma Calcio 1913: O/U 3.5,https://polymarket.com/market/sea-fro-par-2026-11-28-total-3pt5,,"Over,Under",2026-11-28T14:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7201151,Will SC Paderborn 07 win on 2026-11-28?,https://polymarket.com/market/bun-scp-s04-2026-11-28-scp,,"Yes,No",2026-11-28T14:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7201155,Will 1. FSV Mainz 05 vs. 1. FC Union Berlin end in a draw?,https://polymarket.com/market/bun-mai-uni-2026-11-28-draw,,"Yes,No",2026-11-28T14:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7201429,1. FSV Mainz 05 vs. 1. FC Union Berlin: O/U 0.5,https://polymarket.com/market/bun-mai-uni-2026-11-28-total-0pt5,,"Over,Under",2026-11-28T14:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7201486,SC Paderborn 07 vs. FC Schalke 04: O/U 0.5,https://polymarket.com/market/bun-scp-s04-2026-11-28-total-0pt5,,"Over,Under",2026-11-28T14:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7201488,SC Paderborn 07 vs. FC Schalke 04: O/U 2.5,https://polymarket.com/market/bun-scp-s04-2026-11-28-total-2pt5,,"Over,Under",2026-11-28T14:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7201528,Spread: FC Bayern München (-1.5),https://polymarket.com/market/bun-hsv-bay-2026-11-28-spread-away-1pt5,,"FC Bayern München,Hamburger SV",2026-11-28T14:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7201529,Spread: Hamburger SV (-2.5),https://polymarket.com/market/bun-hsv-bay-2026-11-28-spread-home-2pt5,,"Hamburger SV,FC Bayern München",2026-11-28T14:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7201540,Hamburger SV vs. FC Bayern München: O/U 3.5,https://polymarket.com/market/bun-hsv-bay-2026-11-28-total-3pt5,,"Over,Under",2026-11-28T14:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7201541,Hamburger SV vs. FC Bayern München: O/U 4.5,https://polymarket.com/market/bun-hsv-bay-2026-11-28-total-4pt5,,"Over,Under",2026-11-28T14:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7201542,Hamburger SV vs. FC Bayern München: O/U 5.5,https://polymarket.com/market/bun-hsv-bay-2026-11-28-total-5pt5,,"Over,Under",2026-11-28T14:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7201559,Hamburger SV vs. FC Bayern München: FC Bayern München O/U 0.5,https://polymarket.com/market/bun-hsv-bay-2026-11-28-team-total-away-0pt5,,"Over,Under",2026-11-28T14:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7201999,Will Moreirense FC win on 2026-11-28?,https://polymarket.com/market/por-mor-cds-2026-11-28-mor,,"Yes,No",2026-11-28T15:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7202000,Will Moreirense FC vs. CD Santa Clara end in a draw?,https://polymarket.com/market/por-mor-cds-2026-11-28-draw,,"Yes,No",2026-11-28T15:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7202038,Will Manchester United FC vs. Brentford FC end in a draw?,https://polymarket.com/market/epl-mun-bre-2026-11-28-draw,,"Yes,No",2026-11-28T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7202130,Exact Score: SC Paderborn 07 2 - 2 FC Schalke 04?,https://polymarket.com/market/bun-scp-s04-2026-11-28-exact-score-2-2,,"Yes,No",2026-11-28T14:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7202330,Spread: Manchester United FC (-1.5),https://polymarket.com/market/epl-mun-bre-2026-11-28-spread-home-1pt5,,"Manchester United FC,Brentford FC",2026-11-28T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7202340,Manchester United FC vs. Brentford FC: O/U 0.5,https://polymarket.com/market/epl-mun-bre-2026-11-28-total-0pt5,,"Over,Under",2026-11-28T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7202342,Manchester United FC vs. Brentford FC: O/U 2.5,https://polymarket.com/market/epl-mun-bre-2026-11-28-total-2pt5,,"Over,Under",2026-11-28T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7202343,Manchester United FC vs. Brentford FC: O/U 3.5,https://polymarket.com/market/epl-mun-bre-2026-11-28-total-3pt5,,"Over,Under",2026-11-28T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7203135,Leeds United FC vs. Coventry City FC: Neither team to score first?,https://polymarket.com/market/epl-lee-cov-2026-11-28-first-to-score-neither,,"Yes,No",2026-11-28T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7204437,Will Ipswich Town FC vs. Aston Villa FC end in a draw?,https://polymarket.com/market/epl-ips-ast-2026-11-28-draw,,"Yes,No",2026-11-28T17:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7204484,Torino FC vs. SS Lazio: O/U 0.5,https://polymarket.com/market/sea-tor-laz-2026-11-28-total-0pt5,,"Over,Under",2026-11-28T17:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7204488,Torino FC vs. SS Lazio: O/U 2.5,https://polymarket.com/market/sea-tor-laz-2026-11-28-total-2pt5,,"Over,Under",2026-11-28T17:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7204649,Ipswich Town FC vs. Aston Villa FC: O/U 0.5,https://polymarket.com/market/epl-ips-ast-2026-11-28-total-0pt5,,"Over,Under",2026-11-28T17:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7204895,Elche CF vs. Club Atlético de Madrid: O/U 0.5,https://polymarket.com/market/lal-elc-mad-2026-11-28-total-0pt5,,"Over,Under",2026-11-28T17:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7204897,Elche CF vs. Club Atlético de Madrid: O/U 2.5,https://polymarket.com/market/lal-elc-mad-2026-11-28-total-2pt5,,"Over,Under",2026-11-28T17:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7204898,Elche CF vs. Club Atlético de Madrid: O/U 3.5,https://polymarket.com/market/lal-elc-mad-2026-11-28-total-3pt5,,"Over,Under",2026-11-28T17:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7204899,Elche CF vs. Club Atlético de Madrid: O/U 4.5,https://polymarket.com/market/lal-elc-mad-2026-11-28-total-4pt5,,"Over,Under",2026-11-28T17:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7206859,Will Paris Saint-Germain FC win on 2026-11-28?,https://polymarket.com/market/fl1-psg-lor-2026-11-28-psg,,"Yes,No",2026-11-28T19:45:00+00:00,2026-11-28T13:22:19+00:00,0,
+7206866,Spread: Deportivo Alavés (-1.5),https://polymarket.com/market/lal-rea-ala-2026-11-28-spread-away-1pt5,,"Deportivo Alavés,Real Madrid CF",2026-11-28T20:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7206867,Spread: Real Madrid CF (-2.5),https://polymarket.com/market/lal-rea-ala-2026-11-28-spread-home-2pt5,,"Real Madrid CF,Deportivo Alavés",2026-11-28T20:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7206875,Real Madrid CF vs. Deportivo Alavés: O/U 0.5,https://polymarket.com/market/lal-rea-ala-2026-11-28-total-0pt5,,"Over,Under",2026-11-28T20:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7207224,Le Mans FC vs. Lille OSC: O/U 1.5,https://polymarket.com/market/fl1-lmf-lil-2026-11-28-total-1pt5,,"Over,Under",2026-11-28T19:45:00+00:00,2026-11-28T13:22:19+00:00,0,
+7207225,Le Mans FC vs. Lille OSC: O/U 2.5,https://polymarket.com/market/fl1-lmf-lil-2026-11-28-total-2pt5,,"Over,Under",2026-11-28T19:45:00+00:00,2026-11-28T13:22:19+00:00,0,
+7207355,OGC Nice vs. ES Troyes AC: O/U 2.5,https://polymarket.com/market/fl1-ogc-tro-2026-11-28-total-2pt5,,"Over,Under",2026-11-28T19:45:00+00:00,2026-11-28T13:22:19+00:00,0,
+7208449,Exact Score: Real Madrid CF 2 - 1 Deportivo Alavés?,https://polymarket.com/market/lal-rea-ala-2026-11-28-exact-score-2-1,,"Yes,No",2026-11-28T20:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7230176,Will Wigan Athletic FC win on 2026-11-28?,https://polymarket.com/market/el1-wig-ply-2026-11-28-wig,,"Yes,No",2026-11-28T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7230177,Will Wigan Athletic FC vs. Plymouth Argyle FC end in a draw?,https://polymarket.com/market/el1-wig-ply-2026-11-28-draw,,"Yes,No",2026-11-28T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7230243,POT Iraklis vs. Panaitolikos Agrinio: O/U 2.5,https://polymarket.com/market/gre1-tri-pa-2026-11-28-total-2pt5,,"Over,Under",2026-11-28T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7230549,Will Salford City FC vs. Gillingham FC end in a draw?,https://polymarket.com/market/el2-sal-gil-2026-11-28-draw,,"Yes,No",2026-11-28T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7230558,Will Rochdale AFC vs. Barnet FC end in a draw?,https://polymarket.com/market/el2-roc-bar-2026-11-28-draw,,"Yes,No",2026-11-28T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7232561,Will Manchester City FC win on 2026-11-29?,https://polymarket.com/market/epl-ars-mac-2026-11-29-mac,,"Yes,No",2026-11-29T16:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7236867,KVC Westerlo vs. RAAL La Louviere: O/U 2.5,https://polymarket.com/market/bel1-wes-raal-2026-11-28-total-2pt5,,"Over,Under",2026-11-28T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7243149,Will Helmond Sport win on 2026-11-28?,https://polymarket.com/market/ned2-emm-hel-2026-11-28-hel,,"Yes,No",2026-11-28T15:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7251301,AFC Wimbledon vs. Barnsley FC: O/U 2.5,https://polymarket.com/market/el1-wim-bar-2026-11-28-total-2pt5,,"Over,Under",2026-11-28T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7251302,AFC Wimbledon vs. Barnsley FC: O/U 3.5,https://polymarket.com/market/el1-wim-bar-2026-11-28-total-3pt5,,"Over,Under",2026-11-28T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7251380,Stockport County FC vs. Leyton Orient FC: O/U 3.5,https://polymarket.com/market/el1-sto-ley-2026-11-28-total-3pt5,,"Over,Under",2026-11-28T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7251572,Luton Town FC vs. Oxford United FC: O/U 2.5,https://polymarket.com/market/el1-lut-oxf-2026-11-28-total-2pt5,,"Over,Under",2026-11-28T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7257629,VfL Osnabrück vs. Hannover 96: O/U 2.5,https://polymarket.com/market/bl2-vfl-h96-2026-11-28-total-2pt5,,"Over,Under",2026-11-28T19:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7260534,"Will the price of Bitcoin be between $54,000 and $56,000 on November 29?",https://polymarket.com/market/will-the-price-of-bitcoin-be-between-54000-56000-on-november-29-2026,,"Yes,No",2026-11-29T17:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7271024,Spread: Washington State (-2.5),https://polymarket.com/market/cfb-sdst-washst-2026-11-28-spread-home-2pt5,,"Washington State,San Diego State",2026-11-28T23:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7271072,Spread: Texas State (-7.5),https://polymarket.com/market/cfb-txst-utahst-2026-11-28-spread-away-7pt5,,"Texas State,Utah State",2026-11-29T02:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7287730,"Will ""The Hunger Games: Sunrise on the Reaping"" 2nd Weekend Box Office be between 55m and 60m?",https://polymarket.com/market/will-the-hunger-games-sunrise-on-the-reaping-2nd-weekend-box-office-be-between-55m-and-60m,,"Yes,No",2026-11-29T12:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7288616,"Will the price of Bitcoin be above $62,000 on November 30?",https://polymarket.com/market/bitcoin-above-62k-on-november-30-2026,,"Yes,No",2026-11-30T17:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7301931,"Will Elon Musk post 320-339 tweets from November 27 to December 4, 2026?",https://polymarket.com/market/elon-musk-of-tweets-november-27-december-4-2026-320-339,,"Yes,No",2026-12-04T17:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7301946,"Will Elon Musk post 380-399 tweets from November 27 to December 4, 2026?",https://polymarket.com/market/elon-musk-of-tweets-november-27-december-4-2026-380-399,,"Yes,No",2026-12-04T17:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7303913,Will FC Volendam win on 2026-11-29?,https://polymarket.com/market/ned2-vol-ein-2026-11-29-vol,,"Yes,No",2026-11-29T11:15:00+00:00,2026-11-28T13:22:19+00:00,0,
+7303914,Will FC Volendam vs. FC Eindhoven end in a draw?,https://polymarket.com/market/ned2-vol-ein-2026-11-29-draw,,"Yes,No",2026-11-29T11:15:00+00:00,2026-11-28T13:22:19+00:00,0,
+7303915,Will FC Eindhoven win on 2026-11-29?,https://polymarket.com/market/ned2-vol-ein-2026-11-29-ein,,"Yes,No",2026-11-29T11:15:00+00:00,2026-11-28T13:22:19+00:00,0,
+7311729,Will FK Teplice win on 2026-11-28?,https://polymarket.com/market/cze1-fkt-fsl-2026-11-28-fkt,,"Yes,No",2026-11-28T14:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7311730,Will FK Teplice vs. FC Slovan Liberec end in a draw?,https://polymarket.com/market/cze1-fkt-fsl-2026-11-28-draw,,"Yes,No",2026-11-28T14:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7312400,Will Burnley FC win on 2026-11-28?,https://polymarket.com/market/elc-mil-bur-2026-11-28-bur,,"Yes,No",2026-11-28T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7312754,Will SBV Excelsior vs. Telstar 1963 end in a draw?,https://polymarket.com/market/ere-exc-tel-2026-11-28-draw,,"Yes,No",2026-11-28T15:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7312755,Will Telstar 1963 win on 2026-11-28?,https://polymarket.com/market/ere-exc-tel-2026-11-28-tel,,"Yes,No",2026-11-28T15:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7314283,"Will the price of Ethereum be above $1,500 on December 1?",https://polymarket.com/market/ethereum-above-1500-on-december-1-2026,,"Yes,No",2026-12-01T17:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7324408,Will Houston Dynamo vs. San Jose Earthquakes end in a draw?,https://polymarket.com/market/mls-hou-sje-2026-11-28-draw,,"Yes,No",2026-11-28T19:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7324410,Will San Jose Earthquakes win on 2026-11-28?,https://polymarket.com/market/mls-hou-sje-2026-11-28-sje,,"Yes,No",2026-11-28T19:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7326229,Will SE Palmeiras win on 2026-11-28?,https://polymarket.com/market/lib-pal-est-2026-11-28-pal,,"Yes,No",2026-11-28T20:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7326231,Will Estudiantes de La Plata win on 2026-11-28?,https://polymarket.com/market/lib-pal-est-2026-11-28-est,,"Yes,No",2026-11-28T20:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7328358,Carrarese Calcio vs. SS Juve Stabia: O/U 2.5,https://polymarket.com/market/itsb-car-sta-2026-11-28-total-2pt5,,"Over,Under",2026-11-28T14:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7330162,Will CD Oriente Petrolero win on 2026-11-28?,https://polymarket.com/market/bol1-nap-ori-2026-11-28-ori,,"Yes,No",2026-11-28T23:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7330847,"Will ""The Trials of Karen Read: Limited Series"" be the top global Netflix show this week?",https://polymarket.com/market/will-the-trials-of-karen-read-limited-series-be-the-top-global-netflix-show-this-week,,"Yes,No",2026-12-02T04:59:00+00:00,2026-11-28T13:22:19+00:00,0,
+7330945,"Will ""Guarding Stars"" be the #2 US Netflix movie this week?",https://polymarket.com/market/will-guarding-stars-be-the-2-us-netflix-movie-this-week-20261201,,"Yes,No",2026-12-02T04:59:00+00:00,2026-11-28T13:22:19+00:00,0,
+7331486,Dundee United FC vs. St Johnstone FC: O/U 3.5,https://polymarket.com/market/scop-dun-joh-2026-11-28-total-3pt5,,"Over,Under",2026-11-28T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7340009,Counter-Strike: ex-Sashi Academy vs Fortress - Map 1 Winner,https://polymarket.com/market/cs2-sashia1-for10-2026-11-28-game1,,"ex-Sashi Academy,Fortress",2026-11-28T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7340010,Counter-Strike: ex-Sashi Academy vs Fortress - Map 2 Winner,https://polymarket.com/market/cs2-sashia1-for10-2026-11-28-game2,,"ex-Sashi Academy,Fortress",2026-11-28T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7340011,Counter-Strike: ex-Sashi Academy vs Fortress (BO3) - European Pro League Series 11 Closed Qualifier Group B,https://polymarket.com/market/cs2-sashia1-for10-2026-11-28,,"ex-Sashi Academy,Fortress",2026-11-28T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7342604,Counter-Strike: MASONIC vs Donstu Esports (BO3) - European Pro League Series 11 Closed Qualifier Group B,https://polymarket.com/market/cs2-msc-don-2026-11-28,,"MASONIC,Donstu Esports",2026-11-28T17:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7343103,Spread: Al Wasl FC (-1.5),https://polymarket.com/market/uae1-aw-ald-2026-11-28-spread-home-1pt5,,"Al Wasl FC,Al Dhafra SSC",2026-11-28T14:15:00+00:00,2026-11-28T13:22:19+00:00,0,
+7343105,Spread: Al Wasl FC (-2.5),https://polymarket.com/market/uae1-aw-ald-2026-11-28-spread-home-2pt5,,"Al Wasl FC,Al Dhafra SSC",2026-11-28T14:15:00+00:00,2026-11-28T13:22:19+00:00,0,
+7343416,"Big Bash League, Women: Melbourne Renegades vs Melbourne Stars",https://polymarket.com/market/cricwbbl-mer-mes-2026-11-27,,"Melbourne Renegades,Melbourne Stars",2026-12-05T04:40:00+00:00,2026-11-28T13:22:19+00:00,0,
+7344148,Botafogo FR vs. EC Bahia: O/U 2.5,https://polymarket.com/market/bra-bot-bah-2026-11-28-total-2pt5,,"Over,Under",2026-11-29T00:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7344149,Botafogo FR vs. EC Bahia: O/U 3.5,https://polymarket.com/market/bra-bot-bah-2026-11-28-total-3pt5,,"Over,Under",2026-11-29T00:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7345900,FK Teplice vs. FC Slovan Liberec: O/U 2.5,https://polymarket.com/market/cze1-fkt-fsl-2026-11-28-total-2pt5,,"Over,Under",2026-11-28T14:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7347413,Gaziantep FK vs. Amed Sportif: O/U 2.5,https://polymarket.com/market/tur-gfk-ame-2026-11-28-total-2pt5,,"Over,Under",2026-11-28T16:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7349642,Will Kristiansund BK win on 2026-11-29?,https://polymarket.com/market/nor-bra-kbk-2026-11-29-kbk,,"Yes,No",2026-11-29T16:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7350342,Rosenborg BK vs. Molde FK: O/U 3.5,https://polymarket.com/market/nor-rbk-mol-2026-11-28-total-3pt5,,"Over,Under",2026-11-28T17:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7350343,Rosenborg BK vs. Molde FK: O/U 4.5,https://polymarket.com/market/nor-rbk-mol-2026-11-28-total-4pt5,,"Over,Under",2026-11-28T17:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7351307,"Big Bash League, Women: Sydney Thunder vs Sydney Sixers",https://polymarket.com/market/cricwbbl-syt-sys-2026-11-28,,"Sydney Thunder,Sydney Sixers",2026-12-05T08:10:00+00:00,2026-11-28T13:22:19+00:00,0,
+7353143,Will FK Zemun win on 2026-11-28?,https://polymarket.com/market/srb-zem-rkg-2026-11-28-zem,,"Yes,No",2026-11-30T13:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7353144,Will FK Zemun vs. FK Radnicki 1923 Kragujevac end in a draw?,https://polymarket.com/market/srb-zem-rkg-2026-11-28-draw,,"Yes,No",2026-11-30T13:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7353145,Will FK Radnicki 1923 Kragujevac win on 2026-11-28?,https://polymarket.com/market/srb-zem-rkg-2026-11-28-rkg,,"Yes,No",2026-11-30T13:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7353517,FK Zemun vs. FK Radnicki 1923 Kragujevac: O/U 0.5,https://polymarket.com/market/srb-zem-rkg-2026-11-28-total-0pt5,,"Over,Under",2026-11-30T13:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7354148,FK Zemun vs. FK Radnicki 1923 Kragujevac: Draw at halftime?,https://polymarket.com/market/srb-zem-rkg-2026-11-28-halftime-result-draw,,"Yes,No",2026-11-30T13:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7354150,Exact Score: FK Zemun 0 - 0 FK Radnicki 1923 Kragujevac?,https://polymarket.com/market/srb-zem-rkg-2026-11-28-exact-score-0-0,,"Yes,No",2026-11-30T13:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7363284,International League T20: Desert Vipers vs Mi Emirates,https://polymarket.com/market/cricilt20-des-emi-2026-11-28,,"Desert Vipers,Mi Emirates",2026-12-05T10:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7365942,Counter-Strike: Prodigies vs Fire Flux Esports (BO3) - United21 Group C,https://polymarket.com/market/cs2-prd1-ff-2026-11-29,,"Prodigies,Fire Flux Esports",2026-11-29T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7366889,FK Partizan Belgrade vs. FK Radnicki Nis: O/U 3.5,https://polymarket.com/market/srb-par-rdn-2026-11-28-total-3pt5,,"Over,Under",2026-11-28T17:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7372476,Ethereum Up or Down on November 28?,https://polymarket.com/market/eth-updown-1d-1795798800,,"Up,Down",2026-11-28T17:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7372500,"Will Elon Musk post 40-64 tweets from November 28 to November 30, 2026?",https://polymarket.com/market/elon-musk-of-tweets-november-28-november-30-2026-40-64,,"Yes,No",2026-11-30T17:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7372502,"Will Elon Musk post 90-114 tweets from November 28 to November 30, 2026?",https://polymarket.com/market/elon-musk-of-tweets-november-28-november-30-2026-90-114,,"Yes,No",2026-11-30T17:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7377889,Barcelona SC vs. SD Aucas: O/U 2.5,https://polymarket.com/market/ecu1-bsc-sda-2026-11-29-total-2pt5,,"Over,Under",2026-11-28T21:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7380577,Exact Score: Toulouse FC 1 - 0 Paris Saint-Germain FC?,https://polymarket.com/market/fl1-tou-psg-2026-12-04-exact-score-1-0,,"Yes,No",2026-12-04T19:45:00+00:00,2026-11-28T13:22:19+00:00,0,
+7380597,Exact Score: Toulouse FC 2 - 4 Paris Saint-Germain FC?,https://polymarket.com/market/fl1-tou-psg-2026-12-04-exact-score-2-4,,"Yes,No",2026-12-04T19:45:00+00:00,2026-11-28T13:22:19+00:00,0,
+7383716,Counter-Strike: QUAZAR vs KAMUI (BO3) - Exort Fiesta Playoffs,https://polymarket.com/market/cs2-qua1-kamui-2026-11-28,,"QUAZAR,KAMUI",2026-11-28T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7387218,Will the highest temperature in Seoul (Incheon) be 7°C on November 29?,https://polymarket.com/market/highest-temperature-in-seoul-on-november-29-2026-7c,,"Yes,No",2026-11-29T12:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7387287,Will the highest temperature in Tokyo be 15°C on November 29?,https://polymarket.com/market/highest-temperature-in-tokyo-on-november-29-2026-15c,,"Yes,No",2026-11-29T12:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7387288,Will the highest temperature in Tokyo be 16°C on November 29?,https://polymarket.com/market/highest-temperature-in-tokyo-on-november-29-2026-16c,,"Yes,No",2026-11-29T12:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7387289,Will the highest temperature in Tokyo be 17°C on November 29?,https://polymarket.com/market/highest-temperature-in-tokyo-on-november-29-2026-17c,,"Yes,No",2026-11-29T12:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7387397,Will the highest temperature in Wuhan be 20°C on November 29?,https://polymarket.com/market/highest-temperature-in-wuhan-on-november-29-2026-20c,,"Yes,No",2026-11-29T12:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7387475,Will the highest temperature in Helsinki be 2°C on November 29?,https://polymarket.com/market/highest-temperature-in-helsinki-on-november-29-2026-2c,,"Yes,No",2026-11-29T12:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7389639,Democratic 2028 presidential odds 64-66% on December 4?,https://polymarket.com/market/democratic-2028-presidential-odds-64-66-on-december-4,,"Yes,No",2026-12-04T17:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7389640,Democratic 2028 presidential odds 66-68% on December 4?,https://polymarket.com/market/democratic-2028-presidential-odds-66-68-on-december-4,,"Yes,No",2026-12-04T17:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7390701,W15 Antalya: Anna Petkovic vs Federica Trevisan,https://polymarket.com/market/itf-petkov1-trevis1-2026-11-28,,"Anna Petkovic,Federica Trevisan",2026-12-05T08:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7390969,M15 Madrid: Alejandro Garcia Carbajal vs Sergi Perez Contri,https://polymarket.com/market/itf-carbaj1-contri1-2026-11-28,,"Alejandro Garcia Carbajal,Sergi Perez Contri",2026-12-05T09:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7393476,"Iran full airspace closure by December 15, 2026?",https://polymarket.com/market/iran-full-airspace-closure-by-december-15-2026,,"Yes,No",2026-12-16T04:59:00+00:00,2026-11-28T13:22:19+00:00,0,
+7393592,Dota 2: Team Yandex vs Team Liquid - Game 2 Winner,https://polymarket.com/market/dota2-ty-liquid-2026-11-28-game2,,"Team Yandex,Team Liquid",2026-11-28T17:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7393996,Valorant: Unsettled Resentment vs Any Questions Gaming (BO5) - China National Tournament Split Omega: Pro Division Playoffs,https://polymarket.com/market/val-ur1-aq-2026-11-28,,"Unsettled Resentment,Any Questions Gaming",2026-11-28T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7394314,Dota 2: V vs Zero Tenacity (BO3) - Esports Pro Circuit  Group A,https://polymarket.com/market/dota2-v2-z10-2026-11-28,,"V,Zero Tenacity",2026-11-28T21:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7395020,W15 Sharm ElSheikh: Karla Popovic vs Sandra Samir,https://polymarket.com/market/itf-popovi1-samir1-2026-11-28,,"Karla Popovic,Sandra Samir",2026-12-05T08:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7395023,W75 Trnava: Aliona Falei vs Suzan Lamens,https://polymarket.com/market/itf-falei1-lamens1-2026-11-28,,"Aliona Falei,Suzan Lamens",2026-12-05T13:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7395235,Crusaders FC vs. Linfield FC: O/U 3.5,https://polymarket.com/market/nirl1-cru-lin-2026-11-28-total-3pt5,,"Over,Under",2026-11-28T14:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7395787,Monastir 2: Semen Pankin vs Giorgio Tabacco,https://polymarket.com/market/atp-pankin-tabacco-2026-11-28,,"Semen Pankin,Giorgio Tabacco",2026-12-05T10:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7396101,M15 Monastir: Kris van Wyk vs Sebastiano Cocola,https://polymarket.com/market/itf-wyk1-cocola1-2026-11-28,,"Kris van Wyk,Sebastiano Cocola",2026-12-05T09:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7396620,SBV Excelsior vs. Telstar 1963: O/U 2.5,https://polymarket.com/market/ere-exc-tel-2026-11-28-total-2pt5,,"Over,Under",2026-11-28T15:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7396707,W15 Monastir: Seo Yun Choi vs Iva Marinkovic,https://polymarket.com/market/itf-choi4-marink1-2026-11-28,,"Seo Yun Choi,Iva Marinkovic",2026-12-05T09:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7397276,Exact Score: Any Other Score?,https://polymarket.com/market/por-nac-ben-2026-12-05-exact-score-any-other,,"Yes,No",2026-12-05T15:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7397335,Exact Score: Any Other Score?,https://polymarket.com/market/epl-ast-cry-2026-12-05-exact-score-any-other,,"Yes,No",2026-12-05T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7397378,Exact Score: Any Other Score?,https://polymarket.com/market/epl-bou-hul-2026-12-05-exact-score-any-other,,"Yes,No",2026-12-05T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7397421,Exact Score: Any Other Score?,https://polymarket.com/market/epl-lee-ips-2026-12-05-exact-score-any-other,,"Yes,No",2026-12-05T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7397464,Exact Score: Any Other Score?,https://polymarket.com/market/epl-mun-cov-2026-12-05-exact-score-any-other,,"Yes,No",2026-12-05T15:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7397718,Exact Score: Any Other Score?,https://polymarket.com/market/lal-ray-lev-2026-12-05-exact-score-any-other,,"Yes,No",2026-12-05T15:15:00+00:00,2026-11-28T13:22:19+00:00,0,
+7397803,W50 Ortisei: Weronika Ewald vs Ekaterina Perelygina,https://polymarket.com/market/itf-ewald1-perely1-2026-11-28,,"Weronika Ewald,Ekaterina Perelygina",2026-12-05T09:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7397823,"Will Ethereum reach $1,700 in November?",https://polymarket.com/market/will-ethereum-reach-1700-in-november-2026-from-november-27,,"Yes,No",2026-12-01T05:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7397870,Exact Score: Any Other Score?,https://polymarket.com/market/fl1-lil-aja-2026-12-05-exact-score-any-other,,"Yes,No",2026-12-05T16:15:00+00:00,2026-11-28T13:22:19+00:00,0,
+7398281,"Will Bitcoin reach $62,000 November 23-29?",https://polymarket.com/market/will-bitcoin-reach-62k-november-23-29-2026-from-november-27,,"Yes,No",2026-11-30T05:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7399042,Exact Score: Any Other Score?,https://polymarket.com/market/sea-fro-int-2026-12-05-exact-score-any-other,,"Yes,No",2026-12-05T17:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7399147,Exact Score: Any Other Score?,https://polymarket.com/market/epl-not-bri-2026-12-05-exact-score-any-other,,"Yes,No",2026-12-05T17:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7399352,Exact Score: Any Other Score?,https://polymarket.com/market/bun-ein-wer-2026-12-05-exact-score-any-other,,"Yes,No",2026-12-05T17:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7399402,M25 Hradec Kralove: Tadeas Paroulek vs Karl Friberg,https://polymarket.com/market/itf-paroul1-friber1-2026-11-28,,"Tadeas Paroulek,Karl Friberg",2026-12-05T10:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7399631,Exact Score: Any Other Score?,https://polymarket.com/market/lal-vil-rso-2026-12-05-exact-score-any-other,,"Yes,No",2026-12-05T17:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7400216,Dota 2: Inner Circle vs Power Rangers (BO5) - European Pro League Playoffs,https://polymarket.com/market/dota2-ic-pr1-2026-11-28,,"Inner Circle,Power Rangers",2026-11-28T20:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7400474,Exact Score: Any Other Score?,https://polymarket.com/market/por-cds-por-2026-12-05-exact-score-any-other,,"Yes,No",2026-12-05T18:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7401258,Houston Dynamo vs. San Jose Earthquakes: O/U 2.5,https://polymarket.com/market/mls-hou-sje-2026-11-28-total-2pt5,,"Over,Under",2026-11-28T19:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7401259,Houston Dynamo vs. San Jose Earthquakes: O/U 3.5,https://polymarket.com/market/mls-hou-sje-2026-11-28-total-3pt5,,"Over,Under",2026-11-28T19:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7401940,Spread: Hornets (-6.5),https://polymarket.com/market/nba-bkn-cha-2026-11-28-spread-home-6pt5,,"Hornets,Nets",2026-11-28T23:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7401941,Spread: Bulls (-2.5),https://polymarket.com/market/nba-ind-chi-2026-11-28-spread-home-2pt5,,"Bulls,Pacers",2026-11-29T01:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7401942,Spread: Thunder (-11.5),https://polymarket.com/market/nba-okc-mil-2026-11-28-spread-away-11pt5,,"Thunder,Bucks",2026-11-29T01:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7401960,Spread: Magic (-3.5),https://polymarket.com/market/nba-orl-was-2026-11-28-spread-away-3pt5,,"Magic,Wizards",2026-11-28T22:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7401968,Pacers vs. Bulls: O/U 236.5,https://polymarket.com/market/nba-ind-chi-2026-11-28-total-236pt5,,"Over,Under",2026-11-29T01:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7401969,Thunder vs. Bucks: O/U 228.5,https://polymarket.com/market/nba-okc-mil-2026-11-28-total-228pt5,,"Over,Under",2026-11-29T01:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7403016,Exact Score: Any Other Score?,https://polymarket.com/market/fl1-rcl-hac-2026-12-05-exact-score-any-other,,"Yes,No",2026-12-05T19:45:00+00:00,2026-11-28T13:22:19+00:00,0,
+7403059,Exact Score: Any Other Score?,https://polymarket.com/market/fl1-asm-ang-2026-12-05-exact-score-any-other,,"Yes,No",2026-12-05T19:45:00+00:00,2026-11-28T13:22:19+00:00,0,
+7403102,Exact Score: Any Other Score?,https://polymarket.com/market/fl1-str-lor-2026-12-05-exact-score-any-other,,"Yes,No",2026-12-05T19:45:00+00:00,2026-11-28T13:22:19+00:00,0,
+7403145,Exact Score: Any Other Score?,https://polymarket.com/market/fl1-pfc-lmf-2026-12-05-exact-score-any-other,,"Yes,No",2026-12-05T19:45:00+00:00,2026-11-28T13:22:19+00:00,0,
+7404612,Counter-Strike: Rune Eaters vs ex-INOX Division (BO3) - Exort Fiesta Playoffs,https://polymarket.com/market/cs2-run2-inox1-2026-11-28,,"Rune Eaters,ex-INOX Division",2026-11-28T18:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7411385,Spread: Rockets (-12.5),https://polymarket.com/market/nba-phi-hou-2026-11-28-spread-home-12pt5,,"Rockets,76ers",2026-11-29T01:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7411386,76ers vs. Rockets: O/U 221.5,https://polymarket.com/market/nba-phi-hou-2026-11-28-total-221pt5,,"Over,Under",2026-11-29T01:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7411387,Spread: Rockets (-11.5),https://polymarket.com/market/nba-phi-hou-2026-11-28-spread-home-11pt5,,"Rockets,76ers",2026-11-29T01:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7411388,76ers vs. Rockets: O/U 219.5,https://polymarket.com/market/nba-phi-hou-2026-11-28-total-219pt5,,"Over,Under",2026-11-29T01:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7411390,76ers vs. Rockets: O/U 223.5,https://polymarket.com/market/nba-phi-hou-2026-11-28-total-223pt5,,"Over,Under",2026-11-29T01:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7411391,Spread: Rockets (-10.5),https://polymarket.com/market/nba-phi-hou-2026-11-28-spread-home-10pt5,,"Rockets,76ers",2026-11-29T01:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7411740,"Will Bitcoin reach $65,000 on November 28?",https://polymarket.com/market/will-bitcoin-reach-65k-on-november-28-2026,,"Yes,No",2026-11-29T05:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7411743,"Will Bitcoin reach $64,000 on November 28?",https://polymarket.com/market/will-bitcoin-reach-64k-on-november-28-2026,,"Yes,No",2026-11-29T05:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7411746,"Will Bitcoin reach $63,000 on November 28?",https://polymarket.com/market/will-bitcoin-reach-63k-on-november-28-2026,,"Yes,No",2026-11-29T05:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7411749,"Will Bitcoin reach $62,000 on November 28?",https://polymarket.com/market/will-bitcoin-reach-62k-on-november-28-2026,,"Yes,No",2026-11-29T05:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7411752,"Will Bitcoin reach $61,000 on November 28?",https://polymarket.com/market/will-bitcoin-reach-61k-on-november-28-2026,,"Yes,No",2026-11-29T05:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7411755,"Will Bitcoin reach $60,000 on November 28?",https://polymarket.com/market/will-bitcoin-reach-60k-on-november-28-2026,,"Yes,No",2026-11-29T05:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7411758,"Will Bitcoin dip to $59,000 on November 28?",https://polymarket.com/market/will-bitcoin-dip-to-59k-on-november-28-2026,,"Yes,No",2026-11-29T05:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7411761,"Will Bitcoin dip to $58,000 on November 28?",https://polymarket.com/market/will-bitcoin-dip-to-58k-on-november-28-2026,,"Yes,No",2026-11-29T05:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7411764,"Will Bitcoin dip to $57,000 on November 28?",https://polymarket.com/market/will-bitcoin-dip-to-57k-on-november-28-2026,,"Yes,No",2026-11-29T05:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7411766,"Will Bitcoin dip to $56,000 on November 28?",https://polymarket.com/market/will-bitcoin-dip-to-56k-on-november-28-2026,,"Yes,No",2026-11-29T05:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7411768,"Will Bitcoin dip to $55,000 on November 28?",https://polymarket.com/market/will-bitcoin-dip-to-55k-on-november-28-2026,,"Yes,No",2026-11-29T05:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7411770,"Will Bitcoin dip to $54,000 on November 28?",https://polymarket.com/market/will-bitcoin-dip-to-54k-on-november-28-2026,,"Yes,No",2026-11-29T05:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7411796,"Will Ethereum reach $1,700 on November 28?",https://polymarket.com/market/will-ethereum-reach-1700-on-november-28-2026,,"Yes,No",2026-11-29T05:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7411800,"Will Ethereum dip to $1,600 on November 28?",https://polymarket.com/market/will-ethereum-dip-to-1600-on-november-28-2026,,"Yes,No",2026-11-29T05:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7411801,"Will Ethereum dip to $1,550 on November 28?",https://polymarket.com/market/will-ethereum-dip-to-1550-on-november-28-2026,,"Yes,No",2026-11-29T05:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7415118,Valorant: Enterprise Esports vs GIANTX (BO3) - VCT EMEA Kickoff: Europe - Qualifier Swiss Stage,https://polymarket.com/market/val-ep1-gx-2026-11-28,,"Enterprise Esports,GIANTX",2026-11-29T00:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7415281,Counter-Strike: MIBR vs Imperial (BO1) - PGL Major Singapore Stage 2,https://polymarket.com/market/cs2-mibr-imp11-2026-11-28,,"MIBR,Imperial",2026-11-28T18:00:00+00:00,2026-11-28T13:22:19+00:00,0,
+7415287,Counter-Strike: FlyQuest vs PVISION (BO1) - PGL Major Singapore Stage 2,https://polymarket.com/market/cs2-fly-pv-2026-11-28,,"FlyQuest,PVISION",2026-11-28T19:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7415288,Map 1 Rounds Handicap: PVISION (-3.5) vs FlyQuest (+3.5),https://polymarket.com/market/cs2-fly-pv-2026-11-28-game1-round-handicap-pv-3pt5,,"PVISION,FlyQuest",2026-11-28T19:30:00+00:00,2026-11-28T13:22:19+00:00,0,
+7415290,Counter-Strike: Natus Vincere vs Astralis (BO1) - PGL Major Singapore Stage 2,https://polymarket.com/market/cs2-navi-ast10-2026-11-28,,"Natus Vincere,Astralis",2026-11-28T18:45:00+00:00,2026-11-28T13:22:19+00:00,0,
+7415291,Map 1 Rounds Handicap: Natus Vincere (-3.5) vs Astralis (+3.5),https://polymarket.com/market/cs2-navi-ast10-2026-11-28-game1-round-handicap-navi-3pt5,,"Natus Vincere,Astralis",2026-11-28T18:45:00+00:00,2026-11-28T13:22:19+00:00,0,
+7416090,Davis Cup: Cameron Norrie vs. Rafael Jodar,https://polymarket.com/market/daviscup-norrie-jodar-2026-11-28,,"Cameron Norrie,Rafael Jodar",2026-12-05T11:00:00+00:00,2026-11-28T13:22:19+00:00,0,
