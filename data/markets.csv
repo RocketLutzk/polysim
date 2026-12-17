@@ -19393,7 +19393,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 5727014,Bank of England increases interest rates by 25 bps after December 2026 meeting?,https://polymarket.com/market/bank-of-england-increases-interest-rates-by-25-bps-after-december-2026-meeting,,"Yes,No",2026-12-17T23:59:00+00:00,2026-11-17T00:51:13+00:00,1,1
 5727015,Bank of England increases interest rates by 50+ bps after December 2026 meeting?,https://polymarket.com/market/bank-of-england-increases-interest-rates-by-50-bps-after-december-2026-meeting,,"Yes,No",2026-12-17T23:59:00+00:00,2026-11-17T00:51:13+00:00,0,
 5756405,Bank of Mexico decreases interest rates by 25 bps after December 2026 meeting?,https://polymarket.com/market/bank-of-mexico-decreases-interest-rates-by-25-bps-after-december-2026-meeting,,"Yes,No",2026-12-17T23:59:00+00:00,2026-11-17T00:51:13+00:00,0,
-5756407,No change in Bank of Mexico’s interest rates after December 2026 meeting?,https://polymarket.com/market/no-change-in-bank-of-mexico-interest-rates-after-december-2026-meeting,,"Yes,No",2026-12-17T23:59:00+00:00,2026-11-17T00:51:13+00:00,0,
+5756407,No change in Bank of Mexico’s interest rates after December 2026 meeting?,https://polymarket.com/market/no-change-in-bank-of-mexico-interest-rates-after-december-2026-meeting,,"Yes,No",2026-12-17T23:59:00+00:00,2026-11-17T00:51:13+00:00,1,0
 5778706,Will Moog (MOG.A) beat quarterly earnings?,https://polymarket.com/market/mogpta-quarterly-earnings-nongaap-eps-10-30-2026-2pt77,,"Yes,No",2026-11-20T14:00:00+00:00,2026-11-17T00:51:13+00:00,1,0
 5785091,Will the Central Bank of Colombia make no change to the monetary policy interest rate at the December meeting?,https://polymarket.com/market/will-the-central-bank-of-colombia-make-no-change-to-the-monetary-policy-interest-rate-at-the-december-2026-meeting,,"Yes,No",2026-12-18T00:00:00+00:00,2026-11-17T00:51:13+00:00,0,
 5785092,Will the Central Bank of Colombia increase the monetary policy interest rate by 25 bps at the December meeting?,https://polymarket.com/market/will-the-central-bank-of-colombia-increase-the-monetary-policy-interest-rate-by-25-bps-at-the-december-2026-meeting,,"Yes,No",2026-12-18T00:00:00+00:00,2026-11-17T00:51:13+00:00,0,
@@ -24479,7 +24479,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7364040,Will the highest temperature in Busan be 12°C on November 28?,https://polymarket.com/market/highest-temperature-in-busan-on-november-28-2026-12c,,"Yes,No",2026-11-28T12:00:00+00:00,2026-11-28T04:22:40+00:00,0,
 7364043,Will the highest temperature in Busan be 15°C on November 28?,https://polymarket.com/market/highest-temperature-in-busan-on-november-28-2026-15c,,"Yes,No",2026-11-28T12:00:00+00:00,2026-11-28T04:22:40+00:00,0,
 7364296,Will the lowest temperature in Hong Kong be 21°C on November 28?,https://polymarket.com/market/lowest-temperature-in-hong-kong-on-november-28-2026-21c,,"Yes,No",2026-11-28T12:00:00+00:00,2026-11-28T04:22:40+00:00,1,0
-7366995,Will Sheikh Hasina return to Bangladesh by December 17?,https://polymarket.com/market/will-sheikh-hasina-return-to-bangladesh-by-december-17,,"Yes,No",2026-12-17T17:59:00+00:00,2026-11-28T04:22:40+00:00,0,
+7366995,Will Sheikh Hasina return to Bangladesh by December 17?,https://polymarket.com/market/will-sheikh-hasina-return-to-bangladesh-by-december-17,,"Yes,No",2026-12-17T17:59:00+00:00,2026-11-28T04:22:40+00:00,1,1
 7371798,"Will ""Ebenezer"" 3rd Weekend Box Office be at least 8.5m?",https://polymarket.com/market/will-ebenezer-3rd-weekend-box-office-be-at-least-8pt5m,,"Yes,No",2026-11-29T12:00:00+00:00,2026-11-28T04:22:40+00:00,1,0
 7380575,Exact Score: Toulouse FC 0 - 0 Paris Saint-Germain FC?,https://polymarket.com/market/fl1-tou-psg-2026-12-04-exact-score-0-0,,"Yes,No",2026-12-04T19:45:00+00:00,2026-11-28T04:22:40+00:00,1,1
 7382566,Counter-Strike: FORZE Reload vs Leo Team (BO3) - CCT Europe Series #15 Group Stage,https://polymarket.com/market/cs2-forzer-leo2-2026-11-28,,"FORZE Reload,Leo Team",2026-11-28T15:00:00+00:00,2026-11-28T04:22:40+00:00,1,1
@@ -26823,7 +26823,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 2677097,Will Russia capture all of Drobysheve by December 31?,https://polymarket.com/market/will-russia-capture-all-of-drobysheve-by-december-31,,"Yes,No",2027-01-01T04:59:00+00:00,2026-12-01T11:47:49+00:00,0,
 2677115,"Will Russia enter Khatnie by December 31, 2026?",https://polymarket.com/market/will-russia-enter-khatnie-by-december-31-2026,,"Yes,No",2027-01-01T04:59:00+00:00,2026-12-01T11:47:49+00:00,0,
 2677132,Will Russia capture Serhiivka by December 31?,https://polymarket.com/market/will-russia-capture-serhiivka-by-december-31,,"Yes,No",2027-01-01T04:59:00+00:00,2026-12-01T11:47:49+00:00,0,
-2682267,Will Congress override any veto in 2026?,https://polymarket.com/market/will-congress-override-any-veto-in-2026-20260624150337322,,"Yes,No",2027-01-01T04:59:00+00:00,2026-12-01T11:47:49+00:00,0,
+2682267,Will Congress override any veto in 2026?,https://polymarket.com/market/will-congress-override-any-veto-in-2026-20260624150337322,,"Yes,No",2027-01-01T04:59:00+00:00,2026-12-01T11:47:49+00:00,1,0
 2682398,Will Trump issue a veto in 2026?,https://polymarket.com/market/will-trump-issue-a-veto-in-2026-20260624151248095,,"Yes,No",2027-01-01T04:59:00+00:00,2026-12-01T11:47:49+00:00,1,0
 2687911,"Will Prime Intellect launch a token by December 31, 2026?",https://polymarket.com/market/will-prime-intellect-launch-a-token-by-december-31-2026,,"Yes,No",2027-01-01T04:59:00+00:00,2026-12-01T11:47:49+00:00,0,
 2690207,"Will GTE launch a token by December 31, 2026?",https://polymarket.com/market/will-gte-launch-a-token-by-december-31-2026,,"Yes,No",2027-01-01T04:59:00+00:00,2026-12-01T11:47:49+00:00,0,
@@ -28723,7 +28723,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 2300184,Will Perplexity's valuation hit (HIGH) $50B by December 31?,https://polymarket.com/market/will-perplexitys-valuation-hit-high-50b-by-december-31,,"Yes,No",2027-01-01T13:00:00+00:00,2026-12-02T09:35:48+00:00,0,
 2300185,Will Perplexity's valuation hit (HIGH) $40B by December 31?,https://polymarket.com/market/will-perplexitys-valuation-hit-high-40b-by-december-31,,"Yes,No",2027-01-01T13:00:00+00:00,2026-12-02T09:35:48+00:00,0,
 2300186,Will Perplexity's valuation hit (HIGH) $30B by December 31?,https://polymarket.com/market/will-perplexitys-valuation-hit-high-30b-by-december-31,,"Yes,No",2027-01-01T13:00:00+00:00,2026-12-02T09:35:48+00:00,0,
-2300187,Will Perplexity's valuation hit (HIGH) $25B by December 31?,https://polymarket.com/market/will-perplexitys-valuation-hit-high-25b-by-december-31,,"Yes,No",2027-01-01T13:00:00+00:00,2026-12-02T09:35:48+00:00,0,
+2300187,Will Perplexity's valuation hit (HIGH) $25B by December 31?,https://polymarket.com/market/will-perplexitys-valuation-hit-high-25b-by-december-31,,"Yes,No",2027-01-01T13:00:00+00:00,2026-12-02T09:35:48+00:00,1,0
 2300191,Will Perplexity's valuation hit (LOW) $15B by December 31?,https://polymarket.com/market/will-perplexitys-valuation-hit-low-15b-by-december-31,,"Yes,No",2027-01-01T13:00:00+00:00,2026-12-02T09:35:48+00:00,0,
 2300192,Will Perplexity's valuation hit (LOW) $12.5B by December 31?,https://polymarket.com/market/will-perplexitys-valuation-hit-low-12pt5b-by-december-31,,"Yes,No",2027-01-01T13:00:00+00:00,2026-12-02T09:35:48+00:00,0,
 2300208,Will Canva's valuation hit (HIGH) $75B by December 31?,https://polymarket.com/market/will-canvas-valuation-hit-high-75b-by-december-31,,"Yes,No",2027-01-01T12:00:00+00:00,2026-12-02T09:35:48+00:00,0,
@@ -29358,7 +29358,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7511950,Hersonissos 5: Menelaos Efstathiou vs Miles Jones,https://polymarket.com/market/atp-efstath-milesjo-2026-12-02,,"Menelaos Efstathiou,Miles Jones",2026-12-09T08:00:00+00:00,2026-12-03T12:03:04+00:00,1,1
 7512287,"M15 San Diego, CA: Ronit Karki vs Jacob Brumm",https://polymarket.com/market/itf-karki1-brumm1-2026-12-02,,"Ronit Karki,Jacob Brumm",2026-12-09T19:30:00+00:00,2026-12-03T12:03:04+00:00,1,1
 7512377,Call of Duty: Miami Heretics vs G2 Minnesota (BO5) - Call of Duty League Kickoff Classic Group A,https://polymarket.com/market/codmw-mh-g2m-2026-12-04,,"Miami Heretics,G2 Minnesota",2026-12-05T01:00:00+00:00,2026-12-03T12:03:04+00:00,1,1
-7517804,"M15 Tallahassee, FL: Kevin Edengren vs Taym Al Azmeh",https://polymarket.com/market/itf-edengr1-azmeh1-2026-12-02,,"Kevin Edengren,Taym Al Azmeh",2026-12-09T16:30:00+00:00,2026-12-03T12:03:04+00:00,0,
+7517804,"M15 Tallahassee, FL: Kevin Edengren vs Taym Al Azmeh",https://polymarket.com/market/itf-edengr1-azmeh1-2026-12-02,,"Kevin Edengren,Taym Al Azmeh",2026-12-09T16:30:00+00:00,2026-12-03T12:03:04+00:00,1,
 7520764,M15 Lima: Vito Antonio Darderi vs Tomas GIANGRASSO,https://polymarket.com/market/itf-darder1-giangr1-2026-12-02,,"Vito Antonio Darderi,Tomas GIANGRASSO",2026-12-09T17:30:00+00:00,2026-12-03T12:03:04+00:00,1,0
 7525383,Will the highest temperature in Warsaw be 3°C on December 4?,https://polymarket.com/market/highest-temperature-in-warsaw-on-december-4-2026-3c,,"Yes,No",2026-12-04T12:00:00+00:00,2026-12-03T12:03:04+00:00,1,1
 7525712,Will the highest temperature in Paris be 8°C on December 4?,https://polymarket.com/market/highest-temperature-in-paris-on-december-4-2026-8c,,"Yes,No",2026-12-04T12:00:00+00:00,2026-12-03T12:03:04+00:00,1,1
@@ -30318,7 +30318,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 2300260,Will Kraken's valuation hit (HIGH) $17.5B by December 31?,https://polymarket.com/market/will-krakens-valuation-hit-high-17pt5b-by-december-31,,"Yes,No",2027-01-05T04:59:00+00:00,2026-12-05T13:54:52+00:00,0,
 2300261,Will Kraken's valuation hit (HIGH) $15B by December 31?,https://polymarket.com/market/will-krakens-valuation-hit-high-15b-by-december-31,,"Yes,No",2027-01-05T04:59:00+00:00,2026-12-05T13:54:52+00:00,0,
 2300262,Will Kraken's valuation hit (HIGH) $12.5B by December 31?,https://polymarket.com/market/will-krakens-valuation-hit-high-12pt5b-by-december-31,,"Yes,No",2027-01-05T04:59:00+00:00,2026-12-05T13:54:52+00:00,0,
-2300265,Will Kraken's valuation hit (LOW) $8B by December 31?,https://polymarket.com/market/will-krakens-valuation-hit-low-8b-by-december-31,,"Yes,No",2027-01-05T04:59:00+00:00,2026-12-05T13:54:52+00:00,0,
+2300265,Will Kraken's valuation hit (LOW) $8B by December 31?,https://polymarket.com/market/will-krakens-valuation-hit-low-8b-by-december-31,,"Yes,No",2027-01-05T04:59:00+00:00,2026-12-05T13:54:52+00:00,1,0
 2300305,Will Lambda's valuation hit (HIGH) $15B by December 31?,https://polymarket.com/market/will-lambdas-valuation-hit-high-15b-by-december-31,,"Yes,No",2027-01-05T04:59:00+00:00,2026-12-05T13:54:52+00:00,0,
 2300310,Will Lambda's valuation hit (LOW) $7B by December 31?,https://polymarket.com/market/will-lambdas-valuation-hit-low-7b-by-december-31,,"Yes,No",2027-01-05T04:59:00+00:00,2026-12-05T13:54:52+00:00,0,
 2300311,Will Lambda's valuation hit (LOW) $6B by December 31?,https://polymarket.com/market/will-lambdas-valuation-hit-low-6b-by-december-31,,"Yes,No",2027-01-05T04:59:00+00:00,2026-12-05T13:54:52+00:00,0,
@@ -31932,8 +31932,8 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7666255,Counter-Strike: Inner Circle Academy vs Team Nemesis (BO3) - ESL Challenger League Europe Cup #14 Group B,https://polymarket.com/market/cs2-innerc-nem-2026-12-08,,"Inner Circle Academy,Team Nemesis",2026-12-08T20:00:00+00:00,2026-12-08T08:42:52+00:00,1,1
 7666283,Counter-Strike: PRIVATE vs 33 (BO3) - ESL Challenger League Europe Cup #14 Group D,https://polymarket.com/market/cs2-priv-331-2026-12-08,,"PRIVATE,33",2026-12-08T20:00:00+00:00,2026-12-08T08:42:52+00:00,1,1
 7666512,Dota 2: 1win vs Xtreme Gaming (BO3) - DreamLeague Playoffs,https://polymarket.com/market/dota2-1win-xtreme-2026-12-09,,"1win,Xtreme Gaming",2026-12-09T17:00:00+00:00,2026-12-08T08:42:52+00:00,1,0
-7667460,Exact Score: Any Other Score?,https://polymarket.com/market/col-kau-scf-2026-12-17-exact-score-any-other,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-08T08:42:52+00:00,0,
-7667857,Exact Score: Any Other Score?,https://polymarket.com/market/col-asm-lin-2026-12-17-exact-score-any-other,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-08T08:42:52+00:00,0,
+7667460,Exact Score: Any Other Score?,https://polymarket.com/market/col-kau-scf-2026-12-17-exact-score-any-other,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-08T08:42:52+00:00,1,1
+7667857,Exact Score: Any Other Score?,https://polymarket.com/market/col-asm-lin-2026-12-17-exact-score-any-other,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-08T08:42:52+00:00,1,0
 7673269,"Will Bitcoin reach $52,000 on December 8?",https://polymarket.com/market/will-bitcoin-reach-52k-on-december-8-2026,,"Yes,No",2026-12-09T05:00:00+00:00,2026-12-08T08:42:52+00:00,0,
 7673272,"Will Bitcoin reach $51,000 on December 8?",https://polymarket.com/market/will-bitcoin-reach-51k-on-december-8-2026,,"Yes,No",2026-12-09T05:00:00+00:00,2026-12-08T08:42:52+00:00,1,1
 7673275,"Will Bitcoin reach $50,000 on December 8?",https://polymarket.com/market/will-bitcoin-reach-50k-on-december-8-2026,,"Yes,No",2026-12-09T05:00:00+00:00,2026-12-08T08:42:52+00:00,1,1
@@ -32214,8 +32214,8 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7653662,Will the highest temperature in Los Angeles be between 76-77°F on December 9?,https://polymarket.com/market/highest-temperature-in-los-angeles-on-december-9-2026-76-77f,,"Yes,No",2026-12-09T12:00:00+00:00,2026-12-09T05:38:28+00:00,1,1
 7654576,Valorant: Team Secret x BOOM Esports vs GODX (BO3) - VCT Pacific Kickoff: Southeast Asia - Qualifier Playoffs,https://polymarket.com/market/val-tsbe-godx-2026-12-09,,"Team Secret x BOOM Esports,GODX",2026-12-09T14:00:00+00:00,2026-12-09T05:38:28+00:00,1,1
 7657980,"Will Santa deliver between 8,200,000,000 and 8,300,000,000 gifts for Christmas 2026?",https://polymarket.com/market/will-santa-deliver-between-8200000000-and-8300000000-gifts-for-christmas-2026,,"Yes,No",2026-12-26T04:59:00+00:00,2026-12-09T05:38:28+00:00,0,
-7667340,Exact Score: Any Other Score?,https://polymarket.com/market/col-pao-bha-2026-12-17-exact-score-any-other,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-09T05:38:28+00:00,0,
-7667900,Exact Score: Any Other Score?,https://polymarket.com/market/col-aja-get-2026-12-17-exact-score-any-other,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-09T05:38:28+00:00,0,
+7667340,Exact Score: Any Other Score?,https://polymarket.com/market/col-pao-bha-2026-12-17-exact-score-any-other,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-09T05:38:28+00:00,1,1
+7667900,Exact Score: Any Other Score?,https://polymarket.com/market/col-aja-get-2026-12-17-exact-score-any-other,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-09T05:38:28+00:00,1,1
 7671803,Map Handicap: VOCA (-1.5) vs LAG Gaming (+1.5),https://polymarket.com/market/cs2-voc-lag-2026-12-08-map-handicap-away-1pt5,,"Voca,LAG Gaming",2026-12-09T08:00:00+00:00,2026-12-09T05:38:28+00:00,0,
 7673383,"Bitcoin Up or Down - December 9, 12:00AM-1:00AM ET",https://polymarket.com/market/btc-updown-1h-1796792400,,"Up,Down",2026-12-09T06:00:00+00:00,2026-12-09T05:38:28+00:00,0,
 7673407,Counter-Strike: Overtake vs Marsborne - Map 1 Winner,https://polymarket.com/market/cs2-ot2-mars-2026-12-08-game1,,"Overtake,Marsborne",2026-12-09T08:00:00+00:00,2026-12-09T05:38:28+00:00,0,
@@ -32628,9 +32628,9 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7660369,"Will Elon Musk post 65-89 tweets from December 10 to December 12, 2026?",https://polymarket.com/market/elon-musk-of-tweets-december-10-december-12-2026-65-89,,"Yes,No",2026-12-12T17:00:00+00:00,2026-12-10T08:35:06+00:00,1,1
 7660370,"Will Elon Musk post 90-114 tweets from December 10 to December 12, 2026?",https://polymarket.com/market/elon-musk-of-tweets-december-10-december-12-2026-90-114,,"Yes,No",2026-12-12T17:00:00+00:00,2026-12-10T08:35:06+00:00,1,1
 7666569,Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Playoffs,https://polymarket.com/market/dota2-liquid-lgd-2026-12-10,,"Team Liquid,LGD Gaming",2026-12-10T17:00:00+00:00,2026-12-10T08:35:06+00:00,1,0
-7667030,Exact Score: Any Other Score?,https://polymarket.com/market/col-crv-tra-2026-12-17-exact-score-any-other,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-10T08:35:06+00:00,0,
-7668029,Exact Score: Any Other Score?,https://polymarket.com/market/col-int-agf-2026-12-17-exact-score-any-other,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-10T08:35:06+00:00,0,
-7668115,Exact Score: Any Other Score?,https://polymarket.com/market/col-jab-sab-2026-12-17-exact-score-any-other,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-10T08:35:06+00:00,0,
+7667030,Exact Score: Any Other Score?,https://polymarket.com/market/col-crv-tra-2026-12-17-exact-score-any-other,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-10T08:35:06+00:00,1,1
+7668029,Exact Score: Any Other Score?,https://polymarket.com/market/col-int-agf-2026-12-17-exact-score-any-other,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-10T08:35:06+00:00,1,1
+7668115,Exact Score: Any Other Score?,https://polymarket.com/market/col-jab-sab-2026-12-17-exact-score-any-other,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-10T08:35:06+00:00,1,1
 7672704,"UFC 335: Angela Hill vs. Shanelle Dyer (Women's Strawweight, Early Prelims)",https://polymarket.com/market/ufc-ang-sha32-2026-12-12,,"Angela Hill,Shanelle Dyer",2026-12-13T04:59:59.999000+00:00,2026-12-10T08:35:06+00:00,1,0
 7673666,Will the highest temperature in London be 12°C on December 10?,https://polymarket.com/market/highest-temperature-in-london-on-december-10-2026-12c,,"Yes,No",2026-12-10T12:00:00+00:00,2026-12-10T08:35:06+00:00,1,1
 7673667,Will the highest temperature in London be 13°C on December 10?,https://polymarket.com/market/highest-temperature-in-london-on-december-10-2026-13c,,"Yes,No",2026-12-10T12:00:00+00:00,2026-12-10T08:35:06+00:00,1,0
@@ -33355,22 +33355,22 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7644633,Exact Score: Sport Lisboa e Benfica 5 - 4 SC Braga?,https://polymarket.com/market/por-ben-scb-2026-12-14-exact-score-5-4,,"Yes,No",2026-12-14T20:15:00+00:00,2026-12-12T09:27:57+00:00,1,1
 7646123,Prairie View A&M vs. South Carolina State,https://polymarket.com/market/cfb-pvam-scarst-2026-12-12,,"Prairie View A&M,South Carolina State",2026-12-12T17:00:00+00:00,2026-12-12T09:27:57+00:00,1,0
 7660148,"Will the price of Bitcoin be above $50,000 on December 14?",https://polymarket.com/market/bitcoin-above-50k-on-december-14-2026,,"Yes,No",2026-12-14T17:00:00+00:00,2026-12-12T09:27:57+00:00,1,1
-7664368,Spread: FK Jablonec (-4.5),https://polymarket.com/market/col-jab-sab-2026-12-17-spread-home-4pt5,,"FK Jablonec,SK Iberia 1999",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,0,
-7664555,Spread: Aarhus GF (-4.5),https://polymarket.com/market/col-int-agf-2026-12-17-spread-away-4pt5,,"Aarhus GF,Inter Club d'Escaldes",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,0,
-7664631,Spread: FC Lugano (-3.5),https://polymarket.com/market/col-lug-kst-2026-12-17-spread-home-3pt5,,"FC Lugano,K. Sint-Truidense VV",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,0,
-7665157,Spread: Universitatea Craiova CS (-3.5),https://polymarket.com/market/col-ucr-kob-2026-12-17-spread-home-3pt5,,"Universitatea Craiova CS,FC København",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,0,
-7666737,Exact Score: FK Borac Banja Luka 4 - 3 Rīga FC?,https://polymarket.com/market/col-bor-rfc1-2026-12-17-exact-score-4-3,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,0,
-7666869,Exact Score: KAA Gent 3 - 4 SK Brann?,https://polymarket.com/market/col-gen-bra-2026-12-17-exact-score-3-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,0,
-7666871,Exact Score: KAA Gent 4 - 3 SK Brann?,https://polymarket.com/market/col-gen-bra-2026-12-17-exact-score-4-3,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,0,
-7667177,Exact Score: Páfos FC 5 - 1 Heart of Midlothian FC?,https://polymarket.com/market/col-paf-hmi-2026-12-17-exact-score-5-1,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,0,
-7667188,Exact Score: Páfos FC 4 - 3 Heart of Midlothian FC?,https://polymarket.com/market/col-paf-hmi-2026-12-17-exact-score-4-3,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,0,
-7667314,Exact Score: Panathinaikós AO 2 - 4 Brighton & Hove Albion FC?,https://polymarket.com/market/col-pao-bha-2026-12-17-exact-score-2-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,0,
-7667321,Exact Score: Panathinaikós AO 2 - 5 Brighton & Hove Albion FC?,https://polymarket.com/market/col-pao-bha-2026-12-17-exact-score-2-5,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,0,
-7667788,Exact Score: FC Midtjylland 0 - 4 HNK Hajduk Split?,https://polymarket.com/market/col-mid-haj-2026-12-17-exact-score-0-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,0,
-7667960,Exact Score: FC Lugano 0 - 4 K. Sint-Truidense VV?,https://polymarket.com/market/col-lug-kst-2026-12-17-exact-score-0-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,0,
-7667975,Exact Score: FC Lugano 5 - 1 K. Sint-Truidense VV?,https://polymarket.com/market/col-lug-kst-2026-12-17-exact-score-5-1,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,0,
-7667978,Exact Score: FC Lugano 4 - 3 K. Sint-Truidense VV?,https://polymarket.com/market/col-lug-kst-2026-12-17-exact-score-4-3,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,0,
-7668107,Exact Score: FK Jablonec 4 - 3 SK Iberia 1999?,https://polymarket.com/market/col-jab-sab-2026-12-17-exact-score-4-3,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,0,
+7664368,Spread: FK Jablonec (-4.5),https://polymarket.com/market/col-jab-sab-2026-12-17-spread-home-4pt5,,"FK Jablonec,SK Iberia 1999",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,1,1
+7664555,Spread: Aarhus GF (-4.5),https://polymarket.com/market/col-int-agf-2026-12-17-spread-away-4pt5,,"Aarhus GF,Inter Club d'Escaldes",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,1,1
+7664631,Spread: FC Lugano (-3.5),https://polymarket.com/market/col-lug-kst-2026-12-17-spread-home-3pt5,,"FC Lugano,K. Sint-Truidense VV",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,1,1
+7665157,Spread: Universitatea Craiova CS (-3.5),https://polymarket.com/market/col-ucr-kob-2026-12-17-spread-home-3pt5,,"Universitatea Craiova CS,FC København",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,1,1
+7666737,Exact Score: FK Borac Banja Luka 4 - 3 Rīga FC?,https://polymarket.com/market/col-bor-rfc1-2026-12-17-exact-score-4-3,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,1,1
+7666869,Exact Score: KAA Gent 3 - 4 SK Brann?,https://polymarket.com/market/col-gen-bra-2026-12-17-exact-score-3-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,1,1
+7666871,Exact Score: KAA Gent 4 - 3 SK Brann?,https://polymarket.com/market/col-gen-bra-2026-12-17-exact-score-4-3,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,1,1
+7667177,Exact Score: Páfos FC 5 - 1 Heart of Midlothian FC?,https://polymarket.com/market/col-paf-hmi-2026-12-17-exact-score-5-1,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,1,1
+7667188,Exact Score: Páfos FC 4 - 3 Heart of Midlothian FC?,https://polymarket.com/market/col-paf-hmi-2026-12-17-exact-score-4-3,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,1,1
+7667314,Exact Score: Panathinaikós AO 2 - 4 Brighton & Hove Albion FC?,https://polymarket.com/market/col-pao-bha-2026-12-17-exact-score-2-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,1,1
+7667321,Exact Score: Panathinaikós AO 2 - 5 Brighton & Hove Albion FC?,https://polymarket.com/market/col-pao-bha-2026-12-17-exact-score-2-5,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,1,1
+7667788,Exact Score: FC Midtjylland 0 - 4 HNK Hajduk Split?,https://polymarket.com/market/col-mid-haj-2026-12-17-exact-score-0-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,1,1
+7667960,Exact Score: FC Lugano 0 - 4 K. Sint-Truidense VV?,https://polymarket.com/market/col-lug-kst-2026-12-17-exact-score-0-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,1,1
+7667975,Exact Score: FC Lugano 5 - 1 K. Sint-Truidense VV?,https://polymarket.com/market/col-lug-kst-2026-12-17-exact-score-5-1,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,1,1
+7667978,Exact Score: FC Lugano 4 - 3 K. Sint-Truidense VV?,https://polymarket.com/market/col-lug-kst-2026-12-17-exact-score-4-3,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,1,1
+7668107,Exact Score: FK Jablonec 4 - 3 SK Iberia 1999?,https://polymarket.com/market/col-jab-sab-2026-12-17-exact-score-4-3,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-12T09:27:57+00:00,1,1
 7668499,"Will ""The Hunger Games: Sunrise on the Reaping"" 4th Weekend Box Office be between 11m and 14m?",https://polymarket.com/market/will-the-hunger-games-sunrise-on-the-reaping-4th-weekend-box-office-be-between-11m-and-14m,,"Yes,No",2026-12-13T12:00:00+00:00,2026-12-12T09:27:57+00:00,1,0
 7668500,"Will ""The Hunger Games: Sunrise on the Reaping"" 4th Weekend Box Office be between 14m and 17m?",https://polymarket.com/market/will-the-hunger-games-sunrise-on-the-reaping-4th-weekend-box-office-be-between-14m-and-17m,,"Yes,No",2026-12-13T12:00:00+00:00,2026-12-12T09:27:57+00:00,1,1
 7669190,Will PAE PS Kalamata vs. Panaitolikos Agrinio end in a draw?,https://polymarket.com/market/gre1-kal-pa-2026-12-12-draw,,"Yes,No",2026-12-12T15:00:00+00:00,2026-12-12T09:27:57+00:00,1,1
@@ -33876,19 +33876,19 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7660121,"Will the price of Bitcoin be between $46,000 and $48,000 on December 14?",https://polymarket.com/market/will-the-price-of-bitcoin-be-between-46000-48000-on-december-14-2026,,"Yes,No",2026-12-14T17:00:00+00:00,2026-12-13T15:00:38+00:00,1,0
 7660122,"Will the price of Ethereum be above $1,400 on December 14?",https://polymarket.com/market/ethereum-above-1400-on-december-14-2026,,"Yes,No",2026-12-14T17:00:00+00:00,2026-12-13T15:00:38+00:00,1,0
 7660153,"Will the price of Bitcoin be above $56,000 on December 14?",https://polymarket.com/market/bitcoin-above-56k-on-december-14-2026,,"Yes,No",2026-12-14T17:00:00+00:00,2026-12-13T15:00:38+00:00,0,
-7666817,Exact Score: KAA Gent 0 - 4 SK Brann?,https://polymarket.com/market/col-gen-bra-2026-12-17-exact-score-0-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-13T15:00:38+00:00,0,
-7666985,Exact Score: FK Crvena zvezda 0 - 4 Trabzonspor?,https://polymarket.com/market/col-crv-tra-2026-12-17-exact-score-0-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-13T15:00:38+00:00,0,
-7666996,Exact Score: FK Crvena zvezda 1 - 4 Trabzonspor?,https://polymarket.com/market/col-crv-tra-2026-12-17-exact-score-1-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-13T15:00:38+00:00,0,
-7667003,Exact Score: FK Crvena zvezda 5 - 0 Trabzonspor?,https://polymarket.com/market/col-crv-tra-2026-12-17-exact-score-5-0,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-13T15:00:38+00:00,0,
-7667005,Exact Score: FK Crvena zvezda 1 - 5 Trabzonspor?,https://polymarket.com/market/col-crv-tra-2026-12-17-exact-score-1-5,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-13T15:00:38+00:00,0,
-7667011,Exact Score: FK Crvena zvezda 5 - 1 Trabzonspor?,https://polymarket.com/market/col-crv-tra-2026-12-17-exact-score-5-1,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-13T15:00:38+00:00,0,
-7667319,Exact Score: Panathinaikós AO 5 - 1 Brighton & Hove Albion FC?,https://polymarket.com/market/col-pao-bha-2026-12-17-exact-score-5-1,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-13T15:00:38+00:00,0,
-7667508,Exact Score: Universitatea Craiova CS 0 - 4 FC København?,https://polymarket.com/market/col-ucr-kob-2026-12-17-exact-score-0-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-13T15:00:38+00:00,0,
-7667535,Exact Score: Universitatea Craiova CS 5 - 1 FC København?,https://polymarket.com/market/col-ucr-kob-2026-12-17-exact-score-5-1,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-13T15:00:38+00:00,0,
-7667704,Exact Score: PFK CSKA Sofia 4 - 3 FC Thun?,https://polymarket.com/market/col-csk-thu-2026-12-17-exact-score-4-3,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-13T15:00:38+00:00,0,
-7667802,Exact Score: FC Midtjylland 4 - 2 HNK Hajduk Split?,https://polymarket.com/market/col-mid-haj-2026-12-17-exact-score-4-2,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-13T15:00:38+00:00,0,
-7667874,Exact Score: AFC Ajax 0 - 4 Getafe CF?,https://polymarket.com/market/col-aja-get-2026-12-17-exact-score-0-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-13T15:00:38+00:00,0,
-7668108,Exact Score: FK Jablonec 5 - 2 SK Iberia 1999?,https://polymarket.com/market/col-jab-sab-2026-12-17-exact-score-5-2,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-13T15:00:38+00:00,0,
+7666817,Exact Score: KAA Gent 0 - 4 SK Brann?,https://polymarket.com/market/col-gen-bra-2026-12-17-exact-score-0-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-13T15:00:38+00:00,1,1
+7666985,Exact Score: FK Crvena zvezda 0 - 4 Trabzonspor?,https://polymarket.com/market/col-crv-tra-2026-12-17-exact-score-0-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-13T15:00:38+00:00,1,1
+7666996,Exact Score: FK Crvena zvezda 1 - 4 Trabzonspor?,https://polymarket.com/market/col-crv-tra-2026-12-17-exact-score-1-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-13T15:00:38+00:00,1,1
+7667003,Exact Score: FK Crvena zvezda 5 - 0 Trabzonspor?,https://polymarket.com/market/col-crv-tra-2026-12-17-exact-score-5-0,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-13T15:00:38+00:00,1,1
+7667005,Exact Score: FK Crvena zvezda 1 - 5 Trabzonspor?,https://polymarket.com/market/col-crv-tra-2026-12-17-exact-score-1-5,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-13T15:00:38+00:00,1,1
+7667011,Exact Score: FK Crvena zvezda 5 - 1 Trabzonspor?,https://polymarket.com/market/col-crv-tra-2026-12-17-exact-score-5-1,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-13T15:00:38+00:00,1,1
+7667319,Exact Score: Panathinaikós AO 5 - 1 Brighton & Hove Albion FC?,https://polymarket.com/market/col-pao-bha-2026-12-17-exact-score-5-1,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-13T15:00:38+00:00,1,1
+7667508,Exact Score: Universitatea Craiova CS 0 - 4 FC København?,https://polymarket.com/market/col-ucr-kob-2026-12-17-exact-score-0-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-13T15:00:38+00:00,1,1
+7667535,Exact Score: Universitatea Craiova CS 5 - 1 FC København?,https://polymarket.com/market/col-ucr-kob-2026-12-17-exact-score-5-1,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-13T15:00:38+00:00,1,1
+7667704,Exact Score: PFK CSKA Sofia 4 - 3 FC Thun?,https://polymarket.com/market/col-csk-thu-2026-12-17-exact-score-4-3,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-13T15:00:38+00:00,1,1
+7667802,Exact Score: FC Midtjylland 4 - 2 HNK Hajduk Split?,https://polymarket.com/market/col-mid-haj-2026-12-17-exact-score-4-2,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-13T15:00:38+00:00,1,1
+7667874,Exact Score: AFC Ajax 0 - 4 Getafe CF?,https://polymarket.com/market/col-aja-get-2026-12-17-exact-score-0-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-13T15:00:38+00:00,1,1
+7668108,Exact Score: FK Jablonec 5 - 2 SK Iberia 1999?,https://polymarket.com/market/col-jab-sab-2026-12-17-exact-score-5-2,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-13T15:00:38+00:00,1,1
 7669194,Will Olympiacos Piraeus win on 2026-12-13?,https://polymarket.com/market/gre1-atr-oly-2026-12-13-oly,,"Yes,No",2026-12-13T15:00:00+00:00,2026-12-13T15:00:38+00:00,0,
 7681489,"Next Claude Opus (5.6+) released by December 18, 2026?",https://polymarket.com/market/next-claude-opus-released-by-december-18-2026,,"Yes,No",2026-12-19T04:59:00+00:00,2026-12-13T15:00:38+00:00,0,
 7694759,Bruins vs. Hurricanes: O/U 6.5,https://polymarket.com/market/nhl-bos-car-2026-12-13-total-6pt5,,"Over,Under",2026-12-13T18:00:00+00:00,2026-12-13T15:00:38+00:00,1,1
@@ -34199,17 +34199,17 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7555871,"New Serbian government sworn in by December 31, 2026?",https://polymarket.com/market/new-serbian-government-sworn-in-by-december-31-2026,,"Yes,No",2027-01-01T04:59:00+00:00,2026-12-14T23:27:28+00:00,0,
 7575408,Will Justin Bieber have the greatest number of monthly Spotify listeners this month?,https://polymarket.com/market/will-justin-bieber-have-the-greatest-number-of-monthly-spotify-listeners-this-month-20261231,,"Yes,No",2026-12-31T17:00:00+00:00,2026-12-14T23:27:28+00:00,0,
 7612994,Will Real Zaragoza win on 2026-12-15?,https://polymarket.com/market/cdr-zar-fcb-2026-12-15-zar,,"Yes,No",2026-12-15T20:00:00+00:00,2026-12-14T23:27:28+00:00,1,1
-7666714,Exact Score: FK Borac Banja Luka 0 - 5 Rīga FC?,https://polymarket.com/market/col-bor-rfc1-2026-12-17-exact-score-0-5,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-14T23:27:28+00:00,0,
-7666851,Exact Score: KAA Gent 1 - 5 SK Brann?,https://polymarket.com/market/col-gen-bra-2026-12-17-exact-score-1-5,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-14T23:27:28+00:00,0,
-7667143,Exact Score: Páfos FC 0 - 5 Heart of Midlothian FC?,https://polymarket.com/market/col-paf-hmi-2026-12-17-exact-score-0-5,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-14T23:27:28+00:00,0,
-7667156,Exact Score: Páfos FC 5 - 0 Heart of Midlothian FC?,https://polymarket.com/market/col-paf-hmi-2026-12-17-exact-score-5-0,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-14T23:27:28+00:00,0,
-7667161,Exact Score: Páfos FC 1 - 5 Heart of Midlothian FC?,https://polymarket.com/market/col-paf-hmi-2026-12-17-exact-score-1-5,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-14T23:27:28+00:00,0,
-7667517,Exact Score: Universitatea Craiova CS 0 - 5 FC København?,https://polymarket.com/market/col-ucr-kob-2026-12-17-exact-score-0-5,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-14T23:27:28+00:00,0,
-7667674,Exact Score: PFK CSKA Sofia 1 - 4 FC Thun?,https://polymarket.com/market/col-csk-thu-2026-12-17-exact-score-1-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-14T23:27:28+00:00,0,
-7667799,Exact Score: FC Midtjylland 1 - 5 HNK Hajduk Split?,https://polymarket.com/market/col-mid-haj-2026-12-17-exact-score-1-5,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-14T23:27:28+00:00,0,
-7667810,Exact Score: FC Midtjylland 5 - 3 HNK Hajduk Split?,https://polymarket.com/market/col-mid-haj-2026-12-17-exact-score-5-3,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-14T23:27:28+00:00,0,
-7667898,Exact Score: AFC Ajax 5 - 4 Getafe CF?,https://polymarket.com/market/col-aja-get-2026-12-17-exact-score-5-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-14T23:27:28+00:00,0,
-7668018,Exact Score: Inter Club d'Escaldes 5 - 1 Aarhus GF?,https://polymarket.com/market/col-int-agf-2026-12-17-exact-score-5-1,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-14T23:27:28+00:00,0,
+7666714,Exact Score: FK Borac Banja Luka 0 - 5 Rīga FC?,https://polymarket.com/market/col-bor-rfc1-2026-12-17-exact-score-0-5,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-14T23:27:28+00:00,1,1
+7666851,Exact Score: KAA Gent 1 - 5 SK Brann?,https://polymarket.com/market/col-gen-bra-2026-12-17-exact-score-1-5,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-14T23:27:28+00:00,1,1
+7667143,Exact Score: Páfos FC 0 - 5 Heart of Midlothian FC?,https://polymarket.com/market/col-paf-hmi-2026-12-17-exact-score-0-5,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-14T23:27:28+00:00,1,1
+7667156,Exact Score: Páfos FC 5 - 0 Heart of Midlothian FC?,https://polymarket.com/market/col-paf-hmi-2026-12-17-exact-score-5-0,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-14T23:27:28+00:00,1,1
+7667161,Exact Score: Páfos FC 1 - 5 Heart of Midlothian FC?,https://polymarket.com/market/col-paf-hmi-2026-12-17-exact-score-1-5,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-14T23:27:28+00:00,1,1
+7667517,Exact Score: Universitatea Craiova CS 0 - 5 FC København?,https://polymarket.com/market/col-ucr-kob-2026-12-17-exact-score-0-5,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-14T23:27:28+00:00,1,1
+7667674,Exact Score: PFK CSKA Sofia 1 - 4 FC Thun?,https://polymarket.com/market/col-csk-thu-2026-12-17-exact-score-1-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-14T23:27:28+00:00,1,1
+7667799,Exact Score: FC Midtjylland 1 - 5 HNK Hajduk Split?,https://polymarket.com/market/col-mid-haj-2026-12-17-exact-score-1-5,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-14T23:27:28+00:00,1,1
+7667810,Exact Score: FC Midtjylland 5 - 3 HNK Hajduk Split?,https://polymarket.com/market/col-mid-haj-2026-12-17-exact-score-5-3,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-14T23:27:28+00:00,1,1
+7667898,Exact Score: AFC Ajax 5 - 4 Getafe CF?,https://polymarket.com/market/col-aja-get-2026-12-17-exact-score-5-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-14T23:27:28+00:00,1,1
+7668018,Exact Score: Inter Club d'Escaldes 5 - 1 Aarhus GF?,https://polymarket.com/market/col-int-agf-2026-12-17-exact-score-5-1,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-14T23:27:28+00:00,1,1
 7673270,"Will Donald Trump post 80-99 Truth Social posts from December 11 to December 18, 2026?",https://polymarket.com/market/donald-trump-of-truth-social-posts-december-11-december-18-2026-80-99,,"Yes,No",2026-12-18T17:00:00+00:00,2026-12-14T23:27:28+00:00,0,
 7681497,"Will the price of Bitcoin be less than $38,000 on December 15?",https://polymarket.com/market/will-the-price-of-bitcoin-be-less-than-38000-on-december-15-2026,,"Yes,No",2026-12-15T17:00:00+00:00,2026-12-14T23:27:28+00:00,0,
 7681499,"Will the price of Bitcoin be between $38,000 and $40,000 on December 15?",https://polymarket.com/market/will-the-price-of-bitcoin-be-between-38000-40000-on-december-15-2026,,"Yes,No",2026-12-15T17:00:00+00:00,2026-12-14T23:27:28+00:00,0,
@@ -34486,16 +34486,16 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7615222,Zamora CF vs. Real Betis Balompié: O/U 3.5,https://polymarket.com/market/cdr-zam-bet-2026-12-15-total-3pt5,,"Over,Under",2026-12-15T18:00:00+00:00,2026-12-15T17:01:30+00:00,0,
 7626608,Jaguars vs. Texans,https://polymarket.com/market/nfl-jax-hou-2026-12-20,,"Jaguars,Texans",2026-12-20T18:00:00+00:00,2026-12-15T17:01:30+00:00,0,
 7659731,"Will Howard Lutnick say ""I Don't Recall"" or ""I Do Not Recall"" during his Senate hearing?",https://polymarket.com/market/will-howard-lutnick-say-i-dont-recall-or-i-do-not-recall-during-his-senate-hearing,,"Yes,No",2026-12-18T04:59:00+00:00,2026-12-15T17:01:30+00:00,0,
-7666836,Exact Score: KAA Gent 1 - 4 SK Brann?,https://polymarket.com/market/col-gen-bra-2026-12-17-exact-score-1-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-15T17:01:30+00:00,0,
-7667015,Exact Score: FK Crvena zvezda 3 - 4 Trabzonspor?,https://polymarket.com/market/col-crv-tra-2026-12-17-exact-score-3-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-15T17:01:30+00:00,0,
-7667526,Exact Score: Universitatea Craiova CS 5 - 0 FC København?,https://polymarket.com/market/col-ucr-kob-2026-12-17-exact-score-5-0,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-15T17:01:30+00:00,0,
-7667528,Exact Score: Universitatea Craiova CS 1 - 5 FC København?,https://polymarket.com/market/col-ucr-kob-2026-12-17-exact-score-1-5,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-15T17:01:30+00:00,0,
-7667702,Exact Score: PFK CSKA Sofia 3 - 4 FC Thun?,https://polymarket.com/market/col-csk-thu-2026-12-17-exact-score-3-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-15T17:01:30+00:00,0,
-7667714,Exact Score: PFK CSKA Sofia 5 - 3 FC Thun?,https://polymarket.com/market/col-csk-thu-2026-12-17-exact-score-5-3,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-15T17:01:30+00:00,0,
-7667892,Exact Score: AFC Ajax 4 - 3 Getafe CF?,https://polymarket.com/market/col-aja-get-2026-12-17-exact-score-4-3,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-15T17:01:30+00:00,0,
-7667970,Exact Score: FC Lugano 5 - 0 K. Sint-Truidense VV?,https://polymarket.com/market/col-lug-kst-2026-12-17-exact-score-5-0,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-15T17:01:30+00:00,0,
-7667971,Exact Score: FC Lugano 1 - 5 K. Sint-Truidense VV?,https://polymarket.com/market/col-lug-kst-2026-12-17-exact-score-1-5,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-15T17:01:30+00:00,0,
-7668023,Exact Score: Inter Club d'Escaldes 3 - 5 Aarhus GF?,https://polymarket.com/market/col-int-agf-2026-12-17-exact-score-3-5,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-15T17:01:30+00:00,0,
+7666836,Exact Score: KAA Gent 1 - 4 SK Brann?,https://polymarket.com/market/col-gen-bra-2026-12-17-exact-score-1-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-15T17:01:30+00:00,1,1
+7667015,Exact Score: FK Crvena zvezda 3 - 4 Trabzonspor?,https://polymarket.com/market/col-crv-tra-2026-12-17-exact-score-3-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-15T17:01:30+00:00,1,1
+7667526,Exact Score: Universitatea Craiova CS 5 - 0 FC København?,https://polymarket.com/market/col-ucr-kob-2026-12-17-exact-score-5-0,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-15T17:01:30+00:00,1,1
+7667528,Exact Score: Universitatea Craiova CS 1 - 5 FC København?,https://polymarket.com/market/col-ucr-kob-2026-12-17-exact-score-1-5,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-15T17:01:30+00:00,1,1
+7667702,Exact Score: PFK CSKA Sofia 3 - 4 FC Thun?,https://polymarket.com/market/col-csk-thu-2026-12-17-exact-score-3-4,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-15T17:01:30+00:00,1,1
+7667714,Exact Score: PFK CSKA Sofia 5 - 3 FC Thun?,https://polymarket.com/market/col-csk-thu-2026-12-17-exact-score-5-3,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-15T17:01:30+00:00,1,1
+7667892,Exact Score: AFC Ajax 4 - 3 Getafe CF?,https://polymarket.com/market/col-aja-get-2026-12-17-exact-score-4-3,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-15T17:01:30+00:00,1,1
+7667970,Exact Score: FC Lugano 5 - 0 K. Sint-Truidense VV?,https://polymarket.com/market/col-lug-kst-2026-12-17-exact-score-5-0,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-15T17:01:30+00:00,1,1
+7667971,Exact Score: FC Lugano 1 - 5 K. Sint-Truidense VV?,https://polymarket.com/market/col-lug-kst-2026-12-17-exact-score-1-5,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-15T17:01:30+00:00,1,1
+7668023,Exact Score: Inter Club d'Escaldes 3 - 5 Aarhus GF?,https://polymarket.com/market/col-int-agf-2026-12-17-exact-score-3-5,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-15T17:01:30+00:00,1,1
 7668627,Kennesaw State vs. Tulsa,https://polymarket.com/market/cfb-kenest-tulsa-2026-12-15,,"Kennesaw State,Tulsa",2026-12-15T22:30:00+00:00,2026-12-15T17:01:30+00:00,1,1
 7668661,Spread: Tulsa (-3.5),https://polymarket.com/market/cfb-kenest-tulsa-2026-12-15-spread-home-3pt5,,"Tulsa,Kennesaw State",2026-12-15T22:30:00+00:00,2026-12-15T17:01:30+00:00,1,0
 7668662,Spread: Tulsa (-4.5),https://polymarket.com/market/cfb-kenest-tulsa-2026-12-15-spread-home-4pt5,,"Tulsa,Kennesaw State",2026-12-15T22:30:00+00:00,2026-12-15T17:01:30+00:00,1,0
@@ -34928,8 +34928,8 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7613059,Will CA Osasuna win on 2026-12-16?,https://polymarket.com/market/cdr-maj-osa-2026-12-16-osa,,"Yes,No",2026-12-16T20:00:00+00:00,2026-12-16T18:53:57+00:00,0,
 7613062,Will Valencia CF win on 2026-12-16?,https://polymarket.com/market/cdr-ue1-val-2026-12-16-val,,"Yes,No",2026-12-16T20:00:00+00:00,2026-12-16T18:53:57+00:00,0,
 7613073,Will Real Ávila CF win on 2026-12-17?,https://polymarket.com/market/cdr-rea-rma-2026-12-17-rea,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-16T18:53:57+00:00,0,
-7613075,Will Real Madrid CF win on 2026-12-17?,https://polymarket.com/market/cdr-rea-rma-2026-12-17-rma,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-16T18:53:57+00:00,0,
-7614676,Real Ávila CF vs. Real Madrid CF: O/U 4.5,https://polymarket.com/market/cdr-rea-rma-2026-12-17-total-4pt5,,"Over,Under",2026-12-17T20:00:00+00:00,2026-12-16T18:53:57+00:00,0,
+7613075,Will Real Madrid CF win on 2026-12-17?,https://polymarket.com/market/cdr-rea-rma-2026-12-17-rma,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-16T18:53:57+00:00,1,0
+7614676,Real Ávila CF vs. Real Madrid CF: O/U 4.5,https://polymarket.com/market/cdr-rea-rma-2026-12-17-total-4pt5,,"Over,Under",2026-12-17T20:00:00+00:00,2026-12-16T18:53:57+00:00,1,1
 7660696,Will NVIDIA (NVDA) hit (HIGH) $136 in December?,https://polymarket.com/market/will-nvda-reach-136-in-december-2026,,"Yes,No",2027-01-01T04:59:59.999000+00:00,2026-12-16T18:53:57+00:00,1,0
 7665613,"Trump vetoes Epstein Files Transparency Act II by December 31, 2026?",https://polymarket.com/market/trump-vetoes-epstein-files-transparency-act-ii-by-december-31-2026,,"Yes,No",2027-01-01T04:59:00+00:00,2026-12-16T18:53:57+00:00,0,
 7668770,Spread: Fresno State (-3.5),https://polymarket.com/market/cfb-sala-frest-2026-12-16-spread-home-3pt5,,"Fresno State,South Alabama",2026-12-17T00:30:00+00:00,2026-12-16T18:53:57+00:00,1,0
@@ -35134,8 +35134,8 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7866710,"Will Bitcoin reach $45,000 in December?",https://polymarket.com/market/will-bitcoin-reach-45k-in-december-2026-from-december-16,,"Yes,No",2027-01-01T05:00:00+00:00,2026-12-16T18:53:57+00:00,0,
 7867294,Dota 2: Team Synapse vs Team Lynx - Game 1 Winner,https://polymarket.com/market/dota2-synaps-lynx-2026-12-16-game1,,"Team Synapse,Team Lynx",2026-12-16T23:45:00+00:00,2026-12-16T18:53:57+00:00,1,1
 5178444,"Will ""Dune: Part Three"" score at least 75 on the Rotten Tomatoes Tomatometer?",https://polymarket.com/market/will-dune-part-three-score-at-least-75-on-the-rotten-tomatoes-tomatometer-20261221,,"Yes,No",2026-12-21T23:59:00+00:00,2026-12-17T00:54:24+00:00,0,
-7664826,AS Monaco FC vs. Lincoln Red Imps FC: O/U 3.5,https://polymarket.com/market/col-asm-lin-2026-12-17-total-3pt5,,"Over,Under",2026-12-17T20:00:00+00:00,2026-12-17T00:54:24+00:00,0,
-7664829,AS Monaco FC vs. Lincoln Red Imps FC: O/U 4.5,https://polymarket.com/market/col-asm-lin-2026-12-17-total-4pt5,,"Over,Under",2026-12-17T20:00:00+00:00,2026-12-17T00:54:24+00:00,0,
+7664826,AS Monaco FC vs. Lincoln Red Imps FC: O/U 3.5,https://polymarket.com/market/col-asm-lin-2026-12-17-total-3pt5,,"Over,Under",2026-12-17T20:00:00+00:00,2026-12-17T00:54:24+00:00,1,0
+7664829,AS Monaco FC vs. Lincoln Red Imps FC: O/U 4.5,https://polymarket.com/market/col-asm-lin-2026-12-17-total-4pt5,,"Over,Under",2026-12-17T20:00:00+00:00,2026-12-17T00:54:24+00:00,1,0
 7668927,Spread: Indiana (-2.5),https://polymarket.com/market/cfb-ind-byu-2026-12-18-spread-away-2pt5,,"Indiana,BYU",2026-12-19T01:00:00+00:00,2026-12-17T00:54:24+00:00,0,
 7668928,Spread: Indiana (-1.5),https://polymarket.com/market/cfb-ind-byu-2026-12-18-spread-away-1pt5,,"Indiana,BYU",2026-12-19T01:00:00+00:00,2026-12-17T00:54:24+00:00,0,
 7726395,Will MrBeast's next video get less than 60 million views on week 1?,https://polymarket.com/market/will-mrbeasts-next-video-get-60m-views-on-week-1-20261210,,"Yes,No",2026-12-21T04:59:00+00:00,2026-12-17T00:54:24+00:00,0,
@@ -35168,7 +35168,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7830083,Will the highest temperature in Warsaw be 6°C on December 17?,https://polymarket.com/market/highest-temperature-in-warsaw-on-december-17-2026-6c,,"Yes,No",2026-12-17T12:00:00+00:00,2026-12-17T00:54:24+00:00,0,
 7830330,Will the highest temperature in Seoul (Incheon) be 6°C on December 17?,https://polymarket.com/market/highest-temperature-in-seoul-on-december-17-2026-6c,,"Yes,No",2026-12-17T12:00:00+00:00,2026-12-17T00:54:24+00:00,1,0
 7830363,Will the highest temperature in Lucknow be 21°C on December 17?,https://polymarket.com/market/highest-temperature-in-lucknow-on-december-17-2026-21c,,"Yes,No",2026-12-17T12:00:00+00:00,2026-12-17T00:54:24+00:00,1,1
-7830784,Will the highest temperature in Helsinki be 3°C on December 17?,https://polymarket.com/market/highest-temperature-in-helsinki-on-december-17-2026-3c,,"Yes,No",2026-12-17T12:00:00+00:00,2026-12-17T00:54:24+00:00,0,
+7830784,Will the highest temperature in Helsinki be 3°C on December 17?,https://polymarket.com/market/highest-temperature-in-helsinki-on-december-17-2026-3c,,"Yes,No",2026-12-17T12:00:00+00:00,2026-12-17T00:54:24+00:00,1,0
 7831647,Will the highest temperature in Houston be between 64-65°F on December 17?,https://polymarket.com/market/highest-temperature-in-houston-on-december-17-2026-64-65f,,"Yes,No",2026-12-17T12:00:00+00:00,2026-12-17T00:54:24+00:00,0,
 7833575,Counter-Strike: DNK vs yngods (BO3) - CCT Europe Contenders #12 Playoffs,https://polymarket.com/market/cs2-dnk2-yng-2026-12-15,,"DNK,yngods",2026-12-17T03:45:00+00:00,2026-12-17T00:54:24+00:00,0,
 7834941,Counter-Strike: NEXVOID vs TYLOO (BO3) - ESL Challenger League Asia-Pacific Finals Playoffs,https://polymarket.com/market/cs2-nexvoi-tyloo-2026-12-17,,"NEXVOID,TYLOO",2026-12-17T16:00:00+00:00,2026-12-17T00:54:24+00:00,1,1
@@ -35182,7 +35182,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7837729,"Will the price of Ethereum be above $1,300 on December 22?",https://polymarket.com/market/ethereum-above-1300-on-december-22-2026,,"Yes,No",2026-12-22T17:00:00+00:00,2026-12-17T00:54:24+00:00,0,
 7837913,Ethereum Up or Down on December 17?,https://polymarket.com/market/eth-updown-1d-1797440400,,"Up,Down",2026-12-17T17:00:00+00:00,2026-12-17T00:54:24+00:00,1,0
 7844666,Spread: Texas State Bobcats (-8.5),https://polymarket.com/market/cbb-sf-txst-2026-12-16-spread-home-8pt5,,"Texas State Bobcats,San Francisco Dons",2026-12-17T01:30:00+00:00,2026-12-17T00:54:24+00:00,0,
-7846040,Martín Satriano: 3+ goals,https://polymarket.com/market/col-aja-get-2026-12-17-goals-martin-satriano-90090378-gte3,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T00:54:24+00:00,0,
+7846040,Martín Satriano: 3+ goals,https://polymarket.com/market/col-aja-get-2026-12-17-goals-martin-satriano-90090378-gte3,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T00:54:24+00:00,1,1
 7846041,Charles De Ketelaere: 3+ goals,https://polymarket.com/market/col-ata-ma-2026-12-17-goals-charles-de-ketelaere-90081190-gte3,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T00:54:24+00:00,0,
 7847109,"Solana Up or Down - December 16, 4:00PM-8:00PM ET",https://polymarket.com/market/sol-updown-4h-1797454800,,"Up,Down",2026-12-17T01:00:00+00:00,2026-12-17T00:54:24+00:00,0,
 7847129,"Bitcoin Up or Down - December 16, 4:00PM-8:00PM ET",https://polymarket.com/market/btc-updown-4h-1797454800,,"Up,Down",2026-12-17T01:00:00+00:00,2026-12-17T00:54:24+00:00,0,
@@ -35254,10 +35254,10 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7552954,Hawks vs. Nuggets,https://polymarket.com/market/nba-atl-den-2026-12-17,,"Hawks,Nuggets",2026-12-18T02:00:00+00:00,2026-12-17T07:09:57+00:00,0,
 7571010,Warriors vs. Raptors,https://polymarket.com/market/nba-gsw-tor-2026-12-18,,"Warriors,Raptors",2026-12-19T00:30:00+00:00,2026-12-17T07:09:57+00:00,0,
 7571024,Lakers vs. Timberwolves,https://polymarket.com/market/nba-lal-min-2026-12-18,,"Lakers,Timberwolves",2026-12-19T01:00:00+00:00,2026-12-17T07:09:57+00:00,0,
-7663757,Will Getafe CF win on 2026-12-17?,https://polymarket.com/market/col-aja-get-2026-12-17-get,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T07:09:57+00:00,0,
-7663760,Will Mjällby AIF win on 2026-12-17?,https://polymarket.com/market/col-ata-ma-2026-12-17-ma,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T07:09:57+00:00,0,
-7664775,AFC Ajax vs. Getafe CF: Getafe CF 1st Half O/U 0.5,https://polymarket.com/market/col-aja-get-2026-12-17-first-half-team-total-away-0pt5,,"Over,Under",2026-12-17T20:00:00+00:00,2026-12-17T07:09:57+00:00,0,
-7665396,KAA Gent vs. SK Brann: O/U 3.5,https://polymarket.com/market/col-gen-bra-2026-12-17-total-3pt5,,"Over,Under",2026-12-17T20:00:00+00:00,2026-12-17T07:09:57+00:00,0,
+7663757,Will Getafe CF win on 2026-12-17?,https://polymarket.com/market/col-aja-get-2026-12-17-get,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T07:09:57+00:00,1,0
+7663760,Will Mjällby AIF win on 2026-12-17?,https://polymarket.com/market/col-ata-ma-2026-12-17-ma,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T07:09:57+00:00,1,1
+7664775,AFC Ajax vs. Getafe CF: Getafe CF 1st Half O/U 0.5,https://polymarket.com/market/col-aja-get-2026-12-17-first-half-team-total-away-0pt5,,"Over,Under",2026-12-17T20:00:00+00:00,2026-12-17T07:09:57+00:00,1,1
+7665396,KAA Gent vs. SK Brann: O/U 3.5,https://polymarket.com/market/col-gen-bra-2026-12-17-total-3pt5,,"Over,Under",2026-12-17T20:00:00+00:00,2026-12-17T07:09:57+00:00,1,1
 7668809,UConn vs. Florida Atlantic,https://polymarket.com/market/cfb-uconn-flatl-2026-12-18,,"UConn,Florida Atlantic",2026-12-18T16:00:00+00:00,2026-12-17T07:09:57+00:00,0,
 7668826,Spread: UConn (-2.5),https://polymarket.com/market/cfb-uconn-flatl-2026-12-18-spread-away-2pt5,,"UConn,Florida Atlantic",2026-12-18T16:00:00+00:00,2026-12-17T07:09:57+00:00,0,
 7668851,UConn vs. Florida Atlantic: O/U 67.5,https://polymarket.com/market/cfb-uconn-flatl-2026-12-18-total-67pt5,,"Over,Under",2026-12-18T16:00:00+00:00,2026-12-17T07:09:57+00:00,0,
@@ -35332,8 +35332,8 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7835351,Exact Score: Watford FC 4 - 3 Bolton Wanderers FC?,https://polymarket.com/market/elc-wat-bol-2026-12-19-exact-score-4-3,,"Yes,No",2026-12-19T12:30:00+00:00,2026-12-17T07:09:57+00:00,0,
 7835635,Nonthaburi 4: Pawit Sornlaksup vs Jie Cui,https://polymarket.com/market/atp-sornlak-cui-2026-12-16,,"Pawit Sornlaksup,Jie Cui",2026-12-24T04:00:00+00:00,2026-12-17T07:09:57+00:00,1,1
 7835779,Nonthaburi 4: Billy Harris vs Ognjen Milic,https://polymarket.com/market/atp-harris-milic-2026-12-16,,"Billy Harris,Ognjen Milic",2026-12-24T04:00:00+00:00,2026-12-17T07:09:57+00:00,1,1
-7846055,Aleksandr Golovin: 3+ goals,https://polymarket.com/market/col-asm-lin-2026-12-17-goals-aleksandr-golovin-90029122-gte3,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T07:09:57+00:00,0,
-7846059,Paris Brunner: 3+ goals,https://polymarket.com/market/col-asm-lin-2026-12-17-goals-paris-brunner-90116952-gte3,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T07:09:57+00:00,0,
+7846055,Aleksandr Golovin: 3+ goals,https://polymarket.com/market/col-asm-lin-2026-12-17-goals-aleksandr-golovin-90029122-gte3,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T07:09:57+00:00,1,1
+7846059,Paris Brunner: 3+ goals,https://polymarket.com/market/col-asm-lin-2026-12-17-goals-paris-brunner-90116952-gte3,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T07:09:57+00:00,1,1
 7850565,"Will ""Avengers: Doomsday"" score at least 51 on the Rotten Tomatoes Tomatometer?",https://polymarket.com/market/will-avengers-doomsday-score-at-least-51-on-the-rotten-tomatoes-tomatometer,,"Yes,No",2026-12-21T23:59:00+00:00,2026-12-17T07:09:57+00:00,0,
 7850566,"Will ""Avengers: Doomsday"" score at least 46 on the Rotten Tomatoes Tomatometer?",https://polymarket.com/market/will-avengers-doomsday-score-at-least-46-on-the-rotten-tomatoes-tomatometer,,"Yes,No",2026-12-21T23:59:00+00:00,2026-12-17T07:09:57+00:00,0,
 7850567,"Will ""Avengers: Doomsday"" score at least 48 on the Rotten Tomatoes Tomatometer?",https://polymarket.com/market/will-avengers-doomsday-score-at-least-48-on-the-rotten-tomatoes-tomatometer,,"Yes,No",2026-12-21T23:59:00+00:00,2026-12-17T07:09:57+00:00,0,
@@ -35394,32 +35394,32 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7536967,Will JOLTS Job Openings be at least 8.0M in November?,https://polymarket.com/market/will-jolts-job-openings-be-at-least-8pt0m-in-november,,"Yes,No",2027-01-05T08:00:00+00:00,2026-12-17T14:29:27+00:00,0,
 7552437,Green Bay Phoenix vs. North Dakota Fighting Hawks,https://polymarket.com/market/cbb-gb-ndak-2026-12-17,,"Green Bay Phoenix,North Dakota Fighting Hawks",2026-12-18T01:00:00+00:00,2026-12-17T14:29:27+00:00,0,
 7570996,Jazz vs. Celtics,https://polymarket.com/market/nba-uta-bos-2026-12-18,,"Jazz,Celtics",2026-12-19T00:30:00+00:00,2026-12-17T14:29:27+00:00,0,
-7598393,SV Excelsior'31 vs. NEC: O/U 4.5,https://polymarket.com/market/nlc-se-nec-2026-12-17-total-4pt5,,"Over,Under",2026-12-17T17:45:00+00:00,2026-12-17T14:29:27+00:00,0,
-7598394,SV Excelsior'31 vs. NEC: O/U 5.5,https://polymarket.com/market/nlc-se-nec-2026-12-17-total-5pt5,,"Over,Under",2026-12-17T17:45:00+00:00,2026-12-17T14:29:27+00:00,0,
-7613067,Will Cádiz CF win on 2026-12-17?,https://polymarket.com/market/cdr-cad-spo-2026-12-17-cad,,"Yes,No",2026-12-17T18:00:00+00:00,2026-12-17T14:29:27+00:00,0,
-7613068,Will Cádiz CF vs. Real Sporting de Gijón end in a draw?,https://polymarket.com/market/cdr-cad-spo-2026-12-17-draw,,"Yes,No",2026-12-17T18:00:00+00:00,2026-12-17T14:29:27+00:00,0,
+7598393,SV Excelsior'31 vs. NEC: O/U 4.5,https://polymarket.com/market/nlc-se-nec-2026-12-17-total-4pt5,,"Over,Under",2026-12-17T17:45:00+00:00,2026-12-17T14:29:27+00:00,1,0
+7598394,SV Excelsior'31 vs. NEC: O/U 5.5,https://polymarket.com/market/nlc-se-nec-2026-12-17-total-5pt5,,"Over,Under",2026-12-17T17:45:00+00:00,2026-12-17T14:29:27+00:00,1,0
+7613067,Will Cádiz CF win on 2026-12-17?,https://polymarket.com/market/cdr-cad-spo-2026-12-17-cad,,"Yes,No",2026-12-17T18:00:00+00:00,2026-12-17T14:29:27+00:00,1,1
+7613068,Will Cádiz CF vs. Real Sporting de Gijón end in a draw?,https://polymarket.com/market/cdr-cad-spo-2026-12-17-draw,,"Yes,No",2026-12-17T18:00:00+00:00,2026-12-17T14:29:27+00:00,1,0
 7613074,Will Real Ávila CF vs. Real Madrid CF end in a draw?,https://polymarket.com/market/cdr-rea-rma-2026-12-17-draw,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,0,
 7659726,"Will Howard Lutnick say ""Taiwan"" during his Senate hearing?",https://polymarket.com/market/will-howard-lutnick-say-taiwan-during-his-senate-hearing,,"Yes,No",2026-12-18T04:59:00+00:00,2026-12-17T14:29:27+00:00,0,
-7663728,Will FK Crvena zvezda win on 2026-12-17?,https://polymarket.com/market/col-crv-tra-2026-12-17-crv,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,0,
-7663731,Will Páfos FC win on 2026-12-17?,https://polymarket.com/market/col-paf-hmi-2026-12-17-paf,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,0,
-7663736,Will Brighton & Hove Albion FC win on 2026-12-17?,https://polymarket.com/market/col-pao-bha-2026-12-17-bha,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,0,
-7663737,Will FK Kauno Žalgiris win on 2026-12-17?,https://polymarket.com/market/col-kau-scf-2026-12-17-kau,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,0,
-7663739,Will SC Freiburg win on 2026-12-17?,https://polymarket.com/market/col-kau-scf-2026-12-17-scf,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,0,
-7663749,Will FC Midtjylland win on 2026-12-17?,https://polymarket.com/market/col-mid-haj-2026-12-17-mid,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,0,
-7663755,Will AFC Ajax win on 2026-12-17?,https://polymarket.com/market/col-aja-get-2026-12-17-aja,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,0,
-7663766,Will Aarhus GF win on 2026-12-17?,https://polymarket.com/market/col-int-agf-2026-12-17-agf,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,0,
-7663769,Will KF Egnatia Rrogozhinë win on 2026-12-17?,https://polymarket.com/market/col-scb-egn-2026-12-17-egn,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,0,
-7664381,FK Jablonec vs. SK Iberia 1999: O/U 2.5,https://polymarket.com/market/col-jab-sab-2026-12-17-total-2pt5,,"Over,Under",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,0,
-7664383,FK Jablonec vs. SK Iberia 1999: O/U 3.5,https://polymarket.com/market/col-jab-sab-2026-12-17-total-3pt5,,"Over,Under",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,0,
-7664549,Spread: Aarhus GF (-1.5),https://polymarket.com/market/col-int-agf-2026-12-17-spread-away-1pt5,,"Aarhus GF,Inter Club d'Escaldes",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,0,
-7664723,Spread: AFC Ajax (-1.5),https://polymarket.com/market/col-aja-get-2026-12-17-spread-home-1pt5,,"AFC Ajax,Getafe CF",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,0,
-7664735,AFC Ajax vs. Getafe CF: O/U 2.5,https://polymarket.com/market/col-aja-get-2026-12-17-total-2pt5,,"Over,Under",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,0,
-7664736,AFC Ajax vs. Getafe CF: O/U 3.5,https://polymarket.com/market/col-aja-get-2026-12-17-total-3pt5,,"Over,Under",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,0,
-7664813,Spread: AS Monaco FC (-3.5),https://polymarket.com/market/col-asm-lin-2026-12-17-spread-home-3pt5,,"AS Monaco FC,Lincoln Red Imps FC",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,0,
-7665120,PFK CSKA Sofia vs. FC Thun: O/U 3.5,https://polymarket.com/market/col-csk-thu-2026-12-17-total-3pt5,,"Over,Under",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,0,
-7665211,FK Kauno Žalgiris vs. SC Freiburg: O/U 2.5,https://polymarket.com/market/col-kau-scf-2026-12-17-total-2pt5,,"Over,Under",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,0,
-7665212,FK Kauno Žalgiris vs. SC Freiburg: O/U 3.5,https://polymarket.com/market/col-kau-scf-2026-12-17-total-3pt5,,"Over,Under",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,0,
-7665337,Spread: FK Crvena zvezda (-1.5),https://polymarket.com/market/col-crv-tra-2026-12-17-spread-home-1pt5,,"FK Crvena zvezda,Trabzonspor",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,0,
+7663728,Will FK Crvena zvezda win on 2026-12-17?,https://polymarket.com/market/col-crv-tra-2026-12-17-crv,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,1,0
+7663731,Will Páfos FC win on 2026-12-17?,https://polymarket.com/market/col-paf-hmi-2026-12-17-paf,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,1,1
+7663736,Will Brighton & Hove Albion FC win on 2026-12-17?,https://polymarket.com/market/col-pao-bha-2026-12-17-bha,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,1,1
+7663737,Will FK Kauno Žalgiris win on 2026-12-17?,https://polymarket.com/market/col-kau-scf-2026-12-17-kau,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,1,1
+7663739,Will SC Freiburg win on 2026-12-17?,https://polymarket.com/market/col-kau-scf-2026-12-17-scf,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,1,0
+7663749,Will FC Midtjylland win on 2026-12-17?,https://polymarket.com/market/col-mid-haj-2026-12-17-mid,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,1,1
+7663755,Will AFC Ajax win on 2026-12-17?,https://polymarket.com/market/col-aja-get-2026-12-17-aja,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,1,1
+7663766,Will Aarhus GF win on 2026-12-17?,https://polymarket.com/market/col-int-agf-2026-12-17-agf,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,1,1
+7663769,Will KF Egnatia Rrogozhinë win on 2026-12-17?,https://polymarket.com/market/col-scb-egn-2026-12-17-egn,,"Yes,No",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,1,1
+7664381,FK Jablonec vs. SK Iberia 1999: O/U 2.5,https://polymarket.com/market/col-jab-sab-2026-12-17-total-2pt5,,"Over,Under",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,1,1
+7664383,FK Jablonec vs. SK Iberia 1999: O/U 3.5,https://polymarket.com/market/col-jab-sab-2026-12-17-total-3pt5,,"Over,Under",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,1,1
+7664549,Spread: Aarhus GF (-1.5),https://polymarket.com/market/col-int-agf-2026-12-17-spread-away-1pt5,,"Aarhus GF,Inter Club d'Escaldes",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,1,1
+7664723,Spread: AFC Ajax (-1.5),https://polymarket.com/market/col-aja-get-2026-12-17-spread-home-1pt5,,"AFC Ajax,Getafe CF",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,1,1
+7664735,AFC Ajax vs. Getafe CF: O/U 2.5,https://polymarket.com/market/col-aja-get-2026-12-17-total-2pt5,,"Over,Under",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,1,0
+7664736,AFC Ajax vs. Getafe CF: O/U 3.5,https://polymarket.com/market/col-aja-get-2026-12-17-total-3pt5,,"Over,Under",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,1,1
+7664813,Spread: AS Monaco FC (-3.5),https://polymarket.com/market/col-asm-lin-2026-12-17-spread-home-3pt5,,"AS Monaco FC,Lincoln Red Imps FC",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,1,0
+7665120,PFK CSKA Sofia vs. FC Thun: O/U 3.5,https://polymarket.com/market/col-csk-thu-2026-12-17-total-3pt5,,"Over,Under",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,1,0
+7665211,FK Kauno Žalgiris vs. SC Freiburg: O/U 2.5,https://polymarket.com/market/col-kau-scf-2026-12-17-total-2pt5,,"Over,Under",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,1,0
+7665212,FK Kauno Žalgiris vs. SC Freiburg: O/U 3.5,https://polymarket.com/market/col-kau-scf-2026-12-17-total-3pt5,,"Over,Under",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,1,1
+7665337,Spread: FK Crvena zvezda (-1.5),https://polymarket.com/market/col-crv-tra-2026-12-17-spread-home-1pt5,,"FK Crvena zvezda,Trabzonspor",2026-12-17T20:00:00+00:00,2026-12-17T14:29:27+00:00,1,1
 7669021,Boise State vs. Texas,https://polymarket.com/market/cfb-boise-tx-2026-12-19,,"Boise State,Texas",2026-12-19T20:30:00+00:00,2026-12-17T14:29:27+00:00,0,
 7673273,"Will Donald Trump post 100-119 Truth Social posts from December 11 to December 18, 2026?",https://polymarket.com/market/donald-trump-of-truth-social-posts-december-11-december-18-2026-100-119,,"Yes,No",2026-12-18T17:00:00+00:00,2026-12-17T14:29:27+00:00,0,
 7673280,"Will Donald Trump post 140-159 Truth Social posts from December 11 to December 18, 2026?",https://polymarket.com/market/donald-trump-of-truth-social-posts-december-11-december-18-2026-140-159,,"Yes,No",2026-12-18T17:00:00+00:00,2026-12-17T14:29:27+00:00,0,
@@ -35445,7 +35445,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7798982,Exact Score: Al Riyadh Saudi Club 1 - 0 Al Ittihad Saudi Club?,https://polymarket.com/market/spl-riy-ith-2026-12-17-exact-score-1-0,,"Yes,No",2026-12-17T14:45:00+00:00,2026-12-17T14:29:27+00:00,0,
 7799396,"Will the price of Bitcoin be between $48,000 and $50,000 on December 20?",https://polymarket.com/market/will-the-price-of-bitcoin-be-between-48000-50000-on-december-20-2026,,"Yes,No",2026-12-20T17:00:00+00:00,2026-12-17T14:29:27+00:00,0,
 7800902,Will Abha Saudi Club win on 2026-12-17?,https://polymarket.com/market/spl-hil-abh-2026-12-17-abh,,"Yes,No",2026-12-17T16:00:00+00:00,2026-12-17T14:29:27+00:00,0,
-7801446,Will FC Porto win on 2026-12-17?,https://polymarket.com/market/ptc-ul-por-2026-12-17-por,,"Yes,No",2026-12-17T19:00:00+00:00,2026-12-17T14:29:27+00:00,0,
+7801446,Will FC Porto win on 2026-12-17?,https://polymarket.com/market/ptc-ul-por-2026-12-17-por,,"Yes,No",2026-12-17T19:00:00+00:00,2026-12-17T14:29:27+00:00,1,0
 7805205,Spread: Al Hilal Saudi Club (-2.5),https://polymarket.com/market/spl-hil-abh-2026-12-17-spread-home-2pt5,,"Al Hilal Saudi Club,Abha Saudi Club",2026-12-17T16:00:00+00:00,2026-12-17T14:29:27+00:00,1,1
 7805207,Spread: Al Hilal Saudi Club (-3.5),https://polymarket.com/market/spl-hil-abh-2026-12-17-spread-home-3pt5,,"Al Hilal Saudi Club,Abha Saudi Club",2026-12-17T16:00:00+00:00,2026-12-17T14:29:27+00:00,1,1
 7805217,Al Hilal Saudi Club vs. Abha Saudi Club: O/U 4.5,https://polymarket.com/market/spl-hil-abh-2026-12-17-total-4pt5,,"Over,Under",2026-12-17T16:00:00+00:00,2026-12-17T14:29:27+00:00,1,1
@@ -35461,9 +35461,9 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7815410,Counter-Strike: Butterfly vs GLITCH (BO3) - European Pro League Playoffs,https://polymarket.com/market/cs2-btf-glt-2026-12-17,,"Butterfly,GLITCH",2026-12-17T18:30:00+00:00,2026-12-17T14:29:27+00:00,1,1
 7815599,Fujian Sturgeons vs. Beijing Royal Fighters,https://polymarket.com/market/bkcba-fuj-bei2-2026-12-17,,"Fujian Sturgeons,Beijing Royal Fighters",2026-12-24T11:35:00+00:00,2026-12-17T14:29:27+00:00,0,
 7815600,Guangdong Southern Tigers vs. Zhejiang Golden Bulls,https://polymarket.com/market/bkcba-gua-zhe2-2026-12-17,,"Guangdong Southern Tigers,Zhejiang Golden Bulls",2026-12-24T11:35:00+00:00,2026-12-17T14:29:27+00:00,0,
-7818847,KHL: HC Dynamo Moscow vs. Metallurg Magnitogorsk,https://polymarket.com/market/khl-hcd-met-2026-12-17,,"HC Dynamo Moscow,Metallurg Magnitogorsk",2026-12-17T16:30:00+00:00,2026-12-17T14:29:27+00:00,0,
+7818847,KHL: HC Dynamo Moscow vs. Metallurg Magnitogorsk,https://polymarket.com/market/khl-hcd-met-2026-12-17,,"HC Dynamo Moscow,Metallurg Magnitogorsk",2026-12-17T16:30:00+00:00,2026-12-17T14:29:27+00:00,1,0
 7819266,"Will Elon Musk post 140-164 tweets from December 17 to December 19, 2026?",https://polymarket.com/market/elon-musk-of-tweets-december-17-december-19-2026-140-164,,"Yes,No",2026-12-19T17:00:00+00:00,2026-12-17T14:29:27+00:00,0,
-7822136,International League T20: Mi Emirates vs Dubai Capitals,https://polymarket.com/market/cricilt20-emi-dub-2026-12-17,,"Mi Emirates,Dubai Capitals",2026-12-24T14:30:00+00:00,2026-12-17T14:29:27+00:00,0,
+7822136,International League T20: Mi Emirates vs Dubai Capitals,https://polymarket.com/market/cricilt20-emi-dub-2026-12-17,,"Mi Emirates,Dubai Capitals",2026-12-24T14:30:00+00:00,2026-12-17T14:29:27+00:00,1,1
 7828772,Counter-Strike: LAG Gaming vs Marsborne (BO3) - ESL Challenger League North America Finals Playoffs,https://polymarket.com/market/cs2-lag-mars-2026-12-17,,"LAG Gaming,Marsborne",2026-12-18T08:00:00+00:00,2026-12-17T14:29:27+00:00,0,
 7829925,"Will Elon Musk post 580+ tweets from December 18 to December 25, 2026?",https://polymarket.com/market/elon-musk-of-tweets-december-18-december-25-2026-580plus,,"Yes,No",2026-12-25T17:00:00+00:00,2026-12-17T14:29:27+00:00,0,
 7832836,Seoul Thunders vs. Goyang,https://polymarket.com/market/bkkbl-seo2-goy-2026-12-18,,"Seoul Thunders,Goyang",2026-12-25T10:00:00+00:00,2026-12-17T14:29:27+00:00,0,
@@ -35519,11 +35519,11 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7871407,Map Handicap: LG (-1.5) vs Hype Tech (+1.5),https://polymarket.com/market/cs2-lg6-ht1-2026-12-17-map-handicap-away-1pt5,,"Luminosity,Hype Tech",2026-12-17T18:30:00+00:00,2026-12-17T14:29:27+00:00,1,0
 7871410,Map Handicap: EF (-1.5) vs Envy (+1.5),https://polymarket.com/market/cs2-envy-ef1-2026-12-17-map-handicap-home-1pt5,,"Eternal Fire,Envy",2026-12-17T18:30:00+00:00,2026-12-17T14:29:27+00:00,0,
 7872000,Counter-Strike: ILLYRIANS vs 9INE (BO3) - DraculaN Playoffs,https://polymarket.com/market/cs2-ill4-9ine-2026-12-17,,"ILLYRIANS,9INE",2026-12-17T21:30:00+00:00,2026-12-17T14:29:27+00:00,1,1
-7872004,Counter-Strike: Inner Circle Esports vs WBT (BO3) - DraculaN Playoffs,https://polymarket.com/market/cs2-ice-wbt-2026-12-17,,"Inner Circle Esports,WBT",2026-12-18T01:00:00+00:00,2026-12-17T14:29:27+00:00,0,
+7872004,Counter-Strike: Inner Circle Esports vs WBT (BO3) - DraculaN Playoffs,https://polymarket.com/market/cs2-ice-wbt-2026-12-17,,"Inner Circle Esports,WBT",2026-12-18T01:00:00+00:00,2026-12-17T14:29:27+00:00,1,0
 7872212,"Russia x Ukraine prisoner exchange by December 31, 2026?",https://polymarket.com/market/russia-x-ukraine-prisoner-exchange-by-december-31-2026-20261216,,"Yes,No",2027-01-01T04:59:00+00:00,2026-12-17T14:29:27+00:00,0,
 7872777,W50 Punta Cana: Arantxa Rus vs Ksenia Efremova,https://polymarket.com/market/itf-rus1-efremo2-2026-12-17,,"Arantxa Rus,Ksenia Efremova",2026-12-24T13:00:00+00:00,2026-12-17T14:29:27+00:00,1,1
 7872778,W50 Punta Cana: Luiza Fullana vs Margaux Rouvroy,https://polymarket.com/market/itf-fullan1-rouvro1-2026-12-17,,"Luiza Fullana,Margaux Rouvroy",2026-12-24T13:00:00+00:00,2026-12-17T14:29:27+00:00,1,0
-7872787,Map Handicap: HOTU (-1.5) vs PURE (+1.5),https://polymarket.com/market/cs2-pure-hotu-2026-12-17-map-handicap-home-1pt5,,"HOTU,PURE",2026-12-17T21:30:00+00:00,2026-12-17T14:29:27+00:00,0,
+7872787,Map Handicap: HOTU (-1.5) vs PURE (+1.5),https://polymarket.com/market/cs2-pure-hotu-2026-12-17-map-handicap-home-1pt5,,"HOTU,PURE",2026-12-17T21:30:00+00:00,2026-12-17T14:29:27+00:00,1,0
 7872933,Counter-Strike: Inner Circle Academy vs Sökerorg (BO3) - ESL Challenger League Europe Finals Playoffs,https://polymarket.com/market/cs2-innerc-skr2-2026-12-17,,"Inner Circle Academy,Sökerorg",2026-12-17T20:10:00+00:00,2026-12-17T14:29:27+00:00,1,1
 7873462,Counter-Strike: M80 vs ZOTIX - Map 1 Winner,https://polymarket.com/market/cs2-m80-zotix-2026-12-17-game1,,"M80,ZOTIX",2026-12-17T17:00:00+00:00,2026-12-17T14:29:27+00:00,1,
 7873463,Counter-Strike: M80 vs ZOTIX - Map 2 Winner,https://polymarket.com/market/cs2-m80-zotix-2026-12-17-game2,,"M80,ZOTIX",2026-12-17T17:00:00+00:00,2026-12-17T14:29:27+00:00,1,
@@ -35615,48 +35615,48 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7819267,"Will Elon Musk post 165-189 tweets from December 17 to December 19, 2026?",https://polymarket.com/market/elon-musk-of-tweets-december-17-december-19-2026-165-189,,"Yes,No",2026-12-19T17:00:00+00:00,2026-12-17T19:18:24+00:00,0,
 7820167,Pakistan Women Tour of West Indies ODIs: West Indies Women vs Pakistan Women,https://polymarket.com/market/crint-wstw-pakw-2026-12-17,,"West Indies Women,Pakistan Women",2026-12-24T18:00:00+00:00,2026-12-17T19:18:24+00:00,0,
 7820187,Valorant: YFP Gaming vs Elevate - Map 1 Winner,https://polymarket.com/market/val-yfp-ele-2026-12-17-game1,,"YFP Gaming,Elevate",2026-12-18T00:00:00+00:00,2026-12-17T19:18:24+00:00,0,
-7820189,Valorant: YFP Gaming vs Elevate (BO3) - VCT Americas Kickoff: Last Chance Qualifier Group Stage,https://polymarket.com/market/val-yfp-ele-2026-12-17,,"YFP Gaming,Elevate",2026-12-18T00:00:00+00:00,2026-12-17T19:18:24+00:00,0,
+7820189,Valorant: YFP Gaming vs Elevate (BO3) - VCT Americas Kickoff: Last Chance Qualifier Group Stage,https://polymarket.com/market/val-yfp-ele-2026-12-17,,"YFP Gaming,Elevate",2026-12-18T00:00:00+00:00,2026-12-17T19:18:24+00:00,1,0
 7825404,Exact Score: Telstar 1963 5 - 5 Willem II Tilburg?,https://polymarket.com/market/ere-tel-wii-2026-12-18-exact-score-5-5,,"Yes,No",2026-12-18T19:00:00+00:00,2026-12-17T19:18:24+00:00,0,
 7826374,Counter-Strike: BARCA vs Imperial (BO3) - ESL Challenger League South America Finals Playoffs,https://polymarket.com/market/cs2-bar2-imp11-2026-12-17,,"BARCA,Imperial",2026-12-18T04:00:00+00:00,2026-12-17T19:18:24+00:00,0,
 7828774,Map Handicap: MARS (-1.5) vs LAG Gaming (+1.5),https://polymarket.com/market/cs2-lag-mars-2026-12-17-map-handicap-home-1pt5,,"Marsborne,LAG Gaming",2026-12-18T08:00:00+00:00,2026-12-17T19:18:24+00:00,0,
-7836884,Blumenau: Lorenzo Joaquin Rodriguez vs Alvaro Guillen Meza,https://polymarket.com/market/atp-rodrig-meza-2026-12-16,,"Lorenzo Joaquin Rodriguez,Alvaro Guillen Meza",2026-12-23T13:00:00+00:00,2026-12-17T19:18:24+00:00,0,
-7844086,Blumenau: Vladyslav Orlov vs Nicolas Kicker,https://polymarket.com/market/atp-orlov-kicker-2026-12-16,,"Vladyslav Orlov,Nicolas Kicker",2026-12-23T13:00:00+00:00,2026-12-17T19:18:24+00:00,0,
-7847239,W15 Mogi das Cruzes: Kauany Rodrigues vs Gabriela Kawano Cho,https://polymarket.com/market/itf-rodrig10-cho1-2026-12-16,,"Kauany Rodrigues,Gabriela Kawano Cho",2026-12-23T14:00:00+00:00,2026-12-17T19:18:24+00:00,0,
+7836884,Blumenau: Lorenzo Joaquin Rodriguez vs Alvaro Guillen Meza,https://polymarket.com/market/atp-rodrig-meza-2026-12-16,,"Lorenzo Joaquin Rodriguez,Alvaro Guillen Meza",2026-12-23T13:00:00+00:00,2026-12-17T19:18:24+00:00,1,1
+7844086,Blumenau: Vladyslav Orlov vs Nicolas Kicker,https://polymarket.com/market/atp-orlov-kicker-2026-12-16,,"Vladyslav Orlov,Nicolas Kicker",2026-12-23T13:00:00+00:00,2026-12-17T19:18:24+00:00,1,1
+7847239,W15 Mogi das Cruzes: Kauany Rodrigues vs Gabriela Kawano Cho,https://polymarket.com/market/itf-rodrig10-cho1-2026-12-16,,"Kauany Rodrigues,Gabriela Kawano Cho",2026-12-23T14:00:00+00:00,2026-12-17T19:18:24+00:00,1,0
 7850570,La Paz 2: Adhithya Ganesan vs Alan Magadan,https://polymarket.com/market/atp-ganesan-magadan-2026-12-17,,"Adhithya Ganesan,Alan Magadan",2026-12-24T15:00:00+00:00,2026-12-17T19:18:24+00:00,0,
-7850975,PDC World Championship: Bradley Brooks vs Paul Krohne,https://polymarket.com/market/pdcdarts-brooks-krohne-2026-12-17,,"Bradley Brooks,Paul Krohne",2026-12-24T19:00:00+00:00,2026-12-17T19:18:24+00:00,0,
+7850975,PDC World Championship: Bradley Brooks vs Paul Krohne,https://polymarket.com/market/pdcdarts-brooks-krohne-2026-12-17,,"Bradley Brooks,Paul Krohne",2026-12-24T19:00:00+00:00,2026-12-17T19:18:24+00:00,1,0
 7850981,PDC World Championship: Gerwyn Price vs Raymond Smith,https://polymarket.com/market/pdcdarts-price-smith-2026-12-17,,"Gerwyn Price,Raymond Smith",2026-12-24T21:00:00+00:00,2026-12-17T19:18:24+00:00,0,
 7854579,Will the highest temperature in Seoul (Incheon) be 7°C on December 18?,https://polymarket.com/market/highest-temperature-in-seoul-on-december-18-2026-7c,,"Yes,No",2026-12-18T12:00:00+00:00,2026-12-17T19:18:24+00:00,0,
 7854632,Will the highest temperature in Tel Aviv be 17°C on December 18?,https://polymarket.com/market/highest-temperature-in-tel-aviv-on-december-18-2026-17c,,"Yes,No",2026-12-18T12:00:00+00:00,2026-12-17T19:18:24+00:00,0,
 7854665,Will the highest temperature in Shanghai be 9°C on December 18?,https://polymarket.com/market/highest-temperature-in-shanghai-on-december-18-2026-9c,,"Yes,No",2026-12-18T12:00:00+00:00,2026-12-17T19:18:24+00:00,0,
 7865183,Spread: Carolina Hurricanes (-1.5),https://polymarket.com/market/nhl-car-utah-2026-12-17-spread-away-1pt5,,"Carolina Hurricanes,Utah",2026-12-18T02:00:00+00:00,2026-12-17T19:18:24+00:00,0,
 7866387,"Will the price of Bitcoin be above $38,000 on December 23?",https://polymarket.com/market/bitcoin-above-38k-on-december-23-2026,,"Yes,No",2026-12-23T17:00:00+00:00,2026-12-17T19:18:24+00:00,0,
-7866469,"Bitcoin Up or Down - December 17, 12:00PM-4:00PM ET",https://polymarket.com/market/btc-updown-4h-1797526800,,"Up,Down",2026-12-17T21:00:00+00:00,2026-12-17T19:18:24+00:00,0,
+7866469,"Bitcoin Up or Down - December 17, 12:00PM-4:00PM ET",https://polymarket.com/market/btc-updown-4h-1797526800,,"Up,Down",2026-12-17T21:00:00+00:00,2026-12-17T19:18:24+00:00,1,0
 7866483,Bitcoin Up or Down on December 18?,https://polymarket.com/market/btc-updown-1d-1797526800,,"Up,Down",2026-12-18T17:00:00+00:00,2026-12-17T19:18:24+00:00,0,
-7867836,Counter-Strike: KUUSAMO.gg vs Västerås - Map 2 Winner,https://polymarket.com/market/cs2-ksm-vsters-2026-12-17-game2,,"KUUSAMO.gg,Västerås",2026-12-17T23:25:00+00:00,2026-12-17T19:18:24+00:00,0,
-7867837,Counter-Strike: KUUSAMO.gg vs Västerås (BO3) - Epicbet Open Group B,https://polymarket.com/market/cs2-ksm-vsters-2026-12-17,,"KUUSAMO.gg,Västerås",2026-12-17T23:25:00+00:00,2026-12-17T19:18:24+00:00,0,
+7867836,Counter-Strike: KUUSAMO.gg vs Västerås - Map 2 Winner,https://polymarket.com/market/cs2-ksm-vsters-2026-12-17-game2,,"KUUSAMO.gg,Västerås",2026-12-17T23:25:00+00:00,2026-12-17T19:18:24+00:00,1,0
+7867837,Counter-Strike: KUUSAMO.gg vs Västerås (BO3) - Epicbet Open Group B,https://polymarket.com/market/cs2-ksm-vsters-2026-12-17,,"KUUSAMO.gg,Västerås",2026-12-17T23:25:00+00:00,2026-12-17T19:18:24+00:00,1,1
 7868776,"Bitcoin Up or Down - December 17, 2:15PM-2:20PM ET",https://polymarket.com/market/btc-updown-5m-1797534900,,"Up,Down",2026-12-17T19:20:00+00:00,2026-12-17T19:18:24+00:00,0,
 7868783,"Bitcoin Up or Down - December 17, 2:15PM-2:30PM ET",https://polymarket.com/market/btc-updown-15m-1797534900,,"Up,Down",2026-12-17T19:30:00+00:00,2026-12-17T19:18:24+00:00,0,
-7869156,Valorant: BBL Esports vs Pcific Esports (BO3) - TESFED Turkish Cup Playoffs,https://polymarket.com/market/val-bbl1-pcfic-2026-12-17,,"BBL Esports,Pcific Esports",2026-12-18T00:00:00+00:00,2026-12-17T19:18:24+00:00,0,
-7869241,Dota 2: MODUS vs Monaspa - Game 2 Winner,https://polymarket.com/market/dota2-modus-mnsp-2026-12-17-game2,,"MODUS,Monaspa",2026-12-17T23:00:00+00:00,2026-12-17T19:18:24+00:00,0,
-7869242,Dota 2: MODUS vs Monaspa (BO3) - CIS Battle Group Stage,https://polymarket.com/market/dota2-modus-mnsp-2026-12-17,,"MODUS,Monaspa",2026-12-17T23:00:00+00:00,2026-12-17T19:18:24+00:00,0,
+7869156,Valorant: BBL Esports vs Pcific Esports (BO3) - TESFED Turkish Cup Playoffs,https://polymarket.com/market/val-bbl1-pcfic-2026-12-17,,"BBL Esports,Pcific Esports",2026-12-18T00:00:00+00:00,2026-12-17T19:18:24+00:00,1,0
+7869241,Dota 2: MODUS vs Monaspa - Game 2 Winner,https://polymarket.com/market/dota2-modus-mnsp-2026-12-17-game2,,"MODUS,Monaspa",2026-12-17T23:00:00+00:00,2026-12-17T19:18:24+00:00,1,1
+7869242,Dota 2: MODUS vs Monaspa (BO3) - CIS Battle Group Stage,https://polymarket.com/market/dota2-modus-mnsp-2026-12-17,,"MODUS,Monaspa",2026-12-17T23:00:00+00:00,2026-12-17T19:18:24+00:00,1,0
 7869552,Dota 2: 7Hope eSports vs Spirit Academy - Game 2 Winner,https://polymarket.com/market/dota2-7hopee-spirit1-2026-12-17-game2,,"7Hope eSports,Spirit Academy",2026-12-17T20:45:00+00:00,2026-12-17T19:18:24+00:00,0,
 7869554,Games Total: O/U 2.5,https://polymarket.com/market/dota2-7hopee-spirit1-2026-12-17-total-games-2pt5,,"Over,Under",2026-12-17T20:45:00+00:00,2026-12-17T19:18:24+00:00,0,
 7869556,Dota 2: HULIGANI vs Zero Tenacity - Game 1 Winner,https://polymarket.com/market/dota2-huliga-z10-2026-12-17-game1,,"HULIGANI,Zero Tenacity",2026-12-17T22:55:00+00:00,2026-12-17T19:18:24+00:00,0,
-7869557,Dota 2: HULIGANI vs Zero Tenacity - Game 2 Winner,https://polymarket.com/market/dota2-huliga-z10-2026-12-17-game2,,"HULIGANI,Zero Tenacity",2026-12-17T22:55:00+00:00,2026-12-17T19:18:24+00:00,0,
-7869558,Dota 2: HULIGANI vs Zero Tenacity (BO3) - EPL Masters Group A,https://polymarket.com/market/dota2-huliga-z10-2026-12-17,,"HULIGANI,Zero Tenacity",2026-12-17T22:55:00+00:00,2026-12-17T19:18:24+00:00,0,
+7869557,Dota 2: HULIGANI vs Zero Tenacity - Game 2 Winner,https://polymarket.com/market/dota2-huliga-z10-2026-12-17-game2,,"HULIGANI,Zero Tenacity",2026-12-17T22:55:00+00:00,2026-12-17T19:18:24+00:00,1,1
+7869558,Dota 2: HULIGANI vs Zero Tenacity (BO3) - EPL Masters Group A,https://polymarket.com/market/dota2-huliga-z10-2026-12-17,,"HULIGANI,Zero Tenacity",2026-12-17T22:55:00+00:00,2026-12-17T19:18:24+00:00,1,1
 7870016,Spread: Nuggets (-4.5),https://polymarket.com/market/nba-atl-den-2026-12-17-spread-home-4pt5,,"Nuggets,Hawks",2026-12-18T02:00:00+00:00,2026-12-17T19:18:24+00:00,0,
-7871183,Counter-Strike: Borealis vs Galaxy Gaming (BO3) - ESEA European Finals Playoffs,https://polymarket.com/market/cs2-boreal-gg1-2026-12-17,,"Borealis,Galaxy Gaming",2026-12-18T00:45:00+00:00,2026-12-17T19:18:24+00:00,0,
+7871183,Counter-Strike: Borealis vs Galaxy Gaming (BO3) - ESEA European Finals Playoffs,https://polymarket.com/market/cs2-boreal-gg1-2026-12-17,,"Borealis,Galaxy Gaming",2026-12-18T00:45:00+00:00,2026-12-17T19:18:24+00:00,1,0
 7871604,M25 Lima: Alberto Odiseo Alvarado Berrospi vs Mateo Barreiros Reyes,https://polymarket.com/market/itf-berros1-reyes1-2026-12-17,,"Alberto Odiseo Alvarado Berrospi,Mateo Barreiros Reyes",2026-12-24T15:00:00+00:00,2026-12-17T19:18:24+00:00,0,
 7871606,M25 Lima: Vito Antonio Darderi vs Enzo Kohlmann de Freitas,https://polymarket.com/market/itf-darder1-freita3-2026-12-17,,"Vito Antonio Darderi,Enzo Kohlmann de Freitas",2026-12-24T15:00:00+00:00,2026-12-17T19:18:24+00:00,0,
-7871607,M25 Lima: Gabriele Crivellaro vs Salvador Price,https://polymarket.com/market/itf-crivel1-price4-2026-12-17,,"Gabriele Crivellaro,Salvador Price",2026-12-24T17:30:00+00:00,2026-12-17T19:18:24+00:00,0,
-7871824,W35 Lima: Bianca Jolie Fernandez vs Allegra Korpanec Davies,https://polymarket.com/market/itf-fernan5-davies2-2026-12-17,,"Bianca Jolie Fernandez,Allegra Korpanec Davies",2026-12-24T15:00:00+00:00,2026-12-17T19:18:24+00:00,0,
+7871607,M25 Lima: Gabriele Crivellaro vs Salvador Price,https://polymarket.com/market/itf-crivel1-price4-2026-12-17,,"Gabriele Crivellaro,Salvador Price",2026-12-24T17:30:00+00:00,2026-12-17T19:18:24+00:00,1,0
+7871824,W35 Lima: Bianca Jolie Fernandez vs Allegra Korpanec Davies,https://polymarket.com/market/itf-fernan5-davies2-2026-12-17,,"Bianca Jolie Fernandez,Allegra Korpanec Davies",2026-12-24T15:00:00+00:00,2026-12-17T19:18:24+00:00,1,1
 7871995,Counter-Strike: PURE vs HOTU - Map 2 Winner,https://polymarket.com/market/cs2-pure-hotu-2026-12-17-game2,,"PURE,HOTU",2026-12-17T22:40:00+00:00,2026-12-17T19:18:24+00:00,0,
 7871996,Counter-Strike: PURE vs HOTU (BO3) - DraculaN Playoffs,https://polymarket.com/market/cs2-pure-hotu-2026-12-17,,"PURE,HOTU",2026-12-17T22:40:00+00:00,2026-12-17T19:18:24+00:00,0,
-7872002,Counter-Strike: Inner Circle Esports vs WBT - Map 1 Winner,https://polymarket.com/market/cs2-ice-wbt-2026-12-17-game1,,"Inner Circle Esports,WBT",2026-12-18T01:00:00+00:00,2026-12-17T19:18:24+00:00,0,
-7872006,Counter-Strike: Heroic vs BBL - Map 1 Winner,https://polymarket.com/market/cs2-hero-bbl1-2026-12-17-game1,,"Heroic,BBL",2026-12-18T01:15:00+00:00,2026-12-17T19:18:24+00:00,0,
+7872002,Counter-Strike: Inner Circle Esports vs WBT - Map 1 Winner,https://polymarket.com/market/cs2-ice-wbt-2026-12-17-game1,,"Inner Circle Esports,WBT",2026-12-18T01:00:00+00:00,2026-12-17T19:18:24+00:00,1,0
+7872006,Counter-Strike: Heroic vs BBL - Map 1 Winner,https://polymarket.com/market/cs2-hero-bbl1-2026-12-17-game1,,"Heroic,BBL",2026-12-18T01:15:00+00:00,2026-12-17T19:18:24+00:00,1,1
 7872135,Blumenau: Franco Ribero vs Eduardo Ribeiro,https://polymarket.com/market/atp-ribero-ribeiro-2026-12-17,,"Franco Ribero,Eduardo Ribeiro",2026-12-24T13:00:00+00:00,2026-12-17T19:18:24+00:00,0,
-7872779,W50 Punta Cana: Daria Egorova vs Ana Carmen Zamburek,https://polymarket.com/market/itf-egorov2-zambur1-2026-12-17,,"Daria Egorova,Ana Carmen Zamburek",2026-12-24T14:00:00+00:00,2026-12-17T19:18:24+00:00,0,
-7872780,W50 Punta Cana: Sofia Johnson vs Carolina Bohrer Martins,https://polymarket.com/market/itf-johnso1-martin14-2026-12-17,,"Sofia Johnson,Carolina Bohrer Martins",2026-12-24T14:00:00+00:00,2026-12-17T19:18:24+00:00,0,
+7872779,W50 Punta Cana: Daria Egorova vs Ana Carmen Zamburek,https://polymarket.com/market/itf-egorov2-zambur1-2026-12-17,,"Daria Egorova,Ana Carmen Zamburek",2026-12-24T14:00:00+00:00,2026-12-17T19:18:24+00:00,1,0
+7872780,W50 Punta Cana: Sofia Johnson vs Carolina Bohrer Martins,https://polymarket.com/market/itf-johnso1-martin14-2026-12-17,,"Sofia Johnson,Carolina Bohrer Martins",2026-12-24T14:00:00+00:00,2026-12-17T19:18:24+00:00,1,0
 7872781,W50 Punta Cana: Yara Bartashevich vs Marie Mettraux,https://polymarket.com/market/itf-bartas1-mettra1-2026-12-17,,"Yara Bartashevich,Marie Mettraux",2026-12-24T14:00:00+00:00,2026-12-17T19:18:24+00:00,0,
 7872788,Nicholls Colonels vs. Houston Christian Huskies: O/U 143.5,https://polymarket.com/market/cbb-nichls-houbap-2026-12-17-total-143pt5,,"Over,Under",2026-12-18T01:30:00+00:00,2026-12-17T19:18:24+00:00,0,
 7872789,Nicholls Colonels vs. Houston Christian Huskies: O/U 145.5,https://polymarket.com/market/cbb-nichls-houbap-2026-12-17-total-145pt5,,"Over,Under",2026-12-18T01:30:00+00:00,2026-12-17T19:18:24+00:00,0,
@@ -35682,11 +35682,11 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7877942,Mavericks vs. 76ers: O/U 225.5,https://polymarket.com/market/nba-dal-phi-2026-12-17-total-225pt5,,"Over,Under",2026-12-18T00:00:00+00:00,2026-12-17T19:18:24+00:00,0,
 7878845,Nicholls Colonels vs. Houston Christian Huskies: O/U 144.5,https://polymarket.com/market/cbb-nichls-houbap-2026-12-17-total-144pt5,,"Over,Under",2026-12-18T01:30:00+00:00,2026-12-17T19:18:24+00:00,0,
 7879637,1H Spread: 76ers (-4.5),https://polymarket.com/market/nba-dal-phi-2026-12-17-1h-spread-home-4pt5,,"76ers,Mavericks",2026-12-18T00:00:00+00:00,2026-12-17T19:18:24+00:00,0,
-7881134,Counter-Strike: EYEBALLERS vs Lilmix - Map 2 Winner,https://polymarket.com/market/cs2-eye-lilmix-2026-12-17-game2,,"EYEBALLERS,Lilmix",2026-12-18T00:00:00+00:00,2026-12-17T19:18:24+00:00,0,
-7881135,Counter-Strike: EYEBALLERS vs Lilmix (BO3) - Svenska Cupen Group B,https://polymarket.com/market/cs2-eye-lilmix-2026-12-17,,"EYEBALLERS,Lilmix",2026-12-18T00:00:00+00:00,2026-12-17T19:18:24+00:00,0,
-7881192,Counter-Strike: STATE vs Luminosity - Map 1 Winner,https://polymarket.com/market/cs2-sta6-lg6-2026-12-17-game1,,"STATE,Luminosity",2026-12-18T01:00:00+00:00,2026-12-17T19:18:24+00:00,0,
-7881194,Counter-Strike: STATE vs Luminosity (BO3) - DraculaN Playoffs,https://polymarket.com/market/cs2-sta6-lg6-2026-12-17,,"STATE,Luminosity",2026-12-18T01:00:00+00:00,2026-12-17T19:18:24+00:00,0,
-7881196,Map Handicap: LG (-1.5) vs STATE (+1.5),https://polymarket.com/market/cs2-sta6-lg6-2026-12-17-map-handicap-home-1pt5,,"Luminosity,STATE",2026-12-18T01:00:00+00:00,2026-12-17T19:18:24+00:00,0,
+7881134,Counter-Strike: EYEBALLERS vs Lilmix - Map 2 Winner,https://polymarket.com/market/cs2-eye-lilmix-2026-12-17-game2,,"EYEBALLERS,Lilmix",2026-12-18T00:00:00+00:00,2026-12-17T19:18:24+00:00,1,1
+7881135,Counter-Strike: EYEBALLERS vs Lilmix (BO3) - Svenska Cupen Group B,https://polymarket.com/market/cs2-eye-lilmix-2026-12-17,,"EYEBALLERS,Lilmix",2026-12-18T00:00:00+00:00,2026-12-17T19:18:24+00:00,1,0
+7881192,Counter-Strike: STATE vs Luminosity - Map 1 Winner,https://polymarket.com/market/cs2-sta6-lg6-2026-12-17-game1,,"STATE,Luminosity",2026-12-18T01:00:00+00:00,2026-12-17T19:18:24+00:00,1,0
+7881194,Counter-Strike: STATE vs Luminosity (BO3) - DraculaN Playoffs,https://polymarket.com/market/cs2-sta6-lg6-2026-12-17,,"STATE,Luminosity",2026-12-18T01:00:00+00:00,2026-12-17T19:18:24+00:00,1,0
+7881196,Map Handicap: LG (-1.5) vs STATE (+1.5),https://polymarket.com/market/cs2-sta6-lg6-2026-12-17-map-handicap-home-1pt5,,"Luminosity,STATE",2026-12-18T01:00:00+00:00,2026-12-17T19:18:24+00:00,1,1
 7881699,Will 84+ senators vote to override Trump's veto of Epstein Files Transparency Act II?,https://polymarket.com/market/will-84-senators-vote-to-override-trumps-veto-of-epstein-files-transparency-act-ii,,"Yes,No",2027-01-04T04:59:00+00:00,2026-12-17T19:18:24+00:00,0,
 7881705,Will 99+ senators vote to override Trump's veto of Epstein Files Transparency Act II?,https://polymarket.com/market/will-99-senators-vote-to-override-trumps-veto-of-epstein-files-transparency-act-ii,,"Yes,No",2027-01-04T04:59:00+00:00,2026-12-17T19:18:24+00:00,0,
 7881780,Counter-Strike: Eternal Fire vs Monte - Map 2 Winner,https://polymarket.com/market/cs2-ef1-mnte-2026-12-17-game2,,"Eternal Fire,Monte",2026-12-17T22:40:00+00:00,2026-12-17T19:18:24+00:00,0,
@@ -35694,7 +35694,79 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7881783,Map Handicap: EF (-1.5) vs Monte (+1.5),https://polymarket.com/market/cs2-ef1-mnte-2026-12-17-map-handicap-away-1pt5,,"Eternal Fire,Monte",2026-12-17T22:40:00+00:00,2026-12-17T19:18:24+00:00,0,
 7881785,Counter-Strike: SAW vs Lazer Cats - Map 2 Winner,https://polymarket.com/market/cs2-saw2-lc-2026-12-17-game2,,"SAW,Lazer Cats",2026-12-17T23:00:00+00:00,2026-12-17T19:18:24+00:00,0,
 7881786,Counter-Strike: SAW vs Lazer Cats (BO3) - Roman Imperium Cup Playoffs,https://polymarket.com/market/cs2-saw2-lc-2026-12-17,,"SAW,Lazer Cats",2026-12-17T23:00:00+00:00,2026-12-17T19:18:24+00:00,0,
-7881789,Counter-Strike: Envy vs B8 - Map 1 Winner,https://polymarket.com/market/cs2-envy-b8-2026-12-17-game1,,"Envy,B8",2026-12-18T01:15:00+00:00,2026-12-17T19:18:24+00:00,0,
+7881789,Counter-Strike: Envy vs B8 - Map 1 Winner,https://polymarket.com/market/cs2-envy-b8-2026-12-17-game1,,"Envy,B8",2026-12-18T01:15:00+00:00,2026-12-17T19:18:24+00:00,1,0
 7881791,Counter-Strike: Envy vs B8 (BO3) - DraculaN Playoffs,https://polymarket.com/market/cs2-envy-b8-2026-12-17,,"Envy,B8",2026-12-18T01:15:00+00:00,2026-12-17T19:18:24+00:00,0,
 7882859,Counter-Strike: fnatic vs Sökerorg - Map 1 Winner,https://polymarket.com/market/cs2-fnc-skr2-2026-12-17-game1,,"fnatic,Sökerorg",2026-12-18T00:00:00+00:00,2026-12-17T19:18:24+00:00,0,
-7882862,Counter-Strike: fnatic vs Sökerorg (BO3) - ESL Challenger League Europe Finals Playoffs,https://polymarket.com/market/cs2-fnc-skr2-2026-12-17,,"fnatic,Sökerorg",2026-12-18T00:00:00+00:00,2026-12-17T19:18:24+00:00,0,
+7882862,Counter-Strike: fnatic vs Sökerorg (BO3) - ESL Challenger League Europe Finals Playoffs,https://polymarket.com/market/cs2-fnc-skr2-2026-12-17,,"fnatic,Sökerorg",2026-12-18T00:00:00+00:00,2026-12-17T19:18:24+00:00,1,0
+7277455,Will the average Ornn B300 rental price in December 2026 be above $14.00?,https://polymarket.com/market/b300-average-rental-price-in-december-2026-above-14pt00,,"Yes,No",2027-01-01T04:59:00+00:00,2026-12-17T22:56:01+00:00,0,
+7330443,Will the Fear & Greed Index be between 56 and 65 on December 24?,https://polymarket.com/market/will-the-fear-greed-index-be-56-65-on-december-24-2026,,"Yes,No",2026-12-25T04:59:00+00:00,2026-12-17T22:56:01+00:00,0,
+7330445,Will the Fear & Greed Index be 76 or above on December 24?,https://polymarket.com/market/will-the-fear-greed-index-be-76-100-on-december-24-2026,,"Yes,No",2026-12-25T04:59:00+00:00,2026-12-17T22:56:01+00:00,0,
+7494954,Will XRP reach $2.00 in December?,https://polymarket.com/market/will-xrp-reach-2-in-december-2026,,"Yes,No",2027-01-01T05:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7552435,Nicholls Colonels vs. Houston Christian Huskies,https://polymarket.com/market/cbb-nichls-houbap-2026-12-17,,"Nicholls Colonels,Houston Christian Huskies",2026-12-18T01:30:00+00:00,2026-12-17T22:56:01+00:00,0,
+7552694,Georgia Tech Yellow Jackets vs. North Carolina Tar Heels (W),https://polymarket.com/market/cwbb-gtech-ncar-2026-12-17,,"Georgia Tech Yellow Jackets,North Carolina Tar Heels",2026-12-17T23:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7571037,Bulls vs. Spurs,https://polymarket.com/market/nba-chi-sas-2026-12-18,,"Bulls,Spurs",2026-12-19T01:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7626623,Ravens vs. Steelers,https://polymarket.com/market/nfl-bal-pit-2026-12-20,,"Ravens,Steelers",2026-12-20T18:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7668984,Spread: Tennessee (-3.5),https://polymarket.com/market/cfb-iowa-tenn-2026-12-19-spread-home-3pt5,,"Tennessee,Iowa",2026-12-19T17:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7669637,"Hezbollah ministers resign from Lebanon’s cabinet by December 31, 2026?",https://polymarket.com/market/hezbollah-ministers-resign-from-lebanons-cabinet-by-december-31-2026,,"Yes,No",2027-01-01T04:59:00+00:00,2026-12-17T22:56:01+00:00,0,
+7681526,Spread: 49ers (-9.5),https://polymarket.com/market/nfl-sf-lac-2026-12-18-spread-away-9pt5,,"49ers,Chargers",2026-12-18T01:15:00+00:00,2026-12-17T22:56:01+00:00,0,
+7681903,49ers Team Total: O/U 30.5,https://polymarket.com/market/nfl-sf-lac-2026-12-18-team-total-sf-30pt5,,"Over,Under",2026-12-18T01:15:00+00:00,2026-12-17T22:56:01+00:00,0,
+7704690,"Will Ethereum reach $2,500 by December 31, 2026?",https://polymarket.com/market/will-ethereum-reach-2500-by-december-31-2026-from-december-9,,"Yes,No",2027-01-01T05:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7734032,Will FC Internazionale Milano win on 2026-12-18?,https://polymarket.com/market/sea-lec-int-2026-12-18-int,,"Yes,No",2026-12-18T19:45:00+00:00,2026-12-17T22:56:01+00:00,0,
+7747342,"Will the price of Ethereum be above $1,000 on December 18?",https://polymarket.com/market/ethereum-above-1000-on-december-18-2026,,"Yes,No",2026-12-18T17:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7766540,Exact Score: FC St. Pauli 1910 4 - 4 Hertha BSC?,https://polymarket.com/market/bl2-stp-ber-2026-12-19-exact-score-4-4,,"Yes,No",2026-12-19T12:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7766544,Exact Score: FC St. Pauli 1910 5 - 5 Hertha BSC?,https://polymarket.com/market/bl2-stp-ber-2026-12-19-exact-score-5-5,,"Yes,No",2026-12-19T12:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7775467,"Will the price of Bitcoin be between $46,000 and $48,000 on December 19?",https://polymarket.com/market/will-the-price-of-bitcoin-be-between-46000-48000-on-december-19-2026,,"Yes,No",2026-12-19T17:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7784067,Kraken vs. Blue Jackets: O/U 5.5,https://polymarket.com/market/nhl-sea-cbj-2026-12-17-total-5pt5,,"Over,Under",2026-12-18T00:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7784072,Red Wings vs. Capitals: O/U 5.5,https://polymarket.com/market/nhl-det-wsh-2026-12-17-total-5pt5,,"Over,Under",2026-12-18T00:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7784073,Red Wings vs. Capitals: O/U 6.5,https://polymarket.com/market/nhl-det-wsh-2026-12-17-total-6pt5,,"Over,Under",2026-12-18T00:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7784088,Maple Leafs vs. Devils: O/U 6.5,https://polymarket.com/market/nhl-tor-nj-2026-12-17-total-6pt5,,"Over,Under",2026-12-18T00:30:00+00:00,2026-12-17T22:56:01+00:00,0,
+7784097,Stars vs. Oilers: O/U 5.5,https://polymarket.com/market/nhl-dal-edm-2026-12-17-total-5pt5,,"Over,Under",2026-12-18T01:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7784098,Stars vs. Oilers: O/U 6.5,https://polymarket.com/market/nhl-dal-edm-2026-12-17-total-6pt5,,"Over,Under",2026-12-18T01:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7796315,Exact Score: Hannover 96 0 - 5 1. FC Kaiserslautern?,https://polymarket.com/market/bl2-h96-fck-2026-12-20-exact-score-0-5,,"Yes,No",2026-12-20T12:30:00+00:00,2026-12-17T22:56:01+00:00,0,
+7796321,Exact Score: Hannover 96 1 - 5 1. FC Kaiserslautern?,https://polymarket.com/market/bl2-h96-fck-2026-12-20-exact-score-1-5,,"Yes,No",2026-12-20T12:30:00+00:00,2026-12-17T22:56:01+00:00,0,
+7799392,"Will the price of Bitcoin be between $44,000 and $46,000 on December 20?",https://polymarket.com/market/will-the-price-of-bitcoin-be-between-44000-46000-on-december-20-2026,,"Yes,No",2026-12-20T17:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7799393,"Will the price of Bitcoin be between $46,000 and $48,000 on December 20?",https://polymarket.com/market/will-the-price-of-bitcoin-be-between-46000-48000-on-december-20-2026,,"Yes,No",2026-12-20T17:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7799419,"Will the price of Bitcoin be above $42,000 on December 20?",https://polymarket.com/market/bitcoin-above-42k-on-december-20-2026,,"Yes,No",2026-12-20T17:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7808053,Will XRP dip to $0.60 December 14-20?,https://polymarket.com/market/will-xrp-dip-to-0pt6-december-14-20-2026,,"Yes,No",2026-12-21T05:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7820188,Valorant: YFP Gaming vs Elevate - Map 2 Winner,https://polymarket.com/market/val-yfp-ele-2026-12-17-game2,,"YFP Gaming,Elevate",2026-12-18T00:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7826372,Counter-Strike: BARCA vs Imperial - Map 1 Winner,https://polymarket.com/market/cs2-bar2-imp11-2026-12-17-game1,,"BARCA,Imperial",2026-12-18T04:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7826376,Map Handicap: IMP (-1.5) vs BARCA (+1.5),https://polymarket.com/market/cs2-bar2-imp11-2026-12-17-map-handicap-home-1pt5,,"Imperial,BARCA",2026-12-18T04:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7828770,Counter-Strike: LAG Gaming vs Marsborne - Map 1 Winner,https://polymarket.com/market/cs2-lag-mars-2026-12-17-game1,,"LAG Gaming,Marsborne",2026-12-18T08:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7833421,Exact Score: Konyaspor 5 - 5 Eyüpspor?,https://polymarket.com/market/tur-kon-eyu-2026-12-19-exact-score-5-5,,"Yes,No",2026-12-19T10:30:00+00:00,2026-12-17T22:56:01+00:00,0,
+7837779,"Will the price of Bitcoin be above $46,000 on December 22?",https://polymarket.com/market/bitcoin-above-46k-on-december-22-2026,,"Yes,No",2026-12-22T17:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7846564,Blumenau: Pedro Boscardin Dias vs Gabriel Schenekenberg,https://polymarket.com/market/atp-dias-schenek-2026-12-17,,"Pedro Boscardin Dias,Gabriel Schenekenberg",2026-12-24T13:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7850917,Big Bash League: Melbourne Stars vs Adelaide Strikers,https://polymarket.com/market/cricbbl-mst-ads-2026-12-18,,"Melbourne Stars,Adelaide Strikers",2026-12-25T08:15:00+00:00,2026-12-17T22:56:01+00:00,0,
+7850978,PDC World Championship: Ricky Evans vs Darryl Pilgrim,https://polymarket.com/market/pdcdarts-evans-pilgrim-2026-12-17,,"Ricky Evans,Darryl Pilgrim",2026-12-24T22:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7853124,Botafogo vs. SC Corinthians Paulista,https://polymarket.com/market/bknbb-bot-sc-2026-12-17,,"Botafogo,SC Corinthians Paulista",2026-12-24T23:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7855027,Will the lowest temperature in Tokyo be 7°C on December 18?,https://polymarket.com/market/lowest-temperature-in-tokyo-on-december-18-2026-7c,,"Yes,No",2026-12-18T12:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7857403,Will the highest temperature in Miami be between 74-75°F on December 18?,https://polymarket.com/market/highest-temperature-in-miami-on-december-18-2026-74-75f,,"Yes,No",2026-12-18T12:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7862614,"Will ""Avengers: Doomsday"" Opening Weekend Box Office be less than 355m?",https://polymarket.com/market/will-avengers-doomsday-opening-weekend-box-office-be-less-than-355m-tighter-brackets,,"Yes,No",2026-12-20T12:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7865216,Spread: Toronto Maple Leafs (-1.5),https://polymarket.com/market/nhl-tor-nj-2026-12-17-spread-away-1pt5,,"Toronto Maple Leafs,New Jersey Devils",2026-12-18T00:30:00+00:00,2026-12-17T22:56:01+00:00,0,
+7866395,"Will the price of Bitcoin be above $46,000 on December 23?",https://polymarket.com/market/bitcoin-above-46k-on-december-23-2026,,"Yes,No",2026-12-23T17:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7867412,"Will Bitcoin dip to $32,000 December 14-20?",https://polymarket.com/market/will-bitcoin-dip-to-32k-december-14-20-2026,,"Yes,No",2026-12-21T05:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7871368,Hawks vs. Nuggets: O/U 234.5,https://polymarket.com/market/nba-atl-den-2026-12-17-total-234pt5,,"Over,Under",2026-12-18T02:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7871570,La Paz 2 (Doubles): Dickerson/Osorio vs Matta/Urrea,https://polymarket.com/market/atp-doubles-dickoso-matturr-2026-12-17,,"Dickerson/Osorio,Matta/Urrea",2026-12-24T20:30:00+00:00,2026-12-17T22:56:01+00:00,0,
+7871639,"Bitcoin Up or Down - December 17, 5:00PM-6:00PM ET",https://polymarket.com/market/btc-updown-1h-1797544800,,"Up,Down",2026-12-17T23:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7871723,Hawks vs. Nuggets: O/U 232.5,https://polymarket.com/market/nba-atl-den-2026-12-17-total-232pt5,,"Over,Under",2026-12-18T02:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7871827,W35 Lima: Luna Maria Cinalli vs Annabelle Xu,https://polymarket.com/market/itf-cinall1-xu5-2026-12-17,,"Luna Maria Cinalli,Annabelle Xu",2026-12-24T17:30:00+00:00,2026-12-17T22:56:01+00:00,0,
+7872143,"Bitcoin Up or Down - December 17, 5:50PM-5:55PM ET",https://polymarket.com/market/btc-updown-5m-1797547800,,"Up,Down",2026-12-17T22:55:00+00:00,2026-12-17T22:56:01+00:00,0,
+7872148,"Ethereum Up or Down - December 17, 5:50PM-5:55PM ET",https://polymarket.com/market/eth-updown-5m-1797547800,,"Up,Down",2026-12-17T22:55:00+00:00,2026-12-17T22:56:01+00:00,0,
+7872259,M25 Punta Cana: Alberto Puello vs Nikita Mashtakov,https://polymarket.com/market/itf-puello1-mashta1-2026-12-17,,"Alberto Puello,Nikita Mashtakov",2026-12-24T16:30:00+00:00,2026-12-17T22:56:01+00:00,0,
+7872261,M25 Punta Cana: Ivan Gakhov vs Kevin Pabisiak,https://polymarket.com/market/itf-gakhov1-pabisi1-2026-12-17,,"Ivan Gakhov,Kevin Pabisiak",2026-12-24T17:30:00+00:00,2026-12-17T22:56:01+00:00,0,
+7872316,Spread: Texas A&M Aggies (-43.5),https://polymarket.com/market/cbb-holy-txam-2026-12-17-spread-home-43pt5,,"Texas A&M Aggies,Holy Cross Crusaders",2026-12-18T00:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7873526,Valorant: Leones vs YFP Gaming - Map 1 Winner,https://polymarket.com/market/val-leones-yfp-2026-12-17-game1,,"Leones,YFP Gaming",2026-12-18T03:30:00+00:00,2026-12-17T22:56:01+00:00,0,
+7873527,Valorant: Leones vs YFP Gaming - Map 2 Winner,https://polymarket.com/market/val-leones-yfp-2026-12-17-game2,,"Leones,YFP Gaming",2026-12-18T03:30:00+00:00,2026-12-17T22:56:01+00:00,0,
+7873528,Valorant: Leones vs YFP Gaming (BO3) - VCT Americas Kickoff: Last Chance Qualifier Group Stage,https://polymarket.com/market/val-leones-yfp-2026-12-17,,"Leones,YFP Gaming",2026-12-18T03:30:00+00:00,2026-12-17T22:56:01+00:00,0,
+7874369,Mavericks vs. 76ers: O/U 234.5,https://polymarket.com/market/nba-dal-phi-2026-12-17-total-234pt5,,"Over,Under",2026-12-18T00:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7875217,Trail Blazers vs. Pacers: O/U 229.5,https://polymarket.com/market/nba-por-ind-2026-12-17-total-229pt5,,"Over,Under",2026-12-18T00:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7875509,Will Solana dip to $55 on December 17?,https://polymarket.com/market/will-solana-dip-to-55-on-december-17-2026,,"Yes,No",2026-12-18T05:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7877525,M25 Tauranga: Fons Van Sambeek vs Oscar Brown,https://polymarket.com/market/itf-sambee1-brown1-2026-12-17,,"Fons Van Sambeek,Oscar Brown",2026-12-24T21:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7877618,W50 Tauranga: Jia-Jing Lu vs Vivian Yang,https://polymarket.com/market/itf-lu5-yang14-2026-12-17,,"Jia-Jing Lu,Vivian Yang",2026-12-24T22:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7878624,Counter-Strike: jouluposti2005 vs 1wing Lab (BO3) - CCT Europe Contenders #12 Playoffs,https://polymarket.com/market/cs2-joulup-1wingl-2026-12-17,,"jouluposti2005,1wing Lab",2026-12-18T01:10:00+00:00,2026-12-17T22:56:01+00:00,0,
+7878628,Counter-Strike: TravaMonaco vs BoysBand (BO3) - CCT Europe Contenders #12 Playoffs,https://polymarket.com/market/cs2-travam-boysba-2026-12-17,,"TravaMonaco,BoysBand",2026-12-18T01:10:00+00:00,2026-12-17T22:56:01+00:00,0,
+7878630,Counter-Strike: yngods vs ENCELADE - Map 1 Winner,https://polymarket.com/market/cs2-yng-encela-2026-12-17-game1,,"yngods,ENCELADE",2026-12-18T04:30:00+00:00,2026-12-17T22:56:01+00:00,0,
+7878632,Counter-Strike: yngods vs ENCELADE (BO3) - CCT Europe Contenders #12 Playoffs,https://polymarket.com/market/cs2-yng-encela-2026-12-17,,"yngods,ENCELADE",2026-12-18T04:30:00+00:00,2026-12-17T22:56:01+00:00,0,
+7878677,Tyrese Maxey: Points O/U 22.5,https://polymarket.com/market/nba-dal-phi-2026-12-17-points-tyrese-maxey-22pt5,,"Yes,No",2026-12-18T00:00:00+00:00,2026-12-17T22:56:01+00:00,0,
+7882853,Texas Tech vs. Miami (FL),https://polymarket.com/market/cfb-txtech-mia-2026-12-19,,"Texas Tech,Miami (FL)",2026-12-20T00:30:00+00:00,2026-12-17T22:56:01+00:00,0,
+7888477,Counter-Strike: DUSTY vs Västerås - Map 2 Winner,https://polymarket.com/market/cs2-dusty-vsters-2026-12-17-game2,,"DUSTY,Västerås",2026-12-18T03:10:00+00:00,2026-12-17T22:56:01+00:00,0,
+7888479,Counter-Strike: DUSTY vs Västerås (BO3) - Epicbet Open Group B,https://polymarket.com/market/cs2-dusty-vsters-2026-12-17,,"DUSTY,Västerås",2026-12-18T03:10:00+00:00,2026-12-17T22:56:01+00:00,0,
