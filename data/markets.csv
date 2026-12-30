@@ -37328,7 +37328,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7937426,Counter-Strike: The Chosen Few vs THE GRIT (BO3) - United21 Group D,https://polymarket.com/market/cs2-tcf-thegri-2026-12-20,,"The Chosen Few,THE GRIT",2026-12-20T18:30:00+00:00,2026-12-20T16:05:16+00:00,0,
 2870603,"Will the Ornn H200 Index be between $5.00 and $5.50 on December 31, 2026?",https://polymarket.com/market/will-the-ornn-h200-index-be-between-5pt00-and-5pt50-on-december-31-2026-20260709164949066,,"Yes,No",2027-01-01T04:59:00+00:00,2026-12-20T19:59:41+00:00,0,
 6656722,"Will the Ornn H200 Index be between $5.50 and $6.00 on December 31, 2026?",https://polymarket.com/market/will-the-ornn-h200-index-be-between-5pt50-and-6pt00-on-december-31-2026,,"Yes,No",2027-01-01T04:59:00+00:00,2026-12-20T19:59:41+00:00,0,
-7397287,NATO downs another Russian drone by December 31?,https://polymarket.com/market/nato-downs-another-russian-drone-by-december-31-20261022,,"Yes,No",2027-01-01T04:59:00+00:00,2026-12-20T19:59:41+00:00,0,
+7397287,NATO downs another Russian drone by December 31?,https://polymarket.com/market/nato-downs-another-russian-drone-by-december-31-20261022,,"Yes,No",2027-01-01T04:59:00+00:00,2026-12-20T19:59:41+00:00,1,0
 7625922,Virginia Cavaliers vs. Connecticut Huskies,https://polymarket.com/market/cbb-vir-uconn-2026-12-20,,"Virginia Cavaliers,Connecticut Huskies",2026-12-20T20:00:00+00:00,2026-12-20T19:59:41+00:00,0,
 7661244,Will Racing Club de Lens win on 2026-12-20?,https://polymarket.com/market/cde-rcl-ur-2026-12-20-rcl,,"Yes,No",2026-12-20T20:00:00+00:00,2026-12-20T19:59:41+00:00,0,
 7685771,Cowboys vs. Rams: O/U 52.5,https://polymarket.com/market/nfl-dal-la-2026-12-20-total-52pt5,,"Over,Under",2026-12-20T21:25:00+00:00,2026-12-20T19:59:41+00:00,1,0
@@ -38689,7 +38689,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7990226,"Ethereum Up or Down - December 23, 3:00PM-4:00PM ET",https://polymarket.com/market/eth-updown-1h-1798056000,,"Up,Down",2026-12-23T21:00:00+00:00,2026-12-23T20:48:05+00:00,0,
 7991528,"Bitcoin Up or Down - December 23, 3:45PM-3:50PM ET",https://polymarket.com/market/btc-updown-5m-1798058700,,"Up,Down",2026-12-23T20:50:00+00:00,2026-12-23T20:48:05+00:00,0,
 7991534,"Bitcoin Up or Down - December 23, 3:45PM-4:00PM ET",https://polymarket.com/market/btc-updown-15m-1798058700,,"Up,Down",2026-12-23T21:00:00+00:00,2026-12-23T20:48:05+00:00,0,
-7991599,Exact Score: Any Other Score?,https://polymarket.com/market/epl-ful-ars-2026-12-30-exact-score-any-other,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-23T20:48:05+00:00,0,
+7991599,Exact Score: Any Other Score?,https://polymarket.com/market/epl-ful-ars-2026-12-30-exact-score-any-other,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-23T20:48:05+00:00,1,1
 7992745,Dota 2: Rostikfacekid Club vs Stray Club - Game 1 Winner,https://polymarket.com/market/dota2-rostik-strayc-2026-12-23-game1,,"Rostikfacekid Club,Stray Club",2026-12-24T02:00:00+00:00,2026-12-23T20:48:05+00:00,1,1
 7993743,Rockets vs. 76ers: O/U 227.5,https://polymarket.com/market/nba-hou-phi-2026-12-23-total-227pt5,,"Over,Under",2026-12-24T00:30:00+00:00,2026-12-23T20:48:05+00:00,1,1
 7993748,Rockets vs. 76ers: O/U 225.5,https://polymarket.com/market/nba-hou-phi-2026-12-23-total-225pt5,,"Over,Under",2026-12-24T00:30:00+00:00,2026-12-23T20:48:05+00:00,1,1
@@ -38787,7 +38787,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7983713,Exact Score: Bolton Wanderers FC 4 - 4 Burnley FC?,https://polymarket.com/market/elc-bol-bur-2026-12-26-exact-score-4-4,,"Yes,No",2026-12-26T12:30:00+00:00,2026-12-24T00:57:53+00:00,0,
 7985576,Bitcoin Up or Down on December 24?,https://polymarket.com/market/btc-updown-1d-1798045200,,"Up,Down",2026-12-24T17:00:00+00:00,2026-12-24T00:57:53+00:00,1,0
 7991261,St. John's Red Storm vs. Seton Hall Pirates: O/U 141.5,https://polymarket.com/market/cbb-stjohn-seton-2026-12-23-total-141pt5,,"Over,Under",2026-12-24T01:00:00+00:00,2026-12-24T00:57:53+00:00,0,
-7991685,Exact Score: Any Other Score?,https://polymarket.com/market/epl-mun-sun-2026-12-30-exact-score-any-other,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-24T00:57:53+00:00,0,
+7991685,Exact Score: Any Other Score?,https://polymarket.com/market/epl-mun-sun-2026-12-30-exact-score-any-other,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-24T00:57:53+00:00,1,1
 7992464,"Ethereum Up or Down - December 23, 4:00PM-8:00PM ET",https://polymarket.com/market/eth-updown-4h-1798059600,,"Up,Down",2026-12-24T01:00:00+00:00,2026-12-24T00:57:53+00:00,0,
 7992465,"Bitcoin Up or Down - December 23, 4:00PM-8:00PM ET",https://polymarket.com/market/btc-updown-4h-1798059600,,"Up,Down",2026-12-24T01:00:00+00:00,2026-12-24T00:57:53+00:00,0,
 7992787,Spread: Arizona State Sun Devils (-21.5),https://polymarket.com/market/cbb-idaho-arzst-2026-12-23-spread-home-21pt5,,"Arizona State Sun Devils,Idaho Vandals",2026-12-24T01:00:00+00:00,2026-12-24T00:57:53+00:00,0,
@@ -38896,7 +38896,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 8007981,W35 Pune: Franziska Sziedat vs Mu Jie Tzeng,https://polymarket.com/market/itf-szieda1-tzeng1-2026-12-24,,"Franziska Sziedat,Mu Jie Tzeng",2026-12-31T05:30:00+00:00,2026-12-24T07:21:20+00:00,1,0
 8007982,W35 Pune: Yuka Matsumoto vs Arina Arifullina,https://polymarket.com/market/itf-matsum1-ariful1-2026-12-24,,"Yuka Matsumoto,Arina Arifullina",2026-12-31T05:30:00+00:00,2026-12-24T07:21:20+00:00,0,
 8013575,"Will the price of Bitcoin be above $36,000 on December 30?",https://polymarket.com/market/bitcoin-above-36k-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-24T07:21:20+00:00,0,
-8013591,"Will the price of Bitcoin be above $42,000 on December 30?",https://polymarket.com/market/bitcoin-above-42k-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-24T07:21:20+00:00,0,
+8013591,"Will the price of Bitcoin be above $42,000 on December 30?",https://polymarket.com/market/bitcoin-above-42k-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-24T07:21:20+00:00,1,0
 8013825,"Will Bitcoin dip to $45,000 in December?",https://polymarket.com/market/will-bitcoin-dip-to-45k-in-december-2026-from-december-23,,"Yes,No",2027-01-01T05:00:00+00:00,2026-12-24T07:21:20+00:00,0,
 8014227,"Will Bitcoin dip to $46,000 December 21-27?",https://polymarket.com/market/will-bitcoin-dip-to-46k-december-21-27-2026,,"Yes,No",2026-12-28T05:00:00+00:00,2026-12-24T07:21:20+00:00,1,1
 8014228,"Will Bitcoin reach $48,000 December 21-27?",https://polymarket.com/market/will-bitcoin-reach-48k-december-21-27-2026-from-december-23,,"Yes,No",2026-12-28T05:00:00+00:00,2026-12-24T07:21:20+00:00,1,0
@@ -38950,8 +38950,8 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7988575,M15 Monastir: Ruslan Serazhetdinov vs Samir Hamza Reguig,https://polymarket.com/market/itf-serazh1-reguig1-2026-12-23,,"Ruslan Serazhetdinov,Samir Hamza Reguig",2026-12-30T11:00:00+00:00,2026-12-24T14:58:30+00:00,0,
 7988758,W15 Monastir: Meriem Ben Ezzedine vs Georgina Hays,https://polymarket.com/market/itf-ezzedi1-hays1-2026-12-23,,"Meriem Ben Ezzedine,Georgina Hays",2026-12-30T10:00:00+00:00,2026-12-24T14:58:30+00:00,1,1
 7988761,W15 Monastir: Aya El Sayed vs Jiyun Oh,https://polymarket.com/market/itf-sayed1-oh1-2026-12-23,,"Aya El Sayed,Jiyun Oh",2026-12-30T10:00:00+00:00,2026-12-24T14:58:30+00:00,1,0
-7991642,Exact Score: Any Other Score?,https://polymarket.com/market/epl-cry-bou-2026-12-30-exact-score-any-other,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-24T14:58:30+00:00,0,
-7991728,Exact Score: Any Other Score?,https://polymarket.com/market/epl-cov-bre-2026-12-30-exact-score-any-other,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-24T14:58:30+00:00,0,
+7991642,Exact Score: Any Other Score?,https://polymarket.com/market/epl-cry-bou-2026-12-30-exact-score-any-other,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-24T14:58:30+00:00,1,1
+7991728,Exact Score: Any Other Score?,https://polymarket.com/market/epl-cov-bre-2026-12-30-exact-score-any-other,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-24T14:58:30+00:00,1,1
 8001216,Will the highest temperature in Seoul (Incheon) be 2°C on December 25?,https://polymarket.com/market/highest-temperature-in-seoul-on-december-25-2026-2c,,"Yes,No",2026-12-25T12:00:00+00:00,2026-12-24T14:58:30+00:00,0,
 8001218,Will the highest temperature in Seoul (Incheon) be 4°C on December 25?,https://polymarket.com/market/highest-temperature-in-seoul-on-december-25-2026-4c,,"Yes,No",2026-12-25T12:00:00+00:00,2026-12-24T14:58:30+00:00,1,1
 8001281,Will the highest temperature in Tokyo be 9°C on December 25?,https://polymarket.com/market/highest-temperature-in-tokyo-on-december-25-2026-9c,,"Yes,No",2026-12-25T12:00:00+00:00,2026-12-24T14:58:30+00:00,0,
@@ -38975,8 +38975,8 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 8012071,"Bitcoin Up or Down - December 24, 9:45AM-10:00AM ET",https://polymarket.com/market/btc-updown-15m-1798123500,,"Up,Down",2026-12-24T15:00:00+00:00,2026-12-24T14:58:30+00:00,0,
 8012170,"Bitcoin Up or Down - December 24, 9:55AM-10:00AM ET",https://polymarket.com/market/btc-updown-5m-1798124100,,"Up,Down",2026-12-24T15:00:00+00:00,2026-12-24T14:58:30+00:00,0,
 8013577,"Will the price of Bitcoin be above $38,000 on December 30?",https://polymarket.com/market/bitcoin-above-38k-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-24T14:58:30+00:00,0,
-8013595,"Will the price of Bitcoin be above $44,000 on December 30?",https://polymarket.com/market/bitcoin-above-44k-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-24T14:58:30+00:00,0,
-8013605,"Will the price of Bitcoin be above $46,000 on December 30?",https://polymarket.com/market/bitcoin-above-46k-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-24T14:58:30+00:00,0,
+8013595,"Will the price of Bitcoin be above $44,000 on December 30?",https://polymarket.com/market/bitcoin-above-44k-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-24T14:58:30+00:00,1,0
+8013605,"Will the price of Bitcoin be above $46,000 on December 30?",https://polymarket.com/market/bitcoin-above-46k-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-24T14:58:30+00:00,1,0
 8013852,Will XRP reach $0.80 in December?,https://polymarket.com/market/will-xrp-reach-0pt8-in-december-2026-from-december-23,,"Yes,No",2027-01-01T05:00:00+00:00,2026-12-24T14:58:30+00:00,0,
 8013911,Counter-Strike: LUNTIKI vs Young27 - Map 1 Winner,https://polymarket.com/market/cs2-lun-young2-2026-12-24-game1,,"LUNTIKI,Young27",2026-12-24T19:45:00+00:00,2026-12-24T14:58:30+00:00,0,
 8013912,Counter-Strike: LUNTIKI vs Young27 - Map 2 Winner,https://polymarket.com/market/cs2-lun-young2-2026-12-24-game2,,"LUNTIKI,Young27",2026-12-24T19:45:00+00:00,2026-12-24T14:58:30+00:00,1,0
@@ -39138,7 +39138,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7985177,Exact Score: Falkirk FC 5 - 5 Dundee United FC?,https://polymarket.com/market/scop-fal-dun-2026-12-26-exact-score-5-5,,"Yes,No",2026-12-26T15:00:00+00:00,2026-12-25T00:44:02+00:00,0,
 7985638,"Will the price of Bitcoin be above $50,000 on December 29?",https://polymarket.com/market/bitcoin-above-50k-on-december-29-2026,,"Yes,No",2026-12-29T17:00:00+00:00,2026-12-25T00:44:02+00:00,1,1
 7988425,Nuggets vs. Warriors: O/U 235.5,https://polymarket.com/market/nba-den-gsw-2026-12-25-total-235pt5,,"Over,Under",2026-12-26T03:30:00+00:00,2026-12-25T00:44:02+00:00,1,1
-7991771,Exact Score: Any Other Score?,https://polymarket.com/market/epl-new-not-2026-12-30-exact-score-any-other,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-25T00:44:02+00:00,0,
+7991771,Exact Score: Any Other Score?,https://polymarket.com/market/epl-new-not-2026-12-30-exact-score-any-other,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-25T00:44:02+00:00,1,1
 8001238,Will the highest temperature in Wellington be 21°C on December 25?,https://polymarket.com/market/highest-temperature-in-wellington-on-december-25-2026-21c,,"Yes,No",2026-12-25T12:00:00+00:00,2026-12-25T00:44:02+00:00,0,
 8001239,Will the highest temperature in Wellington be 22°C on December 25?,https://polymarket.com/market/highest-temperature-in-wellington-on-december-25-2026-22c,,"Yes,No",2026-12-25T12:00:00+00:00,2026-12-25T00:44:02+00:00,1,0
 8001280,Will the highest temperature in Tokyo be 8°C on December 25?,https://polymarket.com/market/highest-temperature-in-tokyo-on-december-25-2026-8c,,"Yes,No",2026-12-25T12:00:00+00:00,2026-12-25T00:44:02+00:00,0,
@@ -39757,7 +39757,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7974465,Utah vs. Los Angeles Kings,https://polymarket.com/market/nhl-utah-lak-2026-12-26,,"Utah,Los Angeles Kings",2026-12-27T03:00:00+00:00,2026-12-26T18:21:31+00:00,1,1
 7978153,"Will Elon Musk post 300-319 tweets from December 25 to January 1, 2027?",https://polymarket.com/market/elon-musk-of-tweets-december-25-january-1-2027-300-319,,"Yes,No",2027-01-01T17:00:00+00:00,2026-12-26T18:21:31+00:00,0,
 7978156,"Will Elon Musk post 360-379 tweets from December 25 to January 1, 2027?",https://polymarket.com/market/elon-musk-of-tweets-december-25-january-1-2027-360-379,,"Yes,No",2027-01-01T17:00:00+00:00,2026-12-26T18:21:31+00:00,0,
-7989851,Will Arsenal FC win on 2026-12-30?,https://polymarket.com/market/epl-ful-ars-2026-12-30-ars,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-26T18:21:31+00:00,0,
+7989851,Will Arsenal FC win on 2026-12-30?,https://polymarket.com/market/epl-ful-ars-2026-12-30-ars,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-26T18:21:31+00:00,1,0
 7992573,Spread: Liverpool FC (-2.5),https://polymarket.com/market/epl-ast-liv-2026-12-30-spread-away-2pt5,,"Liverpool FC,Aston Villa FC",2026-12-30T20:15:00+00:00,2026-12-26T18:21:31+00:00,0,
 7996084,Spread: Utah (-1.5),https://polymarket.com/market/nhl-utah-lak-2026-12-26-spread-away-1pt5,,"Utah,Los Angeles Kings",2026-12-27T03:00:00+00:00,2026-12-26T18:21:31+00:00,1,1
 7996393,Spread: Florida Panthers (-1.5),https://polymarket.com/market/nhl-tb-fla-2026-12-26-spread-home-1pt5,,"Florida Panthers,Tampa Bay Lightning",2026-12-26T23:00:00+00:00,2026-12-26T18:21:31+00:00,1,0
@@ -40415,9 +40415,9 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7966362,"Will the price of Bitcoin be above $42,000 on December 28?",https://polymarket.com/market/bitcoin-above-42k-on-december-28-2026,,"Yes,No",2026-12-28T17:00:00+00:00,2026-12-27T19:39:51+00:00,0,
 7985511,"Will the price of Bitcoin be between $42,000 and $44,000 on December 29?",https://polymarket.com/market/will-the-price-of-bitcoin-be-between-42000-44000-on-december-29-2026,,"Yes,No",2026-12-29T17:00:00+00:00,2026-12-27T19:39:51+00:00,0,
 7985629,"Will the price of Bitcoin be above $44,000 on December 29?",https://polymarket.com/market/bitcoin-above-44k-on-december-29-2026,,"Yes,No",2026-12-29T17:00:00+00:00,2026-12-27T19:39:51+00:00,0,
-7989855,Will Manchester United FC win on 2026-12-30?,https://polymarket.com/market/epl-mun-sun-2026-12-30-mun,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-27T19:39:51+00:00,0,
-7989860,Will Brentford FC win on 2026-12-30?,https://polymarket.com/market/epl-cov-bre-2026-12-30-bre,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-27T19:39:51+00:00,0,
-7990416,Manchester United FC vs. Sunderland AFC: O/U 2.5,https://polymarket.com/market/epl-mun-sun-2026-12-30-total-2pt5,,"Over,Under",2026-12-30T19:30:00+00:00,2026-12-27T19:39:51+00:00,0,
+7989855,Will Manchester United FC win on 2026-12-30?,https://polymarket.com/market/epl-mun-sun-2026-12-30-mun,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-27T19:39:51+00:00,1,0
+7989860,Will Brentford FC win on 2026-12-30?,https://polymarket.com/market/epl-cov-bre-2026-12-30-bre,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-27T19:39:51+00:00,1,0
+7990416,Manchester United FC vs. Sunderland AFC: O/U 2.5,https://polymarket.com/market/epl-mun-sun-2026-12-30-total-2pt5,,"Over,Under",2026-12-30T19:30:00+00:00,2026-12-27T19:39:51+00:00,1,1
 8023827,Basquet Club Andorra vs. Forca Lleida CE,https://polymarket.com/market/bkligend-bas3-for-2026-12-27,,"Basquet Club Andorra,Forca Lleida CE",2027-01-03T16:00:00+00:00,2026-12-27T19:39:51+00:00,0,
 8023828,Pallacanestro Trieste vs. Aquila Basket Trento,https://polymarket.com/market/bkseriea-pal5-aqu-2026-12-27,,"Pallacanestro Trieste,Aquila Basket Trento",2027-01-03T16:00:00+00:00,2026-12-27T19:39:51+00:00,0,
 8024514,Pallacanestro Varese vs. Universo Treviso Basket,https://polymarket.com/market/bkseriea-pal3-uni-2026-12-27,,"Pallacanestro Varese,Universo Treviso Basket",2027-01-03T16:30:00+00:00,2026-12-27T19:39:51+00:00,0,
@@ -40601,8 +40601,8 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 8048469,Will the highest temperature in Miami be between 68°F and 69°F on December 28?,https://polymarket.com/market/highest-temperature-in-miami-on-december-28-2026-68f-69f,,"Yes,No",2026-12-28T12:00:00+00:00,2026-12-28T03:00:12+00:00,1,1
 8048495,Will the highest temperature in Austin be between 66°F and 67°F on December 28?,https://polymarket.com/market/highest-temperature-in-austin-on-december-28-2026-66f-67f,,"Yes,No",2026-12-28T12:00:00+00:00,2026-12-28T03:00:12+00:00,1,0
 8061853,Exact Score: Aberdeen FC 5 - 5 Motherwell FC?,https://polymarket.com/market/scop-abe-mot-2026-12-30-exact-score-5-5,,"Yes,No",2026-12-30T19:45:00+00:00,2026-12-28T03:00:12+00:00,0,
-8061893,Exact Score: Dundee United FC 5 - 5 Celtic FC?,https://polymarket.com/market/scop-dun-cel-2026-12-30-exact-score-5-5,,"Yes,No",2026-12-30T19:45:00+00:00,2026-12-28T03:00:12+00:00,0,
-8061933,Exact Score: St Johnstone FC 5 - 5 Heart of Midlothian FC?,https://polymarket.com/market/scop-joh-hmi-2026-12-30-exact-score-5-5,,"Yes,No",2026-12-30T19:45:00+00:00,2026-12-28T03:00:12+00:00,0,
+8061893,Exact Score: Dundee United FC 5 - 5 Celtic FC?,https://polymarket.com/market/scop-dun-cel-2026-12-30-exact-score-5-5,,"Yes,No",2026-12-30T19:45:00+00:00,2026-12-28T03:00:12+00:00,1,1
+8061933,Exact Score: St Johnstone FC 5 - 5 Heart of Midlothian FC?,https://polymarket.com/market/scop-joh-hmi-2026-12-30-exact-score-5-5,,"Yes,No",2026-12-30T19:45:00+00:00,2026-12-28T03:00:12+00:00,1,1
 8064611,"Ethereum Up or Down - December 27, 8:00PM-12:00AM ET",https://polymarket.com/market/eth-updown-4h-1798419600,,"Up,Down",2026-12-28T05:00:00+00:00,2026-12-28T03:00:12+00:00,1,1
 8064612,"Bitcoin Up or Down - December 27, 8:00PM-12:00AM ET",https://polymarket.com/market/btc-updown-4h-1798419600,,"Up,Down",2026-12-28T05:00:00+00:00,2026-12-28T03:00:12+00:00,0,
 8064997,"Bitcoin Up or Down - December 27, 9:00PM-10:00PM ET",https://polymarket.com/market/btc-updown-1h-1798423200,,"Up,Down",2026-12-28T03:00:00+00:00,2026-12-28T03:00:12+00:00,0,
@@ -40666,7 +40666,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7991684,Exact Score: Manchester United FC 5 - 5 Sunderland AFC?,https://polymarket.com/market/epl-mun-sun-2026-12-30-exact-score-5-5,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-28T11:13:09+00:00,0,
 7993638,Exact Score: Estoril Praia 5 - 5 FC Alverca?,https://polymarket.com/market/por-est-alv-2026-12-30-exact-score-5-5,,"Yes,No",2026-12-30T20:15:00+00:00,2026-12-28T11:13:09+00:00,0,
 8013538,"Will the price of Ethereum be above $1,800 on December 30?",https://polymarket.com/market/ethereum-above-1800-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-28T11:13:09+00:00,0,
-8013621,"Will the price of Bitcoin be above $52,000 on December 30?",https://polymarket.com/market/bitcoin-above-52k-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-28T11:13:09+00:00,0,
+8013621,"Will the price of Bitcoin be above $52,000 on December 30?",https://polymarket.com/market/bitcoin-above-52k-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-28T11:13:09+00:00,1,1
 8028125,Will ISM Services PMI be between 55.0 and 55.9 in December?,https://polymarket.com/market/will-ism-services-pmi-be-between-55pt0-and-55pt9-in-december,,"Yes,No",2027-01-07T15:00:00+00:00,2026-12-28T11:13:09+00:00,0,
 8033544,Wonju DB Promy vs. Sonic Boom,https://polymarket.com/market/bkkbl-won-son-2026-12-28,,"Wonju DB Promy,Sonic Boom",2027-01-04T10:00:00+00:00,2026-12-28T11:13:09+00:00,0,
 8033934,UTR: Noah Zeiger vs. Gabriel Jacquemin,https://polymarket.com/market/utr-zeiger-jacquem-2026-12-28,,"Noah Zeiger,Gabriel Jacquemin",2027-01-04T09:00:00+00:00,2026-12-28T11:13:09+00:00,1,0
@@ -40712,15 +40712,15 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 8056086,Will there be ≤6 earthquakes of 5.5 or above magnitude worldwide?,https://polymarket.com/market/will-there-be-6-or-fewer-earthquakes-of-5pt5-or-above-magnitude-worldwide-december-28-january-3,,"Yes,No",2027-01-03T23:59:00+00:00,2026-12-28T11:13:09+00:00,0,
 8057226,Ethereum Up or Down on December 28?,https://polymarket.com/market/eth-updown-1d-1798390800,,"Up,Down",2026-12-28T17:00:00+00:00,2026-12-28T11:13:09+00:00,1,1
 8057227,XRP Up or Down on December 28?,https://polymarket.com/market/xrp-updown-1d-1798390800,,"Up,Down",2026-12-28T17:00:00+00:00,2026-12-28T11:13:09+00:00,0,
-8057470,"Will Elon Musk post 140-164 tweets from December 28 to December 30, 2026?",https://polymarket.com/market/elon-musk-of-tweets-december-28-december-30-2026-140-164,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-28T11:13:09+00:00,0,
-8057471,"Will Elon Musk post 165-189 tweets from December 28 to December 30, 2026?",https://polymarket.com/market/elon-musk-of-tweets-december-28-december-30-2026-165-189,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-28T11:13:09+00:00,0,
+8057470,"Will Elon Musk post 140-164 tweets from December 28 to December 30, 2026?",https://polymarket.com/market/elon-musk-of-tweets-december-28-december-30-2026-140-164,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-28T11:13:09+00:00,1,1
+8057471,"Will Elon Musk post 165-189 tweets from December 28 to December 30, 2026?",https://polymarket.com/market/elon-musk-of-tweets-december-28-december-30-2026-165-189,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-28T11:13:09+00:00,1,1
 8061849,Exact Score: Aberdeen FC 4 - 4 Motherwell FC?,https://polymarket.com/market/scop-abe-mot-2026-12-30-exact-score-4-4,,"Yes,No",2026-12-30T19:45:00+00:00,2026-12-28T11:13:09+00:00,0,
 8061889,Exact Score: Dundee United FC 4 - 4 Celtic FC?,https://polymarket.com/market/scop-dun-cel-2026-12-30-exact-score-4-4,,"Yes,No",2026-12-30T19:45:00+00:00,2026-12-28T11:13:09+00:00,0,
 8061929,Exact Score: St Johnstone FC 4 - 4 Heart of Midlothian FC?,https://polymarket.com/market/scop-joh-hmi-2026-12-30-exact-score-4-4,,"Yes,No",2026-12-30T19:45:00+00:00,2026-12-28T11:13:09+00:00,0,
 8061969,Exact Score: Kilmarnock FC 4 - 4 Falkirk FC?,https://polymarket.com/market/scop-kil-fal-2026-12-30-exact-score-4-4,,"Yes,No",2026-12-30T19:45:00+00:00,2026-12-28T11:13:09+00:00,0,
 8061973,Exact Score: Kilmarnock FC 5 - 5 Falkirk FC?,https://polymarket.com/market/scop-kil-fal-2026-12-30-exact-score-5-5,,"Yes,No",2026-12-30T19:45:00+00:00,2026-12-28T11:13:09+00:00,0,
 8062013,Exact Score: Hibernian FC 5 - 5 St Mirren FC?,https://polymarket.com/market/scop-hib-stm-2026-12-30-exact-score-5-5,,"Yes,No",2026-12-30T19:45:00+00:00,2026-12-28T11:13:09+00:00,0,
-8062053,Exact Score: Rangers FC 5 - 5 Dundee FC?,https://polymarket.com/market/scop-ran-dfc-2026-12-30-exact-score-5-5,,"Yes,No",2026-12-30T19:45:00+00:00,2026-12-28T11:13:09+00:00,0,
+8062053,Exact Score: Rangers FC 5 - 5 Dundee FC?,https://polymarket.com/market/scop-ran-dfc-2026-12-30-exact-score-5-5,,"Yes,No",2026-12-30T19:45:00+00:00,2026-12-28T11:13:09+00:00,1,1
 8066201,Will the highest temperature in Paris be 11°C on December 29?,https://polymarket.com/market/highest-temperature-in-paris-on-december-29-2026-11c,,"Yes,No",2026-12-29T12:00:00+00:00,2026-12-28T11:13:09+00:00,1,0
 8066255,Will the highest temperature in Munich be 8°C on December 29?,https://polymarket.com/market/highest-temperature-in-munich-on-december-29-2026-8c,,"Yes,No",2026-12-29T12:00:00+00:00,2026-12-28T11:13:09+00:00,1,0
 8066407,Will the highest temperature in Chengdu be 8°C on December 29?,https://polymarket.com/market/highest-temperature-in-chengdu-on-december-29-2026-8c,,"Yes,No",2026-12-29T12:00:00+00:00,2026-12-28T11:13:09+00:00,0,
@@ -40828,9 +40828,9 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7985528,"Will the price of Bitcoin be between $52,000 and $54,000 on December 29?",https://polymarket.com/market/will-the-price-of-bitcoin-be-between-52000-54000-on-december-29-2026,,"Yes,No",2026-12-29T17:00:00+00:00,2026-12-28T21:36:45+00:00,0,
 7985643,"Will the price of Bitcoin be above $56,000 on December 29?",https://polymarket.com/market/bitcoin-above-56k-on-december-29-2026,,"Yes,No",2026-12-29T17:00:00+00:00,2026-12-28T21:36:45+00:00,0,
 8013169,"Will ""Dr. Seuss' The Grinch"" be the #2 global Netflix movie this week?",https://polymarket.com/market/will-dr-seuss-the-grinch-be-the-2-global-netflix-movie-this-week-20261229,,"Yes,No",2026-12-30T04:59:00+00:00,2026-12-28T21:36:45+00:00,0,
-8013536,"Will the price of Ethereum be above $1,700 on December 30?",https://polymarket.com/market/ethereum-above-1700-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-28T21:36:45+00:00,0,
-8013607,"Will the price of Bitcoin be above $48,000 on December 30?",https://polymarket.com/market/bitcoin-above-48k-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-28T21:36:45+00:00,0,
-8013610,"Will the price of Bitcoin be above $50,000 on December 30?",https://polymarket.com/market/bitcoin-above-50k-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-28T21:36:45+00:00,0,
+8013536,"Will the price of Ethereum be above $1,700 on December 30?",https://polymarket.com/market/ethereum-above-1700-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-28T21:36:45+00:00,1,1
+8013607,"Will the price of Bitcoin be above $48,000 on December 30?",https://polymarket.com/market/bitcoin-above-48k-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-28T21:36:45+00:00,1,0
+8013610,"Will the price of Bitcoin be above $50,000 on December 30?",https://polymarket.com/market/bitcoin-above-50k-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-28T21:36:45+00:00,1,1
 8013628,"Will the price of Bitcoin be above $56,000 on December 30?",https://polymarket.com/market/bitcoin-above-56k-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-28T21:36:45+00:00,0,
 8024400,"Will the price of Bitcoin be above $46,000 on December 31?",https://polymarket.com/market/bitcoin-above-46k-on-december-31-2026,,"Yes,No",2026-12-31T17:00:00+00:00,2026-12-28T21:36:45+00:00,0,
 8028108,Will Core PCE MoM be 0.1% in December?,https://polymarket.com/market/will-core-pce-mom-be-0pt1-in-december,,"Yes,No",2027-01-28T13:30:00+00:00,2026-12-28T21:36:45+00:00,0,
@@ -40846,9 +40846,9 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 8046701,Cuba nationwide internet/power outage by December 31?,https://polymarket.com/market/cuba-nationwide-internetpower-outage-by-december-31-2026,,"Yes,No",2026-12-31T23:59:00+00:00,2026-12-28T21:36:45+00:00,0,
 8056081,Will there be 0 earthquakes of 6.5 or above magnitude worldwide?,https://polymarket.com/market/will-there-be-0-earthquakes-of-6pt5-or-above-magnitude-worldwide-december-28-january-3,,"Yes,No",2027-01-03T23:59:00+00:00,2026-12-28T21:36:45+00:00,0,
 8057465,"Will Elon Musk post <40 tweets from December 28 to December 30, 2026?",https://polymarket.com/market/elon-musk-of-tweets-december-28-december-30-2026-0-39,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-28T21:36:45+00:00,0,
-8057466,"Will Elon Musk post 40-64 tweets from December 28 to December 30, 2026?",https://polymarket.com/market/elon-musk-of-tweets-december-28-december-30-2026-40-64,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-28T21:36:45+00:00,0,
-8057467,"Will Elon Musk post 65-89 tweets from December 28 to December 30, 2026?",https://polymarket.com/market/elon-musk-of-tweets-december-28-december-30-2026-65-89,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-28T21:36:45+00:00,0,
-8057468,"Will Elon Musk post 90-114 tweets from December 28 to December 30, 2026?",https://polymarket.com/market/elon-musk-of-tweets-december-28-december-30-2026-90-114,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-28T21:36:45+00:00,0,
+8057466,"Will Elon Musk post 40-64 tweets from December 28 to December 30, 2026?",https://polymarket.com/market/elon-musk-of-tweets-december-28-december-30-2026-40-64,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-28T21:36:45+00:00,1,1
+8057467,"Will Elon Musk post 65-89 tweets from December 28 to December 30, 2026?",https://polymarket.com/market/elon-musk-of-tweets-december-28-december-30-2026-65-89,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-28T21:36:45+00:00,1,0
+8057468,"Will Elon Musk post 90-114 tweets from December 28 to December 30, 2026?",https://polymarket.com/market/elon-musk-of-tweets-december-28-december-30-2026-90-114,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-28T21:36:45+00:00,1,1
 8059547,Bnei Herzliya Basket vs. Hapoel Holon BC,https://polymarket.com/market/bkisrsl-bne-hap4-2026-12-28,,"Bnei Herzliya Basket,Hapoel Holon BC",2027-01-04T17:55:00+00:00,2026-12-28T21:36:45+00:00,0,
 8059548,Maccabi Ashdod vs. Maccabi Rishon LeZion,https://polymarket.com/market/bkisrsl-mac5-mac4-2026-12-28,,"Maccabi Ashdod,Maccabi Rishon LeZion",2027-01-04T18:05:00+00:00,2026-12-28T21:36:45+00:00,0,
 8059549,Maccabi Ironi Ramat Gan vs. Hapoel Beer Sheva,https://polymarket.com/market/bkisrsl-mac3-hap5-2026-12-28,,"Maccabi Ironi Ramat Gan,Hapoel Beer Sheva",2027-01-04T18:15:00+00:00,2026-12-28T21:36:45+00:00,0,
@@ -40865,7 +40865,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 8068305,Will the highest temperature in Atlanta be between 48°F and 49°F on December 29?,https://polymarket.com/market/highest-temperature-in-atlanta-on-december-29-2026-48f-49f,,"Yes,No",2026-12-29T12:00:00+00:00,2026-12-28T21:36:45+00:00,1,0
 8068350,Will the highest temperature in Houston be between 62°F and 63°F on December 29?,https://polymarket.com/market/highest-temperature-in-houston-on-december-29-2026-62f-63f,,"Yes,No",2026-12-29T12:00:00+00:00,2026-12-28T21:36:45+00:00,1,1
 8069899,Will the highest temperature in Los Angeles be between 62°F and 63°F on December 29?,https://polymarket.com/market/highest-temperature-in-los-angeles-on-december-29-2026-62f-63f,,"Yes,No",2026-12-29T12:00:00+00:00,2026-12-28T21:36:45+00:00,1,1
-8070087,Will Magnus Carlsen win the 2026 FIDE World Blitz Open Championship?,https://polymarket.com/market/will-magnus-carlsen-win-the-2026-fide-world-blitz-open-championship,,"Yes,No",2026-12-31T04:59:00+00:00,2026-12-28T21:36:45+00:00,0,
+8070087,Will Magnus Carlsen win the 2026 FIDE World Blitz Open Championship?,https://polymarket.com/market/will-magnus-carlsen-win-the-2026-fide-world-blitz-open-championship,,"Yes,No",2026-12-31T04:59:00+00:00,2026-12-28T21:36:45+00:00,1,0
 8076588,Exact Score: Al Kholood Saudi Club 5 - 5 Al Hazem SC?,https://polymarket.com/market/spl-kho-haz-2026-12-31-exact-score-5-5,,"Yes,No",2026-12-31T15:10:00+00:00,2026-12-28T21:36:45+00:00,0,
 8078490,Exact Score: Al Ittihad Saudi Club 5 - 5 Al Taawoun Saudi Club?,https://polymarket.com/market/spl-ith-taa-2026-12-31-exact-score-5-5,,"Yes,No",2026-12-31T17:00:00+00:00,2026-12-28T21:36:45+00:00,0,
 8080264,Warriors vs. Suns: O/U 221.5,https://polymarket.com/market/nba-gsw-phx-2026-12-28-total-221pt5,,"Over,Under",2026-12-29T02:00:00+00:00,2026-12-28T21:36:45+00:00,1,1
@@ -40935,12 +40935,12 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7916788,"Will Donald Trump post 140-159 Truth Social posts from December 22 to December 29, 2026?",https://polymarket.com/market/donald-trump-of-truth-social-posts-december-22-december-29-2026-140-159,,"Yes,No",2026-12-29T17:00:00+00:00,2026-12-29T04:00:16+00:00,0,
 7968999,Tottenham Hotspur FC vs. Brighton & Hove Albion FC: O/U 2.5,https://polymarket.com/market/epl-tot-bri-2026-12-29-total-2pt5,,"Over,Under",2026-12-29T19:30:00+00:00,2026-12-29T04:00:16+00:00,1,1
 7972787,Spread: Miami (FL) (-1.5),https://polymarket.com/market/cfb-mia-utah-2026-12-30-spread-away-1pt5,,"Miami (FL),Utah",2026-12-31T00:30:00+00:00,2026-12-29T04:00:16+00:00,0,
-7991563,Exact Score: Fulham FC 0 - 0 Arsenal FC?,https://polymarket.com/market/epl-ful-ars-2026-12-30-exact-score-0-0,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-29T04:00:16+00:00,0,
+7991563,Exact Score: Fulham FC 0 - 0 Arsenal FC?,https://polymarket.com/market/epl-ful-ars-2026-12-30-exact-score-0-0,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-29T04:00:16+00:00,1,1
 8000357,Will John McEntee announce a presidential run before 2027?,https://polymarket.com/market/will-john-mcentee-announce-a-presidential-run-before-2027,,"Yes,No",2027-01-01T04:59:00+00:00,2026-12-29T04:00:16+00:00,0,
 8013530,"Will the price of Ethereum be above $1,400 on December 30?",https://polymarket.com/market/ethereum-above-1400-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-29T04:00:16+00:00,0,
 8024398,"Will the price of Bitcoin be above $44,000 on December 31?",https://polymarket.com/market/bitcoin-above-44k-on-december-31-2026,,"Yes,No",2026-12-31T17:00:00+00:00,2026-12-29T04:00:16+00:00,0,
 8046517,"Will Elon Musk post 580+ tweets from December 29 to January 5, 2027?",https://polymarket.com/market/elon-musk-of-tweets-december-29-january-5-2027-580plus,,"Yes,No",2027-01-05T17:00:00+00:00,2026-12-29T04:00:16+00:00,0,
-8057469,"Will Elon Musk post 115-139 tweets from December 28 to December 30, 2026?",https://polymarket.com/market/elon-musk-of-tweets-december-28-december-30-2026-115-139,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-29T04:00:16+00:00,0,
+8057469,"Will Elon Musk post 115-139 tweets from December 28 to December 30, 2026?",https://polymarket.com/market/elon-musk-of-tweets-december-28-december-30-2026-115-139,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-29T04:00:16+00:00,1,1
 8057472,"Will Elon Musk post 190-214 tweets from December 28 to December 30, 2026?",https://polymarket.com/market/elon-musk-of-tweets-december-28-december-30-2026-190-214,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-29T04:00:16+00:00,0,
 8057473,"Will Elon Musk post 215-239 tweets from December 28 to December 30, 2026?",https://polymarket.com/market/elon-musk-of-tweets-december-28-december-30-2026-215-239,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-29T04:00:16+00:00,0,
 8066209,Will the highest temperature in Seoul (Incheon) be 1°C on December 29?,https://polymarket.com/market/highest-temperature-in-seoul-on-december-29-2026-1c,,"Yes,No",2026-12-29T12:00:00+00:00,2026-12-29T04:00:16+00:00,0,
@@ -41023,7 +41023,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7985523,"Will the price of Bitcoin be between $50,000 and $52,000 on December 29?",https://polymarket.com/market/will-the-price-of-bitcoin-be-between-50000-52000-on-december-29-2026,,"Yes,No",2026-12-29T17:00:00+00:00,2026-12-29T12:21:40+00:00,1,1
 7985624,"Will the price of Ethereum be between $1,500 and $1,600 on December 29?",https://polymarket.com/market/will-the-price-of-ethereum-be-between-1500-1600-on-december-29-2026,,"Yes,No",2026-12-29T17:00:00+00:00,2026-12-29T12:21:40+00:00,1,0
 7988676,"Will Jensen Huang say ""China"" or ""Chinese"" during his CES 2027 keynote?",https://polymarket.com/market/will-jensen-huang-say-china-or-chinese-during-his-ces-2027-keynote,,"Yes,No",2027-01-06T04:59:00+00:00,2026-12-29T12:21:40+00:00,0,
-7989861,Will Newcastle United FC win on 2026-12-30?,https://polymarket.com/market/epl-new-not-2026-12-30-new,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-29T12:21:40+00:00,0,
+7989861,Will Newcastle United FC win on 2026-12-30?,https://polymarket.com/market/epl-new-not-2026-12-30-new,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-29T12:21:40+00:00,1,1
 8013529,"Will the price of Bitcoin be between $42,000 and $44,000 on December 30?",https://polymarket.com/market/will-the-price-of-bitcoin-be-between-42000-44000-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-29T12:21:40+00:00,0,
 8013623,"Will the price of Bitcoin be above $54,000 on December 30?",https://polymarket.com/market/bitcoin-above-54k-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-29T12:21:40+00:00,0,
 8024363,"Will the price of Ethereum be above $1,700 on December 31?",https://polymarket.com/market/ethereum-above-1700-on-december-31-2026,,"Yes,No",2026-12-31T17:00:00+00:00,2026-12-29T12:21:40+00:00,0,
@@ -41041,7 +41041,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 8051434,Jiangsu Dragons vs. Xinjiang Flying Tigers,https://polymarket.com/market/bkcba-jia-xin-2026-12-29,,"Jiangsu Dragons,Xinjiang Flying Tigers",2027-01-05T11:35:00+00:00,2026-12-29T12:21:40+00:00,1,0
 8051441,Shenzhen Leopards vs. Ningbo Rockets,https://polymarket.com/market/bkcba-she-nin-2026-12-29,,"Shenzhen Leopards,Ningbo Rockets",2027-01-05T11:35:00+00:00,2026-12-29T12:21:40+00:00,1,0
 8054316,KHL: Barys Astana vs. HC Dynamo Moscow,https://polymarket.com/market/khl-bar-hcd-2026-12-29,,"Barys Astana,HC Dynamo Moscow",2026-12-29T14:00:00+00:00,2026-12-29T12:21:40+00:00,1,0
-8062054,Exact Score: Any Other Score?,https://polymarket.com/market/scop-ran-dfc-2026-12-30-exact-score-any-other,,"Yes,No",2026-12-30T19:45:00+00:00,2026-12-29T12:21:40+00:00,0,
+8062054,Exact Score: Any Other Score?,https://polymarket.com/market/scop-ran-dfc-2026-12-30-exact-score-any-other,,"Yes,No",2026-12-30T19:45:00+00:00,2026-12-29T12:21:40+00:00,1,1
 8063716,Syracuse Orange vs. Florida State Seminoles: O/U 154.5,https://polymarket.com/market/cbb-syra-flst-2026-12-29-total-154pt5,,"Over,Under",2026-12-29T23:00:00+00:00,2026-12-29T12:21:40+00:00,1,1
 8070089,Will Arjun Erigaisi win the 2026 FIDE World Blitz Open Championship?,https://polymarket.com/market/will-arjun-erigaisi-win-the-2026-fide-world-blitz-open-championship,,"Yes,No",2026-12-31T04:59:00+00:00,2026-12-29T12:21:40+00:00,1,1
 8076948,Ethereum Up or Down on December 29?,https://polymarket.com/market/eth-updown-1d-1798477200,,"Up,Down",2026-12-29T17:00:00+00:00,2026-12-29T12:21:40+00:00,1,1
@@ -41138,15 +41138,15 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7987115,Spread: Vikings (-4.5),https://polymarket.com/market/nfl-min-nyj-2027-01-03-spread-away-4pt5,,"Vikings,Jets",2027-01-03T18:00:00+00:00,2026-12-29T20:15:05+00:00,0,
 7988665,"Will Jensen Huang say ""Agent"" or ""Agentic"" 8+ times during his CES 2027 keynote?",https://polymarket.com/market/will-jensen-huang-say-agent-or-agentic-8-times-during-his-ces-2027-keynote,,"Yes,No",2027-01-06T04:59:00+00:00,2026-12-29T20:15:05+00:00,0,
 7988672,"Will Jensen Huang say ""Blackwell"" during his CES 2027 keynote?",https://polymarket.com/market/will-jensen-huang-say-blackwell-during-his-ces-2027-keynote,,"Yes,No",2027-01-06T04:59:00+00:00,2026-12-29T20:15:05+00:00,0,
-7989852,Will Crystal Palace FC win on 2026-12-30?,https://polymarket.com/market/epl-cry-bou-2026-12-30-cry,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-29T20:15:05+00:00,0,
-7989854,Will AFC Bournemouth win on 2026-12-30?,https://polymarket.com/market/epl-cry-bou-2026-12-30-bou,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-29T20:15:05+00:00,0,
+7989852,Will Crystal Palace FC win on 2026-12-30?,https://polymarket.com/market/epl-cry-bou-2026-12-30-cry,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-29T20:15:05+00:00,1,1
+7989854,Will AFC Bournemouth win on 2026-12-30?,https://polymarket.com/market/epl-cry-bou-2026-12-30-bou,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-29T20:15:05+00:00,1,0
 7991780,Will Chelsea FC win on 2026-12-30?,https://polymarket.com/market/epl-ips-che-2026-12-30-che,,"Yes,No",2026-12-30T20:15:00+00:00,2026-12-29T20:15:05+00:00,0,
 7993701,Exact Score: Ipswich Town FC 1 - 1 Chelsea FC?,https://polymarket.com/market/epl-ips-che-2026-12-30-exact-score-1-1,,"Yes,No",2026-12-30T20:15:00+00:00,2026-12-29T20:15:05+00:00,0,
 8013266,World Juniors: Finland U20 vs. USA U20,https://polymarket.com/market/wjc-fin-usa-2026-12-29,,"Finland U20,USA U20",2026-12-29T20:30:00+00:00,2026-12-29T20:15:05+00:00,0,
 8013270,World Juniors: Norway U20 vs. Canada U20,https://polymarket.com/market/wjc-nor-can-2026-12-29,,"Norway U20,Canada U20",2026-12-29T23:00:00+00:00,2026-12-29T20:15:05+00:00,0,
 8013354,Will there be at least 10400 measles cases in the U.S. in 2026?,https://polymarket.com/market/will-there-be-at-least-10400-measles-cases-in-the-uptspt-in-2026,,"Yes,No",2027-01-01T04:59:00+00:00,2026-12-29T20:15:05+00:00,0,
-8013532,"Will the price of Ethereum be above $1,500 on December 30?",https://polymarket.com/market/ethereum-above-1500-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-29T20:15:05+00:00,0,
-8013534,"Will the price of Ethereum be above $1,600 on December 30?",https://polymarket.com/market/ethereum-above-1600-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-29T20:15:05+00:00,0,
+8013532,"Will the price of Ethereum be above $1,500 on December 30?",https://polymarket.com/market/ethereum-above-1500-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-29T20:15:05+00:00,1,0
+8013534,"Will the price of Ethereum be above $1,600 on December 30?",https://polymarket.com/market/ethereum-above-1600-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-29T20:15:05+00:00,1,1
 8013586,"Will the price of Bitcoin be above $40,000 on December 30?",https://polymarket.com/market/bitcoin-above-40k-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-29T20:15:05+00:00,0,
 8024401,"Will the price of Bitcoin be above $48,000 on December 31?",https://polymarket.com/market/bitcoin-above-48k-on-december-31-2026,,"Yes,No",2026-12-31T17:00:00+00:00,2026-12-29T20:15:05+00:00,0,
 8033491,UTR: Jack Di Menna vs. Cadence Benchetrit,https://polymarket.com/market/utr-dimenna-benchet-2026-12-28,,"Jack Di Menna,Cadence Benchetrit",2027-01-04T15:00:00+00:00,2026-12-29T20:15:05+00:00,0,
@@ -41270,20 +41270,20 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7985634,Spread: Bengals (-9.5),https://polymarket.com/market/nfl-bal-cin-2027-01-01-spread-home-9pt5,,"Bengals,Ravens",2027-01-01T01:15:00+00:00,2026-12-30T01:25:26+00:00,0,
 7988668,"Will Jensen Huang say ""Robot"", ""Robotic"" or ""Robotics"" 10+ times during his CES 2027 keynote?",https://polymarket.com/market/will-jensen-huang-say-robot-or-robotic-or-robotics-10-times-during-his-ces-2027-keynote,,"Yes,No",2027-01-06T04:59:00+00:00,2026-12-30T01:25:26+00:00,0,
 7989359,Wuerzburg vs. Science City Jena,https://polymarket.com/market/bkbbl-wue-sci-2026-12-29,,"Wuerzburg,Science City Jena",2027-01-05T19:00:00+00:00,2026-12-30T01:25:26+00:00,0,
-7989849,Will Fulham FC win on 2026-12-30?,https://polymarket.com/market/epl-ful-ars-2026-12-30-ful,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T01:25:26+00:00,0,
-7989853,Will Crystal Palace FC vs. AFC Bournemouth end in a draw?,https://polymarket.com/market/epl-cry-bou-2026-12-30-draw,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T01:25:26+00:00,0,
-7990508,Fulham FC vs. Arsenal FC: O/U 2.5,https://polymarket.com/market/epl-ful-ars-2026-12-30-total-2pt5,,"Over,Under",2026-12-30T19:30:00+00:00,2026-12-30T01:25:26+00:00,0,
+7989849,Will Fulham FC win on 2026-12-30?,https://polymarket.com/market/epl-ful-ars-2026-12-30-ful,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T01:25:26+00:00,1,1
+7989853,Will Crystal Palace FC vs. AFC Bournemouth end in a draw?,https://polymarket.com/market/epl-cry-bou-2026-12-30-draw,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T01:25:26+00:00,1,1
+7990508,Fulham FC vs. Arsenal FC: O/U 2.5,https://polymarket.com/market/epl-ful-ars-2026-12-30-total-2pt5,,"Over,Under",2026-12-30T19:30:00+00:00,2026-12-30T01:25:26+00:00,1,0
 7991775,Will Aston Villa FC win on 2026-12-30?,https://polymarket.com/market/epl-ast-liv-2026-12-30-ast,,"Yes,No",2026-12-30T20:15:00+00:00,2026-12-30T01:25:26+00:00,0,
 7991777,Will Liverpool FC win on 2026-12-30?,https://polymarket.com/market/epl-ast-liv-2026-12-30-liv,,"Yes,No",2026-12-30T20:15:00+00:00,2026-12-30T01:25:26+00:00,0,
-7992495,Ipswich Town FC vs. Chelsea FC: O/U 2.5,https://polymarket.com/market/epl-ips-che-2026-12-30-total-2pt5,,"Over,Under",2026-12-30T20:15:00+00:00,2026-12-30T01:25:26+00:00,0,
-8013535,"Will the price of Bitcoin be between $48,000 and $50,000 on December 30?",https://polymarket.com/market/will-the-price-of-bitcoin-be-between-48000-50000-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-30T01:25:26+00:00,0,
+7992495,Ipswich Town FC vs. Chelsea FC: O/U 2.5,https://polymarket.com/market/epl-ips-che-2026-12-30-total-2pt5,,"Over,Under",2026-12-30T20:15:00+00:00,2026-12-30T01:25:26+00:00,1,0
+8013535,"Will the price of Bitcoin be between $48,000 and $50,000 on December 30?",https://polymarket.com/market/will-the-price-of-bitcoin-be-between-48000-50000-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-30T01:25:26+00:00,1,0
 8024405,"Will the price of Bitcoin be above $50,000 on December 31?",https://polymarket.com/market/bitcoin-above-50k-on-december-31-2026,,"Yes,No",2026-12-31T17:00:00+00:00,2026-12-30T01:25:26+00:00,0,
 8032922,UTR: Dorian Kos vs. Flynn Caruana,https://polymarket.com/market/utr-kos-caruana-2026-12-27,,"Dorian Kos,Flynn Caruana",2027-01-03T23:00:00+00:00,2026-12-30T01:25:26+00:00,0,
 8046462,"Will Elon Musk post 200-219 tweets from December 29 to January 5, 2027?",https://polymarket.com/market/elon-musk-of-tweets-december-29-january-5-2027-200-219,,"Yes,No",2027-01-05T17:00:00+00:00,2026-12-30T01:25:26+00:00,0,
 8046471,"Will Elon Musk post 340-359 tweets from December 29 to January 5, 2027?",https://polymarket.com/market/elon-musk-of-tweets-december-29-january-5-2027-340-359,,"Yes,No",2027-01-05T17:00:00+00:00,2026-12-30T01:25:26+00:00,0,
 8046474,"Will Elon Musk post 400-419 tweets from December 29 to January 5, 2027?",https://polymarket.com/market/elon-musk-of-tweets-december-29-january-5-2027-400-419,,"Yes,No",2027-01-05T17:00:00+00:00,2026-12-30T01:25:26+00:00,0,
 8059817,"Will Trump say ""Cartel"" during the Shield of the Americas dinner?",https://polymarket.com/market/will-trump-say-cartel-during-the-shield-of-the-americas-dinner,,"Yes,No",2026-12-30T04:59:00+00:00,2026-12-30T01:25:26+00:00,1,0
-8070095,Will Hans Niemann win the 2026 FIDE World Blitz Open Championship?,https://polymarket.com/market/will-hans-niemann-win-the-2026-fide-world-blitz-open-championship,,"Yes,No",2026-12-31T04:59:00+00:00,2026-12-30T01:25:26+00:00,0,
+8070095,Will Hans Niemann win the 2026 FIDE World Blitz Open Championship?,https://polymarket.com/market/will-hans-niemann-win-the-2026-fide-world-blitz-open-championship,,"Yes,No",2026-12-31T04:59:00+00:00,2026-12-30T01:25:26+00:00,1,1
 8070599,Big Bash League: Perth Scorchers vs Sydney Thunder,https://polymarket.com/market/cricbbl-psc-sth-2026-12-30,,"Perth Scorchers,Sydney Thunder",2027-01-06T08:15:00+00:00,2026-12-30T01:25:26+00:00,1,1
 8080186,Reyer Venezia vs. CB 1939 Canarias,https://polymarket.com/market/bkeurocup-rey-cb2-2026-12-29,,"Reyer Venezia,CB 1939 Canarias",2027-01-05T19:00:00+00:00,2026-12-30T01:25:26+00:00,0,
 8081576,Basquet Manresa vs. Balkan Botevgrad,https://polymarket.com/market/bkeurocup-bas-bal-2026-12-29,,"Basquet Manresa,Balkan Botevgrad",2027-01-05T19:30:00+00:00,2026-12-30T01:25:26+00:00,0,
@@ -41311,7 +41311,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 8088223,Will the highest temperature in Buenos Aires be 28°C or higher on December 30?,https://polymarket.com/market/highest-temperature-in-buenos-aires-on-december-30-2026-28corhigher,,"Yes,No",2026-12-30T12:00:00+00:00,2026-12-30T01:25:26+00:00,0,
 8091844,Exact Score: Bristol City FC 4 - 4 West Ham United FC?,https://polymarket.com/market/elc-bri-whu-2027-01-01-exact-score-4-4,,"Yes,No",2027-01-01T15:00:00+00:00,2026-12-30T01:25:26+00:00,0,
 8093624,"Will ""Artificial"" gross at least $5M on its 3rd weekend?",https://polymarket.com/market/artificial-3rd-weekend-box-office-threshold-20,,"Yes,No",2027-01-10T12:00:00+00:00,2026-12-30T01:25:26+00:00,0,
-8093970,Bitcoin Up or Down on December 30?,https://polymarket.com/market/btc-updown-1d-1798563600,,"Up,Down",2026-12-30T17:00:00+00:00,2026-12-30T01:25:26+00:00,0,
+8093970,Bitcoin Up or Down on December 30?,https://polymarket.com/market/btc-updown-1d-1798563600,,"Up,Down",2026-12-30T17:00:00+00:00,2026-12-30T01:25:26+00:00,1,0
 8097938,76ers vs. Kings: O/U 226.5,https://polymarket.com/market/nba-phi-sac-2026-12-29-total-226pt5,,"Over,Under",2026-12-30T03:00:00+00:00,2026-12-30T01:25:26+00:00,1,1
 8097979,Spread: Trail Blazers (-9.5),https://polymarket.com/market/nba-bkn-por-2026-12-29-spread-home-9pt5,,"Trail Blazers,Nets",2026-12-30T03:00:00+00:00,2026-12-30T01:25:26+00:00,1,0
 8099109,South Dakota Coyotes vs. Iowa Hawkeyes: O/U 131.5,https://polymarket.com/market/cbb-sdak-iowa-2026-12-29-total-131pt5,,"Over,Under",2026-12-30T01:30:00+00:00,2026-12-30T01:25:26+00:00,0,
@@ -41354,25 +41354,25 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7936359,Commanders vs. Jaguars,https://polymarket.com/market/nfl-was-jax-2027-01-03,,"Commanders,Jaguars",2027-01-03T05:00:00+00:00,2026-12-30T08:34:36+00:00,0,
 7972834,Miami (FL) vs. Utah: O/U 57.5,https://polymarket.com/market/cfb-mia-utah-2026-12-30-total-57pt5,,"Over,Under",2026-12-31T00:30:00+00:00,2026-12-30T08:34:36+00:00,0,
 7972835,Miami (FL) vs. Utah: O/U 59.5,https://polymarket.com/market/cfb-mia-utah-2026-12-30-total-59pt5,,"Over,Under",2026-12-31T00:30:00+00:00,2026-12-30T08:34:36+00:00,0,
-7989850,Will Fulham FC vs. Arsenal FC end in a draw?,https://polymarket.com/market/epl-ful-ars-2026-12-30-draw,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T08:34:36+00:00,0,
-7989857,Will Sunderland AFC win on 2026-12-30?,https://polymarket.com/market/epl-mun-sun-2026-12-30-sun,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T08:34:36+00:00,0,
-7989859,Will Coventry City FC vs. Brentford FC end in a draw?,https://polymarket.com/market/epl-cov-bre-2026-12-30-draw,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T08:34:36+00:00,0,
-7990404,Spread: Manchester United FC (-1.5),https://polymarket.com/market/epl-mun-sun-2026-12-30-spread-home-1pt5,,"Manchester United FC,Sunderland AFC",2026-12-30T19:30:00+00:00,2026-12-30T08:34:36+00:00,0,
-7990414,Manchester United FC vs. Sunderland AFC: O/U 0.5,https://polymarket.com/market/epl-mun-sun-2026-12-30-total-0pt5,,"Over,Under",2026-12-30T19:30:00+00:00,2026-12-30T08:34:36+00:00,0,
-7990496,Spread: Fulham FC (-1.5),https://polymarket.com/market/epl-ful-ars-2026-12-30-spread-home-1pt5,,"Fulham FC,Arsenal FC",2026-12-30T19:30:00+00:00,2026-12-30T08:34:36+00:00,0,
-7990524,Fulham FC vs. Arsenal FC: Fulham FC O/U 2.5,https://polymarket.com/market/epl-ful-ars-2026-12-30-team-total-home-2pt5,,"Over,Under",2026-12-30T19:30:00+00:00,2026-12-30T08:34:36+00:00,0,
-7991607,Exact Score: Crystal Palace FC 0 - 1 AFC Bournemouth?,https://polymarket.com/market/epl-cry-bou-2026-12-30-exact-score-0-1,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T08:34:36+00:00,0,
-7991608,Exact Score: Crystal Palace FC 1 - 0 AFC Bournemouth?,https://polymarket.com/market/epl-cry-bou-2026-12-30-exact-score-1-0,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T08:34:36+00:00,0,
+7989850,Will Fulham FC vs. Arsenal FC end in a draw?,https://polymarket.com/market/epl-ful-ars-2026-12-30-draw,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T08:34:36+00:00,1,1
+7989857,Will Sunderland AFC win on 2026-12-30?,https://polymarket.com/market/epl-mun-sun-2026-12-30-sun,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T08:34:36+00:00,1,1
+7989859,Will Coventry City FC vs. Brentford FC end in a draw?,https://polymarket.com/market/epl-cov-bre-2026-12-30-draw,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T08:34:36+00:00,1,1
+7990404,Spread: Manchester United FC (-1.5),https://polymarket.com/market/epl-mun-sun-2026-12-30-spread-home-1pt5,,"Manchester United FC,Sunderland AFC",2026-12-30T19:30:00+00:00,2026-12-30T08:34:36+00:00,1,0
+7990414,Manchester United FC vs. Sunderland AFC: O/U 0.5,https://polymarket.com/market/epl-mun-sun-2026-12-30-total-0pt5,,"Over,Under",2026-12-30T19:30:00+00:00,2026-12-30T08:34:36+00:00,1,0
+7990496,Spread: Fulham FC (-1.5),https://polymarket.com/market/epl-ful-ars-2026-12-30-spread-home-1pt5,,"Fulham FC,Arsenal FC",2026-12-30T19:30:00+00:00,2026-12-30T08:34:36+00:00,1,1
+7990524,Fulham FC vs. Arsenal FC: Fulham FC O/U 2.5,https://polymarket.com/market/epl-ful-ars-2026-12-30-team-total-home-2pt5,,"Over,Under",2026-12-30T19:30:00+00:00,2026-12-30T08:34:36+00:00,1,1
+7991607,Exact Score: Crystal Palace FC 0 - 1 AFC Bournemouth?,https://polymarket.com/market/epl-cry-bou-2026-12-30-exact-score-0-1,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T08:34:36+00:00,1,1
+7991608,Exact Score: Crystal Palace FC 1 - 0 AFC Bournemouth?,https://polymarket.com/market/epl-cry-bou-2026-12-30-exact-score-1-0,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T08:34:36+00:00,1,1
 7991776,Will Aston Villa FC vs. Liverpool FC end in a draw?,https://polymarket.com/market/epl-ast-liv-2026-12-30-draw,,"Yes,No",2026-12-30T20:15:00+00:00,2026-12-30T08:34:36+00:00,0,
 7992484,Spread: Chelsea FC (-1.5),https://polymarket.com/market/epl-ips-che-2026-12-30-spread-away-1pt5,,"Chelsea FC,Ipswich Town FC",2026-12-30T20:15:00+00:00,2026-12-30T08:34:36+00:00,0,
-7992493,Ipswich Town FC vs. Chelsea FC: O/U 0.5,https://polymarket.com/market/epl-ips-che-2026-12-30-total-0pt5,,"Over,Under",2026-12-30T20:15:00+00:00,2026-12-30T08:34:36+00:00,0,
-7992588,Aston Villa FC vs. Liverpool FC: O/U 1.5,https://polymarket.com/market/epl-ast-liv-2026-12-30-total-1pt5,,"Over,Under",2026-12-30T20:15:00+00:00,2026-12-30T08:34:36+00:00,0,
-7992594,Aston Villa FC vs. Liverpool FC: O/U 3.5,https://polymarket.com/market/epl-ast-liv-2026-12-30-total-3pt5,,"Over,Under",2026-12-30T20:15:00+00:00,2026-12-30T08:34:36+00:00,0,
+7992493,Ipswich Town FC vs. Chelsea FC: O/U 0.5,https://polymarket.com/market/epl-ips-che-2026-12-30-total-0pt5,,"Over,Under",2026-12-30T20:15:00+00:00,2026-12-30T08:34:36+00:00,1,0
+7992588,Aston Villa FC vs. Liverpool FC: O/U 1.5,https://polymarket.com/market/epl-ast-liv-2026-12-30-total-1pt5,,"Over,Under",2026-12-30T20:15:00+00:00,2026-12-30T08:34:36+00:00,1,0
+7992594,Aston Villa FC vs. Liverpool FC: O/U 3.5,https://polymarket.com/market/epl-ast-liv-2026-12-30-total-3pt5,,"Over,Under",2026-12-30T20:15:00+00:00,2026-12-30T08:34:36+00:00,1,0
 7993698,Exact Score: Ipswich Town FC 0 - 1 Chelsea FC?,https://polymarket.com/market/epl-ips-che-2026-12-30-exact-score-0-1,,"Yes,No",2026-12-30T20:15:00+00:00,2026-12-30T08:34:36+00:00,0,
 8005089,Brisbane Bullets vs. Adelaide 36ers,https://polymarket.com/market/bknbl-bri-ade-2026-12-30,,"Brisbane Bullets,Adelaide 36ers",2027-01-06T08:30:00+00:00,2026-12-30T08:34:36+00:00,1,1
 8013531,"Will the price of Bitcoin be between $44,000 and $46,000 on December 30?",https://polymarket.com/market/will-the-price-of-bitcoin-be-between-44000-46000-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-30T08:34:36+00:00,0,
-8013533,"Will the price of Bitcoin be between $46,000 and $48,000 on December 30?",https://polymarket.com/market/will-the-price-of-bitcoin-be-between-46000-48000-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-30T08:34:36+00:00,0,
-8013537,"Will the price of Bitcoin be between $50,000 and $52,000 on December 30?",https://polymarket.com/market/will-the-price-of-bitcoin-be-between-50000-52000-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-30T08:34:36+00:00,0,
+8013533,"Will the price of Bitcoin be between $46,000 and $48,000 on December 30?",https://polymarket.com/market/will-the-price-of-bitcoin-be-between-46000-48000-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-30T08:34:36+00:00,1,1
+8013537,"Will the price of Bitcoin be between $50,000 and $52,000 on December 30?",https://polymarket.com/market/will-the-price-of-bitcoin-be-between-50000-52000-on-december-30-2026,,"Yes,No",2026-12-30T17:00:00+00:00,2026-12-30T08:34:36+00:00,1,1
 8024364,"Will the price of Bitcoin be between $50,000 and $52,000 on December 31?",https://polymarket.com/market/will-the-price-of-bitcoin-be-between-50000-52000-on-december-31-2026,,"Yes,No",2026-12-31T17:00:00+00:00,2026-12-30T08:34:36+00:00,0,
 8024415,"Will the price of Bitcoin be above $52,000 on December 31?",https://polymarket.com/market/bitcoin-above-52k-on-december-31-2026,,"Yes,No",2026-12-31T17:00:00+00:00,2026-12-30T08:34:36+00:00,0,
 8024417,"Will the price of Bitcoin be above $54,000 on December 31?",https://polymarket.com/market/bitcoin-above-54k-on-december-31-2026,,"Yes,No",2026-12-31T17:00:00+00:00,2026-12-30T08:34:36+00:00,0,
@@ -41384,7 +41384,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 8046466,"Will Elon Musk post 240-259 tweets from December 29 to January 5, 2027?",https://polymarket.com/market/elon-musk-of-tweets-december-29-january-5-2027-240-259,,"Yes,No",2027-01-05T17:00:00+00:00,2026-12-30T08:34:36+00:00,0,
 8046468,"Will Elon Musk post 280-299 tweets from December 29 to January 5, 2027?",https://polymarket.com/market/elon-musk-of-tweets-december-29-january-5-2027-280-299,,"Yes,No",2027-01-05T17:00:00+00:00,2026-12-30T08:34:36+00:00,0,
 8046470,"Will Elon Musk post 320-339 tweets from December 29 to January 5, 2027?",https://polymarket.com/market/elon-musk-of-tweets-december-29-january-5-2027-320-339,,"Yes,No",2027-01-05T17:00:00+00:00,2026-12-30T08:34:36+00:00,0,
-8059686,Will Dundee FC win on 2026-12-30?,https://polymarket.com/market/scop-ran-dfc-2026-12-30-dfc,,"Yes,No",2026-12-30T19:45:00+00:00,2026-12-30T08:34:36+00:00,0,
+8059686,Will Dundee FC win on 2026-12-30?,https://polymarket.com/market/scop-ran-dfc-2026-12-30-dfc,,"Yes,No",2026-12-30T19:45:00+00:00,2026-12-30T08:34:36+00:00,1,1
 8066177,Diamond Dolphins vs. Shimane Susanoo Magic,https://polymarket.com/market/bkjpn-dia-shi2-2026-12-30,,"Diamond Dolphins,Shimane Susanoo Magic",2027-01-06T05:05:00+00:00,2026-12-30T08:34:36+00:00,0,
 8066179,Ryukyu Golden Kings vs. SeaHorses Mikawa,https://polymarket.com/market/bkjpn-ryu-sea-2026-12-30,,"Ryukyu Golden Kings,SeaHorses Mikawa",2027-01-06T05:05:00+00:00,2026-12-30T08:34:36+00:00,0,
 8066180,Shiga Lakestars vs. Kyoto Hannaryz,https://polymarket.com/market/bkjpn-shi-kyo-2026-12-30,,"Shiga Lakestars,Kyoto Hannaryz",2027-01-06T05:05:00+00:00,2026-12-30T08:34:36+00:00,0,
@@ -41430,7 +41430,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 8088262,Will the highest temperature in Los Angeles be between 62°F and 63°F on December 30?,https://polymarket.com/market/highest-temperature-in-los-angeles-on-december-30-2026-62f-63f,,"Yes,No",2026-12-30T12:00:00+00:00,2026-12-30T08:34:36+00:00,0,
 8088275,Will the highest temperature in San Francisco be between 58°F and 59°F on December 30?,https://polymarket.com/market/highest-temperature-in-san-francisco-on-december-30-2026-58f-59f,,"Yes,No",2026-12-30T12:00:00+00:00,2026-12-30T08:34:36+00:00,0,
 8091404,Democratic 2028 presidential odds up or down this week?,https://polymarket.com/market/democratic-2028-presidential-odds-up-or-down-2027-01-01,,"Up,Down",2027-01-01T17:00:00+00:00,2026-12-30T08:34:36+00:00,0,
-8093971,Ethereum Up or Down on December 30?,https://polymarket.com/market/eth-updown-1d-1798563600,,"Up,Down",2026-12-30T17:00:00+00:00,2026-12-30T08:34:36+00:00,0,
+8093971,Ethereum Up or Down on December 30?,https://polymarket.com/market/eth-updown-1d-1798563600,,"Up,Down",2026-12-30T17:00:00+00:00,2026-12-30T08:34:36+00:00,1,0
 8094168,"Will Elon Musk post 140-164 tweets from December 31 to January 2, 2027?",https://polymarket.com/market/elon-musk-of-tweets-december-31-january-2-2027-140-164,,"Yes,No",2027-01-02T17:00:00+00:00,2026-12-30T08:34:36+00:00,0,
 8104419,M25 Marrakech: Younes Lalami vs Ivan Gakhov,https://polymarket.com/market/itf-lalami1-gakhov1-2026-12-30,,"Younes Lalami,Ivan Gakhov",2027-01-06T13:00:00+00:00,2026-12-30T08:34:36+00:00,1,1
 8107010,"Bitcoin Up or Down - December 30, 12:00AM-4:00AM ET",https://polymarket.com/market/btc-updown-4h-1798606800,,"Up,Down",2026-12-30T09:00:00+00:00,2026-12-30T08:34:36+00:00,0,
@@ -41447,10 +41447,10 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 8110524,W35 Pune: Anya Arora vs Alyssa Reguer,https://polymarket.com/market/itf-arora2-reguer1-2026-12-30,,"Anya Arora,Alyssa Reguer",2027-01-06T06:30:00+00:00,2026-12-30T08:34:36+00:00,1,1
 8110525,W35 Pune: Ella Seidel vs Anchisa Chanta,https://polymarket.com/market/itf-seidel1-chanta2-2026-12-30,,"Ella Seidel,Anchisa Chanta",2027-01-06T06:30:00+00:00,2026-12-30T08:34:36+00:00,1,0
 8110526,W35 Pune: Maria Golovina vs Yashaswini Panwar,https://polymarket.com/market/itf-golovi1-panwar1-2026-12-30,,"Maria Golovina,Yashaswini Panwar",2027-01-06T06:30:00+00:00,2026-12-30T08:34:36+00:00,1,0
-8111526,USA 500 Up or Down on December 30?,https://polymarket.com/market/usa500-up-or-down-on-december-30-2026,,"Up,Down",2026-12-30T21:00:00+00:00,2026-12-30T08:34:36+00:00,0,
+8111526,USA 500 Up or Down on December 30?,https://polymarket.com/market/usa500-up-or-down-on-december-30-2026,,"Up,Down",2026-12-30T21:00:00+00:00,2026-12-30T08:34:36+00:00,1,1
 8113382,Exact Score: Dundee FC 4 - 4 Dundee United FC?,https://polymarket.com/market/scop-dfc-dun-2027-01-02-exact-score-4-4,,"Yes,No",2027-01-02T12:30:00+00:00,2026-12-30T08:34:36+00:00,0,
 8113830,"Israel x Iran ceasefire continues through January 22, 2027?",https://polymarket.com/market/israel-x-iran-ceasefire-continues-through-january-22-2027,,"Yes,No",2027-01-23T04:59:00+00:00,2026-12-30T08:34:36+00:00,0,
-8115381,M15 Monastir: Nazim Makhlouf vs Omar Knani,https://polymarket.com/market/itf-makhlo1-knani1-2026-12-30,,"Nazim Makhlouf,Omar Knani",2027-01-06T09:30:00+00:00,2026-12-30T08:34:36+00:00,0,
+8115381,M15 Monastir: Nazim Makhlouf vs Omar Knani,https://polymarket.com/market/itf-makhlo1-knani1-2026-12-30,,"Nazim Makhlouf,Omar Knani",2027-01-06T09:30:00+00:00,2026-12-30T08:34:36+00:00,1,
 8123292,"US x Cuba effective ceasefire continues through January 8, 2027?",https://polymarket.com/market/us-x-cuba-effective-ceasefire-continues-through-january-8-2027,,"Yes,No",2027-01-09T04:59:00+00:00,2026-12-30T08:34:36+00:00,0,
 8123293,"US x Cuba effective ceasefire continues through January 22, 2027?",https://polymarket.com/market/us-x-cuba-effective-ceasefire-continues-through-january-22-2027,,"Yes,No",2027-01-23T04:59:00+00:00,2026-12-30T08:34:36+00:00,0,
 8126030,Spread: Richmond Spiders (-13.5),https://polymarket.com/market/cbb-rich-gmsn-2026-12-30-spread-away-13pt5,,"Richmond Spiders,George Mason Patriots",2026-12-31T00:00:00+00:00,2026-12-30T08:34:36+00:00,0,
@@ -41483,26 +41483,26 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 7908705,Spurs vs. Hornets,https://polymarket.com/market/nba-sas-cha-2026-12-31,,"Spurs,Hornets",2026-12-31T18:00:00+00:00,2026-12-30T16:29:55+00:00,0,
 7972837,Miami (FL) vs. Utah: O/U 63.5,https://polymarket.com/market/cfb-mia-utah-2026-12-30-total-63pt5,,"Over,Under",2026-12-31T00:30:00+00:00,2026-12-30T16:29:55+00:00,0,
 7988669,"Will Jensen Huang say ""Open Source"", ""Open Model"" or ""Open Weight"" 5+ times during his CES 2027 keynote?",https://polymarket.com/market/will-jensen-huang-say-open-source-or-open-model-or-open-weight-5-times-during-his-ces-2027-keynote,,"Yes,No",2027-01-06T04:59:00+00:00,2026-12-30T16:29:55+00:00,0,
-7989856,Will Manchester United FC vs. Sunderland AFC end in a draw?,https://polymarket.com/market/epl-mun-sun-2026-12-30-draw,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,0,
-7989858,Will Coventry City FC win on 2026-12-30?,https://polymarket.com/market/epl-cov-bre-2026-12-30-cov,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,0,
-7989863,Will Nottingham Forest FC win on 2026-12-30?,https://polymarket.com/market/epl-new-not-2026-12-30-not,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,0,
-7990273,Newcastle United FC vs. Nottingham Forest FC: O/U 2.5,https://polymarket.com/market/epl-new-not-2026-12-30-total-2pt5,,"Over,Under",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,0,
-7990462,Crystal Palace FC vs. AFC Bournemouth: O/U 2.5,https://polymarket.com/market/epl-cry-bou-2026-12-30-total-2pt5,,"Over,Under",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,0,
-7990497,Spread: Arsenal FC (-1.5),https://polymarket.com/market/epl-ful-ars-2026-12-30-spread-away-1pt5,,"Arsenal FC,Fulham FC",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,0,
-7990509,Fulham FC vs. Arsenal FC: O/U 3.5,https://polymarket.com/market/epl-ful-ars-2026-12-30-total-3pt5,,"Over,Under",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,0,
-7990510,Fulham FC vs. Arsenal FC: O/U 4.5,https://polymarket.com/market/epl-ful-ars-2026-12-30-total-4pt5,,"Over,Under",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,0,
-7991470,Newcastle United FC vs. Nottingham Forest FC: Nottingham Forest FC O/U 3.5 Corners,https://polymarket.com/market/epl-new-not-2026-12-30-corners-team-away-3pt5,,"Over,Under",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,0,
-7991510,Fulham FC vs. Arsenal FC: Fulham FC O/U 3.5 Corners,https://polymarket.com/market/epl-ful-ars-2026-12-30-corners-team-home-3pt5,,"Over,Under",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,0,
-7991564,Exact Score: Fulham FC 0 - 1 Arsenal FC?,https://polymarket.com/market/epl-ful-ars-2026-12-30-exact-score-0-1,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,0,
-7991566,Exact Score: Fulham FC 0 - 2 Arsenal FC?,https://polymarket.com/market/epl-ful-ars-2026-12-30-exact-score-0-2,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,0,
-7991606,Exact Score: Crystal Palace FC 0 - 0 AFC Bournemouth?,https://polymarket.com/market/epl-cry-bou-2026-12-30-exact-score-0-0,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,0,
-7991610,Exact Score: Crystal Palace FC 1 - 1 AFC Bournemouth?,https://polymarket.com/market/epl-cry-bou-2026-12-30-exact-score-1-1,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,0,
-7991650,Exact Score: Manchester United FC 0 - 1 Sunderland AFC?,https://polymarket.com/market/epl-mun-sun-2026-12-30-exact-score-0-1,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,0,
+7989856,Will Manchester United FC vs. Sunderland AFC end in a draw?,https://polymarket.com/market/epl-mun-sun-2026-12-30-draw,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,1,1
+7989858,Will Coventry City FC win on 2026-12-30?,https://polymarket.com/market/epl-cov-bre-2026-12-30-cov,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,1,1
+7989863,Will Nottingham Forest FC win on 2026-12-30?,https://polymarket.com/market/epl-new-not-2026-12-30-not,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,1,1
+7990273,Newcastle United FC vs. Nottingham Forest FC: O/U 2.5,https://polymarket.com/market/epl-new-not-2026-12-30-total-2pt5,,"Over,Under",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,1,0
+7990462,Crystal Palace FC vs. AFC Bournemouth: O/U 2.5,https://polymarket.com/market/epl-cry-bou-2026-12-30-total-2pt5,,"Over,Under",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,1,1
+7990497,Spread: Arsenal FC (-1.5),https://polymarket.com/market/epl-ful-ars-2026-12-30-spread-away-1pt5,,"Arsenal FC,Fulham FC",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,1,1
+7990509,Fulham FC vs. Arsenal FC: O/U 3.5,https://polymarket.com/market/epl-ful-ars-2026-12-30-total-3pt5,,"Over,Under",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,1,1
+7990510,Fulham FC vs. Arsenal FC: O/U 4.5,https://polymarket.com/market/epl-ful-ars-2026-12-30-total-4pt5,,"Over,Under",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,1,1
+7991470,Newcastle United FC vs. Nottingham Forest FC: Nottingham Forest FC O/U 3.5 Corners,https://polymarket.com/market/epl-new-not-2026-12-30-corners-team-away-3pt5,,"Over,Under",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,1,0
+7991510,Fulham FC vs. Arsenal FC: Fulham FC O/U 3.5 Corners,https://polymarket.com/market/epl-ful-ars-2026-12-30-corners-team-home-3pt5,,"Over,Under",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,1,1
+7991564,Exact Score: Fulham FC 0 - 1 Arsenal FC?,https://polymarket.com/market/epl-ful-ars-2026-12-30-exact-score-0-1,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,1,1
+7991566,Exact Score: Fulham FC 0 - 2 Arsenal FC?,https://polymarket.com/market/epl-ful-ars-2026-12-30-exact-score-0-2,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,1,1
+7991606,Exact Score: Crystal Palace FC 0 - 0 AFC Bournemouth?,https://polymarket.com/market/epl-cry-bou-2026-12-30-exact-score-0-0,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,1,1
+7991610,Exact Score: Crystal Palace FC 1 - 1 AFC Bournemouth?,https://polymarket.com/market/epl-cry-bou-2026-12-30-exact-score-1-1,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,1,1
+7991650,Exact Score: Manchester United FC 0 - 1 Sunderland AFC?,https://polymarket.com/market/epl-mun-sun-2026-12-30-exact-score-0-1,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,1,1
 7991652,Exact Score: Manchester United FC 0 - 2 Sunderland AFC?,https://polymarket.com/market/epl-mun-sun-2026-12-30-exact-score-0-2,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,0,
 7991660,Exact Score: Manchester United FC 1 - 3 Sunderland AFC?,https://polymarket.com/market/epl-mun-sun-2026-12-30-exact-score-1-3,,"Yes,No",2026-12-30T19:30:00+00:00,2026-12-30T16:29:55+00:00,0,
 7991778,Will Ipswich Town FC win on 2026-12-30?,https://polymarket.com/market/epl-ips-che-2026-12-30-ips,,"Yes,No",2026-12-30T20:15:00+00:00,2026-12-30T16:29:55+00:00,0,
 7992577,Spread: Liverpool FC (-3.5),https://polymarket.com/market/epl-ast-liv-2026-12-30-spread-away-3pt5,,"Liverpool FC,Aston Villa FC",2026-12-30T20:15:00+00:00,2026-12-30T16:29:55+00:00,0,
-7992586,Aston Villa FC vs. Liverpool FC: O/U 0.5,https://polymarket.com/market/epl-ast-liv-2026-12-30-total-0pt5,,"Over,Under",2026-12-30T20:15:00+00:00,2026-12-30T16:29:55+00:00,0,
+7992586,Aston Villa FC vs. Liverpool FC: O/U 0.5,https://polymarket.com/market/epl-ast-liv-2026-12-30-total-0pt5,,"Over,Under",2026-12-30T20:15:00+00:00,2026-12-30T16:29:55+00:00,1,0
 7992602,Aston Villa FC vs. Liverpool FC: O/U 6.5,https://polymarket.com/market/epl-ast-liv-2026-12-30-total-6pt5,,"Over,Under",2026-12-30T20:15:00+00:00,2026-12-30T16:29:55+00:00,0,
 7993666,Exact Score: Aston Villa FC 2 - 2 Liverpool FC?,https://polymarket.com/market/epl-ast-liv-2026-12-30-exact-score-2-2,,"Yes,No",2026-12-30T20:15:00+00:00,2026-12-30T16:29:55+00:00,0,
 8013355,Will there be at least 10750 measles cases in the U.S. in 2026?,https://polymarket.com/market/will-there-be-at-least-10750-measles-cases-in-the-uptspt-in-2026,,"Yes,No",2027-01-01T04:59:00+00:00,2026-12-30T16:29:55+00:00,0,
@@ -41517,12 +41517,12 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 8046467,"Will Elon Musk post 260-279 tweets from December 29 to January 5, 2027?",https://polymarket.com/market/elon-musk-of-tweets-december-29-january-5-2027-260-279,,"Yes,No",2027-01-05T17:00:00+00:00,2026-12-30T16:29:55+00:00,0,
 8046469,"Will Elon Musk post 300-319 tweets from December 29 to January 5, 2027?",https://polymarket.com/market/elon-musk-of-tweets-december-29-january-5-2027-300-319,,"Yes,No",2027-01-05T17:00:00+00:00,2026-12-30T16:29:55+00:00,0,
 8055816,Will Getafe CF win on 2027-01-03?,https://polymarket.com/market/lal-rea-get-2027-01-03-get,,"Yes,No",2027-01-03T15:15:00+00:00,2026-12-30T16:29:55+00:00,0,
-8059678,Will Kilmarnock FC win on 2026-12-30?,https://polymarket.com/market/scop-kil-fal-2026-12-30-kil,,"Yes,No",2026-12-30T19:45:00+00:00,2026-12-30T16:29:55+00:00,0,
-8059684,Will Rangers FC win on 2026-12-30?,https://polymarket.com/market/scop-ran-dfc-2026-12-30-ran,,"Yes,No",2026-12-30T19:45:00+00:00,2026-12-30T16:29:55+00:00,0,
-8064265,Kilmarnock FC vs. Falkirk FC: O/U 3.5,https://polymarket.com/market/scop-kil-fal-2026-12-30-total-3pt5,,"Over,Under",2026-12-30T19:45:00+00:00,2026-12-30T16:29:55+00:00,0,
-8064339,Dundee United FC vs. Celtic FC: O/U 3.5,https://polymarket.com/market/scop-dun-cel-2026-12-30-total-3pt5,,"Over,Under",2026-12-30T19:45:00+00:00,2026-12-30T16:29:55+00:00,0,
+8059678,Will Kilmarnock FC win on 2026-12-30?,https://polymarket.com/market/scop-kil-fal-2026-12-30-kil,,"Yes,No",2026-12-30T19:45:00+00:00,2026-12-30T16:29:55+00:00,1,0
+8059684,Will Rangers FC win on 2026-12-30?,https://polymarket.com/market/scop-ran-dfc-2026-12-30-ran,,"Yes,No",2026-12-30T19:45:00+00:00,2026-12-30T16:29:55+00:00,1,0
+8064265,Kilmarnock FC vs. Falkirk FC: O/U 3.5,https://polymarket.com/market/scop-kil-fal-2026-12-30-total-3pt5,,"Over,Under",2026-12-30T19:45:00+00:00,2026-12-30T16:29:55+00:00,1,1
+8064339,Dundee United FC vs. Celtic FC: O/U 3.5,https://polymarket.com/market/scop-dun-cel-2026-12-30-total-3pt5,,"Over,Under",2026-12-30T19:45:00+00:00,2026-12-30T16:29:55+00:00,1,1
 8071534,Honor of Kings: Wolves vs Weibo Gaming (BO5) - King Pro League Stage 1 Group 2,https://polymarket.com/market/hok-wol-wb-2026-12-30,,"Wolves,Weibo Gaming",2026-12-30T18:00:00+00:00,2026-12-30T16:29:55+00:00,0,
-8077117,Bilbao Basket vs. Forca Lleida CE,https://polymarket.com/market/bkligend-bil-for-2026-12-30,,"Bilbao Basket,Forca Lleida CE",2027-01-06T17:00:00+00:00,2026-12-30T16:29:55+00:00,0,
+8077117,Bilbao Basket vs. Forca Lleida CE,https://polymarket.com/market/bkligend-bil-for-2026-12-30,,"Bilbao Basket,Forca Lleida CE",2027-01-06T17:00:00+00:00,2026-12-30T16:29:55+00:00,1,0
 8083510,Edmonton Oilers vs. Boston Bruins,https://polymarket.com/market/nhl-edm-bos-2026-12-30,,"Edmonton Oilers,Boston Bruins",2026-12-31T00:30:00+00:00,2026-12-30T16:29:55+00:00,0,
 8083518,Seattle Kraken vs. Vancouver Canucks: O/U 6.5,https://polymarket.com/market/nhl-sea-van-2026-12-30-total-6pt5,,"Over,Under",2026-12-31T02:30:00+00:00,2026-12-30T16:29:55+00:00,0,
 8083520,Toronto Maple Leafs vs. Los Angeles Kings,https://polymarket.com/market/nhl-tor-lak-2026-12-30,,"Toronto Maple Leafs,Los Angeles Kings",2026-12-31T03:00:00+00:00,2026-12-30T16:29:55+00:00,0,
@@ -41531,10 +41531,10 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 8091554,Democratic 2028 presidential odds 68-70% on January 1?,https://polymarket.com/market/democratic-2028-presidential-odds-68-70-on-january-1,,"Yes,No",2027-01-01T17:00:00+00:00,2026-12-30T16:29:55+00:00,0,
 8091632,PDC World Championship: Andrew Gilding vs Martin Schindler,https://polymarket.com/market/pdcdarts-gilding-schindl-2026-12-29,,"Andrew Gilding,Martin Schindler",2027-01-05T11:00:00+00:00,2026-12-30T16:29:55+00:00,0,
 8093978,Solana Up or Down on December 30?,https://polymarket.com/market/sol-updown-1d-1798563600,,"Up,Down",2026-12-30T17:00:00+00:00,2026-12-30T16:29:55+00:00,0,
-8095315,Gornik Walbrzych vs. Basket Zielona Gora,https://polymarket.com/market/bkplk-gor-bas-2026-12-30,,"Gornik Walbrzych,Basket Zielona Gora",2027-01-06T16:30:00+00:00,2026-12-30T16:29:55+00:00,0,
+8095315,Gornik Walbrzych vs. Basket Zielona Gora,https://polymarket.com/market/bkplk-gor-bas-2026-12-30,,"Gornik Walbrzych,Basket Zielona Gora",2027-01-06T16:30:00+00:00,2026-12-30T16:29:55+00:00,1,0
 8103479,PDC World Championship: Daryl Gurney vs Gary Anderson,https://polymarket.com/market/pdcdarts-gurney-anderso-2026-12-30,,"Daryl Gurney,Gary Anderson",2027-01-06T19:15:00+00:00,2026-12-30T16:29:55+00:00,0,
 8104033,Will Japan’s December 2026 unemployment rate be 2.5%?,https://polymarket.com/market/will-japans-december-2026-unemployment-rate-be-2pt5,,"Yes,No",2027-01-29T00:00:00+00:00,2026-12-30T16:29:55+00:00,0,
-8104413,M25 Marrakech: Walid Ahouda vs Yassine Dlimi,https://polymarket.com/market/itf-ahouda1-dlimi1-2026-12-30,,"Walid Ahouda,Yassine Dlimi",2027-01-06T11:00:00+00:00,2026-12-30T16:29:55+00:00,0,
+8104413,M25 Marrakech: Walid Ahouda vs Yassine Dlimi,https://polymarket.com/market/itf-ahouda1-dlimi1-2026-12-30,,"Walid Ahouda,Yassine Dlimi",2027-01-06T11:00:00+00:00,2026-12-30T16:29:55+00:00,1,1
 8107407,Will the highest temperature in Tokyo be 7°C on December 31?,https://polymarket.com/market/highest-temperature-in-tokyo-on-december-31-2026-7c,,"Yes,No",2026-12-31T12:00:00+00:00,2026-12-30T16:29:55+00:00,0,
 8107413,Will the highest temperature in Tokyo be 10°C on December 31?,https://polymarket.com/market/highest-temperature-in-tokyo-on-december-31-2026-10c,,"Yes,No",2026-12-31T12:00:00+00:00,2026-12-30T16:29:55+00:00,0,
 8107575,Will the highest temperature in Beijing be 2°C on December 31?,https://polymarket.com/market/highest-temperature-in-beijing-on-december-31-2026-2c,,"Yes,No",2026-12-31T12:00:00+00:00,2026-12-30T16:29:55+00:00,0,
@@ -41552,15 +41552,15 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 8111459,"Ethereum Up or Down - December 30, 8:00AM-12:00PM ET",https://polymarket.com/market/eth-updown-4h-1798635600,,"Up,Down",2026-12-30T17:00:00+00:00,2026-12-30T16:29:55+00:00,0,
 8113829,"Israel x Iran ceasefire continues through January 15, 2027?",https://polymarket.com/market/israel-x-iran-ceasefire-continues-through-january-15-2027,,"Yes,No",2027-01-16T04:59:00+00:00,2026-12-30T16:29:55+00:00,0,
 8114065,Anadolu Efes vs. Barcelona,https://polymarket.com/market/euroleague-efes-barcelon-2026-12-30,,"Anadolu Efes,Barcelona",2026-12-30T17:30:00+00:00,2026-12-30T16:29:55+00:00,0,
-8114791,M25 Marrakech: Adrian Andreev vs Federico Guarducci,https://polymarket.com/market/itf-andree1-guardu1-2026-12-30,,"Adrian Andreev,Federico Guarducci",2027-01-06T11:00:00+00:00,2026-12-30T16:29:55+00:00,0,
-8114793,M25 Marrakech: Amine Fahim vs Egor Khotchenkov,https://polymarket.com/market/itf-fahim2-khotch1-2026-12-30,,"Amine Fahim,Egor Khotchenkov",2027-01-06T12:00:00+00:00,2026-12-30T16:29:55+00:00,0,
+8114791,M25 Marrakech: Adrian Andreev vs Federico Guarducci,https://polymarket.com/market/itf-andree1-guardu1-2026-12-30,,"Adrian Andreev,Federico Guarducci",2027-01-06T11:00:00+00:00,2026-12-30T16:29:55+00:00,1,
+8114793,M25 Marrakech: Amine Fahim vs Egor Khotchenkov,https://polymarket.com/market/itf-fahim2-khotch1-2026-12-30,,"Amine Fahim,Egor Khotchenkov",2027-01-06T12:00:00+00:00,2026-12-30T16:29:55+00:00,1,1
 8114795,M25 Marrakech: Youssef Kadiri Hassani vs Ali Missoum,https://polymarket.com/market/itf-hassan1-missou1-2026-12-30,,"Youssef Kadiri Hassani,Ali Missoum",2027-01-06T13:00:00+00:00,2026-12-30T16:29:55+00:00,0,
 8114821,"Bitcoin Up or Down - December 30, 11:00AM-12:00PM ET",https://polymarket.com/market/btc-updown-1h-1798646400,,"Up,Down",2026-12-30T17:00:00+00:00,2026-12-30T16:29:55+00:00,0,
 8114934,"Bitcoin Up or Down - December 30, 11:15AM-11:30AM ET",https://polymarket.com/market/btc-updown-15m-1798647300,,"Up,Down",2026-12-30T16:30:00+00:00,2026-12-30T16:29:55+00:00,0,
 8114935,"Ethereum Up or Down - December 30, 11:15AM-11:30AM ET",https://polymarket.com/market/eth-updown-15m-1798647300,,"Up,Down",2026-12-30T16:30:00+00:00,2026-12-30T16:29:55+00:00,0,
 8115023,"Bitcoin Up or Down - December 30, 11:25AM-11:30AM ET",https://polymarket.com/market/btc-updown-5m-1798647900,,"Up,Down",2026-12-30T16:30:00+00:00,2026-12-30T16:29:55+00:00,0,
-8115147,Six Kings Slam: Carlos Alcaraz vs. Alexander Zverev,https://polymarket.com/market/sixkings-alcaraz-zverev-2026-12-30,,"Carlos Alcaraz,Alexander Zverev",2027-01-06T16:30:00+00:00,2026-12-30T16:29:55+00:00,0,
-8115148,Six Kings Slam: Lorenzo Musetti vs. Novak Djokovic,https://polymarket.com/market/sixkings-musetti-djokovi-2026-12-30,,"Lorenzo Musetti,Novak Djokovic",2027-01-06T18:00:00+00:00,2026-12-30T16:29:55+00:00,0,
+8115147,Six Kings Slam: Carlos Alcaraz vs. Alexander Zverev,https://polymarket.com/market/sixkings-alcaraz-zverev-2026-12-30,,"Carlos Alcaraz,Alexander Zverev",2027-01-06T16:30:00+00:00,2026-12-30T16:29:55+00:00,1,0
+8115148,Six Kings Slam: Lorenzo Musetti vs. Novak Djokovic,https://polymarket.com/market/sixkings-musetti-djokovi-2026-12-30,,"Lorenzo Musetti,Novak Djokovic",2027-01-06T18:00:00+00:00,2026-12-30T16:29:55+00:00,1,0
 8115384,M15 Monastir: Vaal Urankar vs Sam Olszakowski,https://polymarket.com/market/itf-uranka1-olszak1-2026-12-30,,"Vaal Urankar,Sam Olszakowski",2027-01-06T11:00:00+00:00,2026-12-30T16:29:55+00:00,0,
 8123551,Will PCE MoM be 0.1% in December?,https://polymarket.com/market/will-pce-mom-be-0pt1-in-december,,"Yes,No",2027-01-28T13:30:00+00:00,2026-12-30T16:29:55+00:00,0,
 8123947,"Next Grok Model (4.8+) released by January 7, 2027?",https://polymarket.com/market/next-grok-model-4pt8-released-by-january-7-2027,,"Yes,No",2027-01-08T04:59:00+00:00,2026-12-30T16:29:55+00:00,0,
@@ -41578,7 +41578,7 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 8127296,Colgate Raiders vs. Bucknell Bison: O/U 135.5,https://polymarket.com/market/cbb-colg-buck-2026-12-30-total-135pt5,,"Over,Under",2026-12-31T00:00:00+00:00,2026-12-30T16:29:55+00:00,0,
 8129673,Spread: Memphis Tigers (-17.5),https://polymarket.com/market/cbb-ecar-mphs-2026-12-30-spread-home-17pt5,,"Memphis Tigers,East Carolina Pirates",2026-12-31T02:30:00+00:00,2026-12-30T16:29:55+00:00,0,
 8130738,Wizards vs. Raptors: O/U 220.5,https://polymarket.com/market/nba-was-tor-2026-12-30-total-220pt5,,"Over,Under",2026-12-31T00:30:00+00:00,2026-12-30T16:29:55+00:00,0,
-8130804,UTR: Shachf Lieberman vs. Emily Morgan,https://polymarket.com/market/utr-lieberm-morgan-2026-12-30,,"Shachf Lieberman,Emily Morgan",2027-01-06T15:00:00+00:00,2026-12-30T16:29:55+00:00,0,
+8130804,UTR: Shachf Lieberman vs. Emily Morgan,https://polymarket.com/market/utr-lieberm-morgan-2026-12-30,,"Shachf Lieberman,Emily Morgan",2027-01-06T15:00:00+00:00,2026-12-30T16:29:55+00:00,1,0
 8131097,Spread: Pistons (-8.5),https://polymarket.com/market/nba-nop-det-2026-12-30-spread-home-8pt5,,"Pistons,Pelicans",2026-12-31T00:00:00+00:00,2026-12-30T16:29:55+00:00,0,
 8132946,Spread: Celtics (-11.5),https://polymarket.com/market/nba-bos-chi-2026-12-30-spread-away-11pt5,,"Celtics,Bulls",2026-12-31T01:00:00+00:00,2026-12-30T16:29:55+00:00,0,
 8132947,Celtics vs. Bulls: O/U 226.5,https://polymarket.com/market/nba-bos-chi-2026-12-30-total-226pt5,,"Over,Under",2026-12-31T01:00:00+00:00,2026-12-30T16:29:55+00:00,0,
@@ -41598,3 +41598,105 @@ market_id,question,url,category,outcomes,end_date,first_seen,closed,winner
 8139994,"Israel x Iran ceasefire continues through January 3, 2027?",https://polymarket.com/market/israel-x-iran-ceasefire-continues-through-january-3-2027,,"Yes,No",2027-01-04T04:59:00+00:00,2026-12-30T16:29:55+00:00,0,
 8141077,Louisville vs. Auburn,https://polymarket.com/market/cfb-lou-aubrn-2026-12-30,,"Louisville,Auburn",2026-12-30T16:30:00+00:00,2026-12-30T16:29:55+00:00,0,
 8141093,Spread: Auburn (-14.5),https://polymarket.com/market/cfb-lou-aubrn-2026-12-30-spread-home-14pt5,,"Auburn,Louisville",2026-12-30T16:30:00+00:00,2026-12-30T16:29:55+00:00,0,
+6329948,"Will Credo Technology (CRDO) be added to the S&P 500 by December 31, 2026?",https://polymarket.com/market/will-credo-technology-crdo-be-added-to-the-sp-500-by-december-31-2026,,"Yes,No",2027-01-01T04:59:00+00:00,2026-12-30T22:26:31+00:00,0,
+6612129,Will OpenAI’s valuation be between $850B and $1.00T at the end of December 2026?,https://polymarket.com/market/will-openais-valuation-be-between-850b-and-1pt00t-at-the-end-of-december-2026,,"Yes,No",2026-12-31T17:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+7002333,Will Christopher Nolan win Best Director at the 84th Golden Globes?,https://polymarket.com/market/will-christopher-nolan-the-odyssey-win-best-director-at-the-84th-golden-globes,,"Yes,No",2027-01-11T04:59:00+00:00,2026-12-30T22:26:31+00:00,0,
+7405249,Will Tesla (TSLA) close above $380 end of December?,https://polymarket.com/market/tsla-above-380-on-december-31-2026,,"Yes,No",2026-12-31T21:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+7800136,Will WTI Crude Oil (WTI) hit (HIGH) $95 in December?,https://polymarket.com/market/will-wti-reach-95-in-december-2026,,"Yes,No",2026-12-31T22:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+7854447,Milwaukee Panthers vs. Detroit Titans,https://polymarket.com/market/cbb-wbd-det-2026-12-30,,"Milwaukee Panthers,Detroit Titans",2026-12-31T00:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+7854450,Louisville Cardinals vs. Virginia Tech Hokies,https://polymarket.com/market/cbb-lou-vtech-2026-12-30,,"Louisville Cardinals,Virginia Tech Hokies",2026-12-31T01:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+7854474,St. John's Red Storm vs. Providence Friars,https://polymarket.com/market/cbb-stjohn-prov-2026-12-30,,"St. John's Red Storm,Providence Friars",2026-12-30T23:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+7854495,Stetson Hatters vs. Little Rock Trojans,https://polymarket.com/market/cbb-stetsn-arlr-2026-12-30,,"Stetson Hatters,Little Rock Trojans",2026-12-31T01:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+7854538,Davidson Wildcats vs. Duquesne Dukes,https://polymarket.com/market/cbb-david-duq-2026-12-30,,"Davidson Wildcats,Duquesne Dukes",2026-12-31T00:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+7908706,Bucks vs. Hawks,https://polymarket.com/market/nba-mil-atl-2026-12-31,,"Bucks,Hawks",2026-12-31T20:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+7908805,Magic vs. Pacers,https://polymarket.com/market/nba-orl-ind-2026-12-31,,"Magic,Pacers",2026-12-31T20:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+7908810,Nuggets vs. Timberwolves,https://polymarket.com/market/nba-den-min-2026-12-31,,"Nuggets,Timberwolves",2026-12-31T21:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+7936354,Lions vs. Bears,https://polymarket.com/market/nfl-det-chi-2027-01-03,,"Lions,Bears",2027-01-03T21:25:00+00:00,2026-12-30T22:26:31+00:00,0,
+7972802,Spread: Utah (-3.5),https://polymarket.com/market/cfb-mia-utah-2026-12-30-spread-home-3pt5,,"Utah,Miami (FL)",2026-12-31T00:30:00+00:00,2026-12-30T22:26:31+00:00,0,
+7985631,Spread: Bengals (-8.5),https://polymarket.com/market/nfl-bal-cin-2027-01-01-spread-home-8pt5,,"Bengals,Ravens",2027-01-01T01:15:00+00:00,2026-12-30T22:26:31+00:00,0,
+7988014,Spread: Browns (-5.5),https://polymarket.com/market/nfl-ind-cle-2027-01-03-spread-home-5pt5,,"Browns,Colts",2027-01-03T18:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8024352,"Will the price of Bitcoin be less than $40,000 on December 31?",https://polymarket.com/market/will-the-price-of-bitcoin-be-less-than-40000-on-december-31-2026,,"Yes,No",2026-12-31T17:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8024357,"Will the price of Bitcoin be between $44,000 and $46,000 on December 31?",https://polymarket.com/market/will-the-price-of-bitcoin-be-between-44000-46000-on-december-31-2026,,"Yes,No",2026-12-31T17:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8024359,"Will the price of Ethereum be above $1,500 on December 31?",https://polymarket.com/market/ethereum-above-1500-on-december-31-2026,,"Yes,No",2026-12-31T17:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8024360,"Will the price of Bitcoin be between $46,000 and $48,000 on December 31?",https://polymarket.com/market/will-the-price-of-bitcoin-be-between-46000-48000-on-december-31-2026,,"Yes,No",2026-12-31T17:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8024361,"Will the price of Ethereum be above $1,600 on December 31?",https://polymarket.com/market/ethereum-above-1600-on-december-31-2026,,"Yes,No",2026-12-31T17:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8024362,"Will the price of Bitcoin be between $48,000 and $50,000 on December 31?",https://polymarket.com/market/will-the-price-of-bitcoin-be-between-48000-50000-on-december-31-2026,,"Yes,No",2026-12-31T17:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8024365,"Will the price of Ethereum be above $1,800 on December 31?",https://polymarket.com/market/ethereum-above-1800-on-december-31-2026,,"Yes,No",2026-12-31T17:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8024426,"Will the price of Bitcoin be above $58,000 on December 31?",https://polymarket.com/market/bitcoin-above-58k-on-december-31-2026,,"Yes,No",2026-12-31T17:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8028916,Exact Score: Leeds United FC 5 - 5 Everton FC?,https://polymarket.com/market/epl-lee-eve-2027-01-01-exact-score-5-5,,"Yes,No",2027-01-01T20:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8039294,"Will the price of Bitcoin be above $48,000 on January 1?",https://polymarket.com/market/bitcoin-above-48k-on-january-1-2027,,"Yes,No",2027-01-01T17:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8039305,"Will the price of Bitcoin be above $50,000 on January 1?",https://polymarket.com/market/bitcoin-above-50k-on-january-1-2027,,"Yes,No",2027-01-01T17:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8046447,"Will Elon Musk post 80-99 tweets from December 29 to January 5, 2027?",https://polymarket.com/market/elon-musk-of-tweets-december-29-january-5-2027-80-99,,"Yes,No",2027-01-05T17:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8081247,UCAM Murcia CB vs. Joventut,https://polymarket.com/market/bkligend-cb2-jov-2026-12-30,,"UCAM Murcia CB,Joventut",2027-01-06T20:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8081254,Unicaja vs. Obradoiro CAB,https://polymarket.com/market/bkligend-uni-mon-2026-12-30,,"Unicaja,Obradoiro CAB",2027-01-06T20:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8083505,Buffalo Sabres vs. Florida Panthers,https://polymarket.com/market/nhl-buf-fla-2026-12-30,,"Buffalo Sabres,Florida Panthers",2026-12-31T00:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8083515,Seattle Kraken vs. Vancouver Canucks,https://polymarket.com/market/nhl-sea-van-2026-12-30,,"Seattle Kraken,Vancouver Canucks",2026-12-31T02:30:00+00:00,2026-12-30T22:26:31+00:00,0,
+8083516,Seattle Kraken vs. Vancouver Canucks: O/U 4.5,https://polymarket.com/market/nhl-sea-van-2026-12-30-total-4pt5,,"Over,Under",2026-12-31T02:30:00+00:00,2026-12-30T22:26:31+00:00,0,
+8091268,Exact Score: NEOM SC 5 - 5 Al Ahli Saudi Club?,https://polymarket.com/market/spl-neo-ahl-2027-01-01-exact-score-5-5,,"Yes,No",2027-01-01T14:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8091372,KK Bosna Royal Sarajevo vs. BC Roma Spqr,https://polymarket.com/market/bkeurocup-kk2-rom-2026-12-30,,"KK Bosna Royal Sarajevo,BC Roma Spqr",2027-01-06T18:30:00+00:00,2026-12-30T22:26:31+00:00,0,
+8092338,"Will ""Avengers: Doomsday"" gross at least $60M on its 3rd weekend?",https://polymarket.com/market/avengers-doomsday-3rd-weekend-box-office-threshold-60,,"Yes,No",2027-01-03T12:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8092343,"Will ""Avengers: Doomsday"" gross at least $65M on its 3rd weekend?",https://polymarket.com/market/avengers-doomsday-3rd-weekend-box-office-threshold-65,,"Yes,No",2027-01-03T12:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8094163,"Will Elon Musk post <40 tweets from December 31 to January 2, 2027?",https://polymarket.com/market/elon-musk-of-tweets-december-31-january-2-2027-0-39,,"Yes,No",2027-01-02T17:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8094326,Will XRP reach $0.80 in December?,https://polymarket.com/market/will-xrp-reach-0pt8-in-december-2026-from-december-28,,"Yes,No",2027-01-01T05:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8094897,"Will Ethereum reach $1,600 December 28-January 3?",https://polymarket.com/market/will-ethereum-reach-1600-december-28-january-3-2027,,"Yes,No",2027-01-04T05:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8098237,UTR: Mikkel Zinder vs. Vitaliy Horovoy,https://polymarket.com/market/utr-zinder-horovoy-2026-12-30,,"Mikkel Zinder,Vitaliy Horovoy",2027-01-06T16:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8103478,PDC World Championship: Luke Humphries vs Jermaine Wattimena,https://polymarket.com/market/pdcdarts-humphri-wattime-2026-12-30,,"Luke Humphries,Jermaine Wattimena",2027-01-06T20:30:00+00:00,2026-12-30T22:26:31+00:00,0,
+8107314,Will the highest temperature in Paris be 8°C on December 31?,https://polymarket.com/market/highest-temperature-in-paris-on-december-31-2026-8c,,"Yes,No",2026-12-31T12:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8107315,Will the highest temperature in Paris be 9°C on December 31?,https://polymarket.com/market/highest-temperature-in-paris-on-december-31-2026-9c,,"Yes,No",2026-12-31T12:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8107572,Will the highest temperature in Beijing be -1°C on December 31?,https://polymarket.com/market/highest-temperature-in-beijing-on-december-31-2026-neg-1c,,"Yes,No",2026-12-31T12:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8107573,Will the highest temperature in Beijing be 0°C on December 31?,https://polymarket.com/market/highest-temperature-in-beijing-on-december-31-2026-0c,,"Yes,No",2026-12-31T12:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8107574,Will the highest temperature in Beijing be 1°C on December 31?,https://polymarket.com/market/highest-temperature-in-beijing-on-december-31-2026-1c,,"Yes,No",2026-12-31T12:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8107576,Will the highest temperature in Beijing be 3°C on December 31?,https://polymarket.com/market/highest-temperature-in-beijing-on-december-31-2026-3c,,"Yes,No",2026-12-31T12:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8107718,Will the highest temperature in Qingdao be 5°C on December 31?,https://polymarket.com/market/highest-temperature-in-qingdao-on-december-31-2026-5c,,"Yes,No",2026-12-31T12:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8107837,Will the lowest temperature in Hong Kong be 21°C on December 31?,https://polymarket.com/market/lowest-temperature-in-hong-kong-on-december-31-2026-21c,,"Yes,No",2026-12-31T12:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8110039,Will the highest temperature in Buenos Aires be 28°C on December 31?,https://polymarket.com/market/highest-temperature-in-buenos-aires-on-december-31-2026-28c,,"Yes,No",2026-12-31T12:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8113386,Exact Score: Dundee FC 5 - 5 Dundee United FC?,https://polymarket.com/market/scop-dfc-dun-2027-01-02-exact-score-5-5,,"Yes,No",2027-01-02T12:30:00+00:00,2026-12-30T22:26:31+00:00,0,
+8113692,Exact Score: SD Eibar 5 - 5 Real Sociedad de Fútbol B?,https://polymarket.com/market/es2-eib-rso-2027-01-02-exact-score-5-5,,"Yes,No",2027-01-02T13:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8114987,Spread: Florida Panthers (-1.5),https://polymarket.com/market/nhl-buf-fla-2026-12-30-spread-home-1pt5,,"Florida Panthers,Buffalo Sabres",2026-12-31T00:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8115478,Bitcoin Up or Down on December 31?,https://polymarket.com/market/btc-updown-1d-1798650000,,"Up,Down",2026-12-31T17:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8115827,PDC World Championship: Ross Smith vs Stephen Bunting,https://polymarket.com/market/pdcdarts-smit-bunting-2026-12-30,,"Ross Smith,Stephen Bunting",2027-01-06T11:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8124043,Spread: Raptors (-7.5),https://polymarket.com/market/nba-was-tor-2026-12-30-spread-home-7pt5,,"Raptors,Wizards",2026-12-31T00:30:00+00:00,2026-12-30T22:26:31+00:00,0,
+8124058,Knicks vs. Jazz: O/U 223.5,https://polymarket.com/market/nba-nyk-uta-2026-12-30-total-223pt5,,"Over,Under",2026-12-31T02:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8124062,Spread: Raptors (-8.5),https://polymarket.com/market/nba-was-tor-2026-12-30-spread-home-8pt5,,"Raptors,Wizards",2026-12-31T00:30:00+00:00,2026-12-30T22:26:31+00:00,0,
+8126064,Spread: Purdue Boilermakers (-2.5),https://polymarket.com/market/cbb-usc-pur-2026-12-30-spread-home-2pt5,,"Purdue Boilermakers,USC Trojans",2026-12-30T23:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8126176,PDC World Championship: Ryan Joyce vs Dave Chisnall,https://polymarket.com/market/pdcdarts-joyce-chisnal-2026-12-30,,"Ryan Joyce,Dave Chisnall",2027-01-06T11:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8126849,"Bitcoin Up or Down - December 30, 4:00PM-8:00PM ET",https://polymarket.com/market/btc-updown-4h-1798664400,,"Up,Down",2026-12-31T01:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8127195,Spread: St. John's Red Storm (-3.5),https://polymarket.com/market/cbb-stjohn-prov-2026-12-30-spread-away-3pt5,,"St. John's Red Storm,Providence Friars",2026-12-30T23:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8127869,Spread: Northern Kentucky Norse (-2.5),https://polymarket.com/market/cbb-iupui-nkent-2026-12-30-spread-home-2pt5,,"Northern Kentucky Norse,IU Indy Jaguars",2026-12-31T00:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8127870,Spread: Wright State Raiders (-10.5),https://polymarket.com/market/cbb-wrght-clvst-2026-12-30-spread-away-10pt5,,"Wright State Raiders,Cleveland State Vikings",2026-12-31T00:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8127871,Spread: Milwaukee Panthers (-3.5),https://polymarket.com/market/cbb-wbd-det-2026-12-30-spread-away-3pt5,,"Milwaukee Panthers,Detroit Titans",2026-12-31T00:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8129745,South Florida Bulls vs. Tulsa Golden Hurricane: O/U 157.5,https://polymarket.com/market/cbb-sfl-tulsa-2026-12-30-total-157pt5,,"Over,Under",2026-12-31T01:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8130112,"Bitcoin Up or Down - December 30, 5:00PM-6:00PM ET",https://polymarket.com/market/btc-updown-1h-1798668000,,"Up,Down",2026-12-30T23:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8130113,"Ethereum Up or Down - December 30, 5:00PM-6:00PM ET",https://polymarket.com/market/eth-updown-1h-1798668000,,"Up,Down",2026-12-30T23:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8130302,"Bitcoin Up or Down - December 30, 5:15PM-5:30PM ET",https://polymarket.com/market/btc-updown-15m-1798668900,,"Up,Down",2026-12-30T22:30:00+00:00,2026-12-30T22:26:31+00:00,0,
+8130409,"Bitcoin Up or Down - December 30, 5:25PM-5:30PM ET",https://polymarket.com/market/btc-updown-5m-1798669500,,"Up,Down",2026-12-30T22:30:00+00:00,2026-12-30T22:26:31+00:00,0,
+8131085,Spread: Pistons (-9.5),https://polymarket.com/market/nba-nop-det-2026-12-30-spread-home-9pt5,,"Pistons,Pelicans",2026-12-31T00:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8131086,Pelicans vs. Pistons: O/U 220.5,https://polymarket.com/market/nba-nop-det-2026-12-30-total-220pt5,,"Over,Under",2026-12-31T00:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8131101,Pelicans vs. Pistons: O/U 218.5,https://polymarket.com/market/nba-nop-det-2026-12-30-total-218pt5,,"Over,Under",2026-12-31T00:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8131105,Spread: Pistons (-10.5),https://polymarket.com/market/nba-nop-det-2026-12-30-spread-home-10pt5,,"Pistons,Pelicans",2026-12-31T00:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8131117,Pelicans vs. Pistons: O/U 216.5,https://polymarket.com/market/nba-nop-det-2026-12-30-total-216pt5,,"Over,Under",2026-12-31T00:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8131173,Tulane Green Wave vs. UAB Blazers: O/U 151.5,https://polymarket.com/market/cbb-tulane-uab-2026-12-30-total-151pt5,,"Over,Under",2026-12-31T00:30:00+00:00,2026-12-30T22:26:31+00:00,0,
+8132965,Spread: Celtics (-12.5),https://polymarket.com/market/nba-bos-chi-2026-12-30-spread-away-12pt5,,"Celtics,Bulls",2026-12-31T01:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8132983,Spread: Celtics (-13.5),https://polymarket.com/market/nba-bos-chi-2026-12-30-spread-away-13pt5,,"Celtics,Bulls",2026-12-31T01:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8133044,Akron Zips vs. Massachusetts Minutemen: O/U 151.5,https://polymarket.com/market/cbb-akron-umass-2026-12-29-total-151pt5,,"Over,Under",2026-12-30T23:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8134399,"Will Ethereum reach $1,650 on December 30?",https://polymarket.com/market/will-ethereum-reach-1650-on-december-30-2026,,"Yes,No",2026-12-31T05:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8135354,Rockets vs. Warriors: O/U 218.5,https://polymarket.com/market/nba-hou-gsw-2026-12-30-total-218pt5,,"Over,Under",2026-12-31T03:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8135360,Spread: Suns (-5.5),https://polymarket.com/market/nba-phi-phx-2026-12-30-spread-home-5pt5,,"Suns,76ers",2026-12-31T02:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8135361,Spread: Rockets (-5.5),https://polymarket.com/market/nba-hou-gsw-2026-12-30-spread-away-5pt5,,"Rockets,Warriors",2026-12-31T03:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8135364,Spread: Suns (-2.5),https://polymarket.com/market/nba-phi-phx-2026-12-30-spread-home-2pt5,,"Suns,76ers",2026-12-31T02:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8135365,Spread: Rockets (-8.5),https://polymarket.com/market/nba-hou-gsw-2026-12-30-spread-away-8pt5,,"Rockets,Warriors",2026-12-31T03:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8135369,Spread: Rockets (-4.5),https://polymarket.com/market/nba-hou-gsw-2026-12-30-spread-away-4pt5,,"Rockets,Warriors",2026-12-31T03:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8135370,76ers vs. Suns: O/U 223.5,https://polymarket.com/market/nba-phi-phx-2026-12-30-total-223pt5,,"Over,Under",2026-12-31T02:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8135371,Rockets vs. Warriors: O/U 222.5,https://polymarket.com/market/nba-hou-gsw-2026-12-30-total-222pt5,,"Over,Under",2026-12-31T03:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8135373,Spread: Rockets (-9.5),https://polymarket.com/market/nba-hou-gsw-2026-12-30-spread-away-9pt5,,"Rockets,Warriors",2026-12-31T03:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8137511,Rockets vs. Warriors: O/U 219.5,https://polymarket.com/market/nba-hou-gsw-2026-12-30-total-219pt5,,"Over,Under",2026-12-31T03:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8138773,Rockets vs. Warriors: O/U 221.5,https://polymarket.com/market/nba-hou-gsw-2026-12-30-total-221pt5,,"Over,Under",2026-12-31T03:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8139959,Tyrese Maxey: Points O/U 25.5,https://polymarket.com/market/nba-phi-phx-2026-12-30-points-tyrese-maxey-25pt5,,"Yes,No",2026-12-31T02:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8139995,"Israel x Iran ceasefire continues through January 4, 2027?",https://polymarket.com/market/israel-x-iran-ceasefire-continues-through-january-4-2027,,"Yes,No",2027-01-05T04:59:00+00:00,2026-12-30T22:26:31+00:00,0,
+8139997,"Israel x Iran ceasefire continues through January 2, 2027?",https://polymarket.com/market/israel-x-iran-ceasefire-continues-through-january-2-2027,,"Yes,No",2027-01-03T04:59:00+00:00,2026-12-30T22:26:31+00:00,0,
+8139999,"Israel x Iran ceasefire continues through January 1, 2027?",https://polymarket.com/market/israel-x-iran-ceasefire-continues-through-january-1-2027,,"Yes,No",2027-01-02T04:59:00+00:00,2026-12-30T22:26:31+00:00,0,
+8140462,Pelicans vs. Pistons: O/U 219.5,https://polymarket.com/market/nba-nop-det-2026-12-30-total-219pt5,,"Over,Under",2026-12-31T00:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8141008,Spread: VCU Rams (-5.5),https://polymarket.com/market/cbb-vcu-stbon-2026-12-30-spread-away-5pt5,,"VCU Rams,St. Bonaventure Bonnies",2026-12-31T01:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8141129,Wizards vs. Raptors: O/U 218.5,https://polymarket.com/market/nba-was-tor-2026-12-30-total-218pt5,,"Over,Under",2026-12-31T00:30:00+00:00,2026-12-30T22:26:31+00:00,0,
+8142541,"Will Bitcoin dip to $48,000 December 28-January 3?",https://polymarket.com/market/will-bitcoin-dip-to-48k-december-28-january-3-2027-from-december-30,,"Yes,No",2027-01-04T05:00:00+00:00,2026-12-30T22:26:31+00:00,0,
+8144147,76ers vs. Suns: O/U 222.5,https://polymarket.com/market/nba-phi-phx-2026-12-30-total-222pt5,,"Over,Under",2026-12-31T02:00:00+00:00,2026-12-30T22:26:31+00:00,0,
